@@ -697,14 +697,13 @@ theorem same_arc_fashoda_contra (C : Set E2) (hC : IsSimpleClosedCurve C)
             change ((wMin C).x - wBound C) / (eBound C - wBound C) = (0 : ℝ)
             rw [show (wMin C).x = wBound C by simp [wMin, E2.x_mk]]
             field_simp [sub_ne_zero.mpr (ne_of_gt hwe)]
-            ring_nf
+            ring
         have hf1 : (f ⟨1, right_mem_Icc.mpr (by norm_num)⟩) 0 = 1 := by
             change (norm (α ⟨1, right_mem_Icc.mpr (by norm_num)⟩)) 0 = 1
             rw [hα1]
             change ((eMax C).x - wBound C) / (eBound C - wBound C) = (1 : ℝ)
             rw [show (eMax C).x = eBound C by simp [eMax, E2.x_mk]]
             field_simp [sub_ne_zero.mpr (ne_of_gt hwe)]
-            ring_nf
         let g1r : ℝ → E2 := fun t => (1 - 3 * t) • bot + (3 * t) • (LMP C)
         let g2r : ℝ → E2 := fun t => Set.IccExtend (show (0 : ℝ) ≤ 1 by norm_num) sub (3 * t - 1)
         let g3r : ℝ → E2 := fun t => (1 - (3 * t - 2)) • (UMP C) + (3 * t - 2) • top
@@ -874,10 +873,10 @@ theorem same_arc_fashoda_contra (C : Set E2) (hC : IsSimpleClosedCurve C)
                     dsimp [mid]
                     field_simp [sub_ne_zero.mpr (ne_of_gt hwe)]
                     ring_nf
-                    change g3n τ 0 ∈ Set.Icc (0 : ℝ) 1
-                    rw [hx]
-                    norm_num
-              · have hseg : 3 * τ - 2 ∈ Set.Icc (0 : ℝ) 1 := by
+                change g3n τ 0 ∈ Set.Icc (0 : ℝ) 1
+                rw [hx]
+                norm_num
+                · have hseg : 3 * τ - 2 ∈ Set.Icc (0 : ℝ) 1 := by
                     constructor
                     · nlinarith [h23]
                     · nlinarith [hτ1]
@@ -904,29 +903,36 @@ theorem same_arc_fashoda_contra (C : Set E2) (hC : IsSimpleClosedCurve C)
         have hg1 : (g ⟨1, right_mem_Icc.mpr (by norm_num)⟩) 1 = 1 := by
             change (gNormReal (1 : ℝ)) 1 = 1
             rw [hg1branch]
-            simp [g3n, g3r, hnorm_top1]
+            change (norm (g3r (1 : ℝ))) 1 = 1
+            have hg3r1 : g3r (1 : ℝ) = top := by
+                simp [g3r]
+            rw [hg3r1, hnorm_top1]
         let fSq : Set.Icc (0 : ℝ) 1 → Fin 2 → ℝ := fun s => f s
         let gSq : Set.Icc (0 : ℝ) 1 → Fin 2 → ℝ := fun s => g s
         have hfSq_cont : Continuous fSq := by
             apply continuous_pi
             intro i
-            simpa [fSq] using hf_cont.continuous_apply i
+            simpa [fSq] using (continuous_apply i).comp hf_cont
         have hgSq_cont : Continuous gSq := by
             apply continuous_pi
             intro i
-            simpa [gSq] using hg_cont.continuous_apply i
+            simpa [gSq] using (continuous_apply i).comp hg_cont
         have hfSq_range : ∀ s, ∀ i, fSq s i ∈ Set.Icc (0 : ℝ) 1 := by
             simpa [fSq] using hf_range
         have hgSq_range : ∀ s, ∀ i, gSq s i ∈ Set.Icc (0 : ℝ) 1 := by
             simpa [gSq] using hg_range
         have hfSq0 : (fSq ⟨0, left_mem_Icc.mpr (by norm_num)⟩) 0 = 0 := by
-            simpa [fSq] using hf0
+            change (f ⟨0, left_mem_Icc.mpr (by norm_num)⟩) 0 = 0
+            exact hf0
         have hfSq1 : (fSq ⟨1, right_mem_Icc.mpr (by norm_num)⟩) 0 = 1 := by
-            simpa [fSq] using hf1
+            change (f ⟨1, right_mem_Icc.mpr (by norm_num)⟩) 0 = 1
+            exact hf1
         have hgSq0 : (gSq ⟨0, left_mem_Icc.mpr (by norm_num)⟩) 1 = 0 := by
-            simpa [gSq] using hg0
+            change (g ⟨0, left_mem_Icc.mpr (by norm_num)⟩) 1 = 0
+            exact hg0
         have hgSq1 : (gSq ⟨1, right_mem_Icc.mpr (by norm_num)⟩) 1 = 1 := by
-            simpa [gSq] using hg1
+            change (g ⟨1, right_mem_Icc.mpr (by norm_num)⟩) 1 = 1
+            exact hg1
         obtain ⟨s, t, hEqSq⟩ := fashoda_meet hfSq_cont hgSq_cont hfSq_range hgSq_range hfSq0 hfSq1 hgSq0 hgSq1
         have hEq : f s = g t := by
             simpa [fSq, gSq] using hEqSq
