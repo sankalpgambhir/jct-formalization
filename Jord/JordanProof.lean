@@ -1308,7 +1308,7 @@ private lemma mem_LSeg_vertical_between {p q r : E2}
 
 private lemma normalized_gap_barrier_spec (C : Set E2) (hC : IsSimpleClosedCurve C)
     (hK : IsCompact C) (hmax : RealizeMaxDist a₀ b₀ C) :
-  ∃ Jc Jd : Set E2, ∃ l x : E2,
+  ∃ Jc Jd : Set E2, ∃ l k x : E2,
       IsArc Jc a₀ b₀ ∧
       IsArc Jd a₀ b₀ ∧
       C = Jc ∪ Jd ∧
@@ -1316,13 +1316,17 @@ private lemma normalized_gap_barrier_spec (C : Set E2) (hC : IsSimpleClosedCurve
       UMP C ∈ Jc ∧
       LMP C ∈ Jd ∧
       l ∈ Jc ∧
+      k ∈ Jd ∧
       l.x = 0 ∧
+      k.x = 0 ∧
       x ∈ Cᶜ ∧
+      x ∈ LSeg l k ∧ x ∉ ({l, k} : Set E2) ∧
       x.x = 0 ∧
       -3 < x.y ∧
       x.y < 3 ∧
       sBound C < x.y ∧
       x.y < nBound C ∧
+      (LSeg l k \ {l, k}) ⊆ Cᶜ ∧
       Disjoint (LSeg (E2.mk 0 (-3)) x) Jc ∧
       Disjoint (LSeg l x) Jd := by
   obtain ⟨Jc, Jd, hJc, hJd, hUnion, hInter, hUMPCJc, hLMPJd, hwJc, heJc⟩ :=
@@ -1571,13 +1575,90 @@ private lemma normalized_gap_barrier_spec (C : Set E2) (hC : IsSimpleClosedCurve
   have hx_lt_3 : x.y < 3 := by
     have hl_lt_3 : l.y < 3 := jordan_th83 C hmax l hlC
     linarith
-  exact ⟨Jc, Jd, l, x, hJc, hJd, hUnion, hInter, hUMPCJc, hLMPJd,
-    hlJc, hlx, hxCc, hxx, hx_gt_neg3, hx_lt_3, hs_lt_x, hx_lt_n, hdxJc, hlxJd⟩
+  have hxLk : x ∈ LSeg l k := by
+    refine ⟨(1 / 2 : ℝ), by norm_num, by norm_num, ?_⟩
+    dsimp [x]
+    ext i
+    fin_cases i
+    · simp [PiLp.add_apply, PiLp.smul_apply, smul_eq_mul]
+      ring
+    · simp [PiLp.add_apply, PiLp.smul_apply, smul_eq_mul]
+      ring
+  have hxNotEnds : x ∉ ({l, k} : Set E2) := by
+    intro hxEnds
+    simp only [Set.mem_insert_iff, Set.mem_singleton_iff] at hxEnds
+    rcases hxEnds with hxl | hxk
+    · have : x.y = l.y := by simpa [hxl]
+      linarith
+    · have : x.y = k.y := by simpa [hxk]
+      linarith
+  have hlkCompl : (LSeg l k \ {l, k}) ⊆ Cᶜ := by
+    intro q hq
+    rcases hq with ⟨hqSeg, hqNotEnds⟩
+    have hql : q ≠ l := by
+      intro hEq
+      exact hqNotEnds (by simp [hEq])
+    have hqk : q ≠ k := by
+      intro hEq
+      exact hqNotEnds (by simp [hEq])
+    have hqBounds : k.y ≤ q.y ∧ q.y ≤ l.y :=
+      y_bounds_of_mem_LSeg_ordered (le_of_lt hky_lt_l) hqSeg
+    have hqx : q.x = 0 := by
+      have hlkx : l.x = k.x := by rw [hlx, hkx]
+      exact (x_eq_of_mem_LSeg_vertical hlkx hqSeg).trans hlx
+    rw [Set.mem_compl_iff, hUnion]
+    intro hqC
+    rcases hqC with hqJc | hqJd
+    · have hqmidJc : q.x = (eBound Jc + wBound Jc) / 2 := by
+        rw [heJc', hwJc', hqx]
+        norm_num
+      have hly_le_q : l.y ≤ q.y := by
+        dsimp [l]
+        exact LMP_y_lower_bound_compact Jc hJcK hqJc hqmidJc
+      have hq_eq_l : q = l := by
+        have hqyl : q.y = l.y := le_antisymm hqBounds.2 hly_le_q
+        apply PiLp.ext
+        intro i
+        fin_cases i
+        · exact hqx.trans hlx.symm
+        · simp only [E2.y] at hqyl
+          exact hqyl
+      exact hql hq_eq_l
+    · have hq_ge_d : d.y ≤ q.y := by
+        linarith [hky_bounds.1, hqBounds.1]
+      have hqLd : q ∈ LSeg l d := by
+        apply mem_LSeg_vertical_between
+        · dsimp [d]
+          rw [hlx, E2.x_mk]
+        · exact hqx.trans hlx.symm
+        · exact hdyl
+        · exact hq_ge_d
+        · exact hqBounds.2
+      have hqLJ : q ∈ LJ := ⟨hqLd, hqJd⟩
+      have hqmidLJ : q.x = (eBound LJ + wBound LJ) / 2 := by
+        rw [hLJbounds.2, hLJbounds.1, hqx]
+        norm_num
+      have hq_le_k : q.y ≤ k.y := by
+        dsimp [k]
+        exact UMP_y_upper_bound_compact LJ hLJK hqLJ hqmidLJ
+      have hq_eq_k : q = k := by
+        have hqyk : q.y = k.y := le_antisymm hq_le_k hqBounds.1
+        apply PiLp.ext
+        intro i
+        fin_cases i
+        · exact hqx.trans hkx.symm
+        · simp only [E2.y] at hqyk
+          exact hqyk
+      exact hqk hq_eq_k
+  exact ⟨Jc, Jd, l, k, x, hJc, hJd, hUnion, hInter, hUMPCJc, hLMPJd,
+    hlJc, hkLJ.2, hlx, hkx, hxCc, hxLk, hxNotEnds, hxx, hx_gt_neg3, hx_lt_3,
+    hs_lt_x, hx_lt_n, hlkCompl, hdxJc, hlxJd⟩
 
 private lemma normalized_gap_point_spec (C : Set E2) (hC : IsSimpleClosedCurve C)
     (hK : IsCompact C) (hmax : RealizeMaxDist a₀ b₀ C) :
     ∃ x : E2, x ∈ Cᶜ ∧ x.x = 0 ∧ sBound C < x.y ∧ x.y < nBound C := by
-  obtain ⟨_, _, _, x, _, _, _, _, _, _, _, _, hxCc, hxx, _, _, hs_lt_x, hx_lt_n, _, _⟩ :=
+  obtain ⟨_, _, _, _, x, _, _, _, _, _, _, _, _, _, _, hxCc, _, _, hxx, _, _, hs_lt_x,
+    hx_lt_n, _, _, _⟩ :=
     normalized_gap_barrier_spec C hC hK hmax
   exact ⟨x, hxCc, hxx, hs_lt_x, hx_lt_n⟩
 
@@ -2424,11 +2505,12 @@ private lemma ump_top_segment_inter_curve_eq_singleton (D : Set E2)
     subst hx
     exact ⟨UMP_mem_LSeg D, UMP_mem D hC hK hmax⟩
 
-private lemma bdd_nonempty_normalized (C : Set E2) (hC : IsSimpleClosedCurve C)
+private lemma normalized_gap_point_not_in_UBD (C : Set E2) (hC : IsSimpleClosedCurve C)
     (hK : IsCompact C) (hmax : RealizeMaxDist a₀ b₀ C) :
-    (BDD C).Nonempty := by
-  obtain ⟨Jc, Jd, l, x, hJc, hJd, hUnion, hInter, hUMPJc, hLMPJd,
-    hlJc, hlx, hxCc, hxx, hx_gt_neg3, hx_lt_3, _, _, hdxJc, hlxJd⟩ :=
+    ∃ x : E2, x ∈ Cᶜ ∧ x.x = 0 ∧ sBound C < x.y ∧ x.y < nBound C ∧ x ∉ UBD C := by
+  obtain ⟨Jc, Jd, l, _, x, hJc, hJd, hUnion, hInter, hUMPJc, hLMPJd,
+    hlJc, _, hlx, _, hxCc, _, _, hxx, hx_gt_neg3, hx_lt_3, hs_lt_x, hx_lt_n,
+    _, hdxJc, hlxJd⟩ :=
     normalized_gap_barrier_spec C hC hK hmax
   let c : E2 := E2.mk 0 3
   let d : E2 := E2.mk 0 (-3)
@@ -2596,10 +2678,17 @@ private lemma bdd_nonempty_normalized (C : Set E2) (hC : IsSimpleClosedCurve C)
       have hγDisjJd : Disjoint (Set.range γ) Jd :=
         path_trans_disjoint γ₃ η hγ₃DisjJd hηdisjJd
       exact path_top_bottom_meets_arc Jd hJd hJdSub γ hγRect hγDisjJd
+  exact ⟨x, hxCc, hxx, hs_lt_x, hx_lt_n, hxNotUBD⟩
+
+private lemma bdd_nonempty_normalized (C : Set E2) (hC : IsSimpleClosedCurve C)
+    (hK : IsCompact C) (hmax : RealizeMaxDist a₀ b₀ C) :
+    (BDD C).Nonempty := by
+  obtain ⟨x, hxCc, _, _, _, hxNotUBD⟩ :=
+    normalized_gap_point_not_in_UBD C hC hK hmax
+  have hxUnion : x ∈ BDD C ∪ UBD C := by
+    rw [← bdd_ubd_partition C hC]
+    exact hxCc
   have hxBDD : x ∈ BDD C := by
-    have hxUnion : x ∈ BDD C ∪ UBD C := by
-      rw [← bdd_ubd_partition C hC]
-      exact hxCc
     rcases hxUnion with hxBDD | hxUBD
     · exact hxBDD
     · exact False.elim (hxNotUBD hxUBD)
