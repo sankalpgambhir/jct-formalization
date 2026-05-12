@@ -894,19 +894,202 @@ theorem jordan6_46 (P₁ P₂ : Set E2) (p₁ p₂ : E2)
 /-- Mizar Th47: Removing two distinct points from an SCC disconnects it. -/
 theorem jordan6_47 (C : Set E2) (hC : IsSimpleClosedCurve C)
     (p₁ p₂ : E2) (hp₁ : p₁ ∈ C) (hp₂ : p₂ ∈ C) (hne : p₁ ≠ p₂) :
-    ¬IsPreconnected (C \ {p₁, p₂}) := sorry
+    ¬IsPreconnected (C \ {p₁, p₂}) := by
+  intro hpre
+  obtain ⟨J₁, J₂, hJ₁, hJ₂, hJ, hJi⟩ :=
+    scc_two_arc_decomposition C hC p₁ p₂ hp₁ hp₂ hne
+  have hJ₁closed : IsClosed J₁ := by
+    obtain ⟨f, _, hfcont, hfrange, _, _⟩ := hJ₁
+    have hcompact : IsCompact (Set.range f) := by
+      simpa using (isCompact_univ.image hfcont)
+    simpa [hfrange] using hcompact.isClosed
+  have hJ₂closed : IsClosed J₂ := by
+    obtain ⟨f, _, hfcont, hfrange, _, _⟩ := hJ₂
+    have hcompact : IsCompact (Set.range f) := by
+      simpa using (isCompact_univ.image hfcont)
+    simpa [hfrange] using hcompact.isClosed
+  have hcover : C \ ({p₁, p₂} : Set E2) ⊆ J₁ ∪ J₂ := by
+    intro x hx
+    have hxC : x ∈ C := hx.1
+    simpa [hJ] using hxC
+  have hdisj : (C \ ({p₁, p₂} : Set E2)) ∩ (J₁ ∩ J₂) = ∅ := by
+    ext x
+    constructor
+    · intro hx
+      have hxEnds : x ∈ ({p₁, p₂} : Set E2) := by
+        simpa [hJi] using hx.2
+      exact hx.1.2 hxEnds
+    · intro hx
+      simp at hx
+  have hsplit : C \ ({p₁, p₂} : Set E2) ⊆ J₁ ∨ C \ ({p₁, p₂} : Set E2) ⊆ J₂ := by
+    exact (isPreconnected_iff_subset_of_disjoint_closed (s := C \ ({p₁, p₂} : Set E2))).1 hpre
+      J₁ J₂ hJ₁closed hJ₂closed hcover hdisj
+  have hArcDiffNonempty :
+      ∀ {A : Set E2} {a b : E2}, IsArc A a b → (A \ ({a, b} : Set E2)).Nonempty := by
+    intro A a b hA
+    obtain ⟨f, hfinj, _, hfrange, hf0, hf1⟩ := hA
+    let tm : Set.Icc (0 : ℝ) 1 := ⟨(1 : ℝ) / 2, by constructor <;> norm_num⟩
+    have htm_ne0 : tm ≠ ⟨0, le_refl 0, zero_le_one⟩ := by
+      intro htm
+      have : ((tm : Set.Icc (0 : ℝ) 1) : ℝ) = 0 := congrArg Subtype.val htm
+      norm_num at this
+    have htm_ne1 : tm ≠ ⟨1, zero_le_one, le_refl 1⟩ := by
+      intro htm
+      have : ((tm : Set.Icc (0 : ℝ) 1) : ℝ) = 1 := congrArg Subtype.val htm
+      norm_num at this
+    have hmid_ne_a : f tm ≠ a := by
+      intro hEq
+      exact htm_ne0 (hfinj (hEq.trans hf0.symm))
+    have hmid_ne_b : f tm ≠ b := by
+      intro hEq
+      exact htm_ne1 (hfinj (hEq.trans hf1.symm))
+    refine ⟨f tm, ?_⟩
+    refine ⟨by simpa [hfrange] using (show f tm ∈ Set.range f from ⟨tm, rfl⟩), ?_⟩
+    simp [hmid_ne_a, hmid_ne_b]
+  have hJ₁ne : (J₁ \ ({p₁, p₂} : Set E2)).Nonempty := hArcDiffNonempty hJ₁
+  have hJ₂ne : (J₂ \ ({p₁, p₂} : Set E2)).Nonempty := by
+    simpa [Set.pair_comm] using hArcDiffNonempty hJ₂
+  rcases hsplit with hsubJ₁ | hsubJ₂
+  · rcases hJ₂ne with ⟨x, hxJ₂, hxEnds⟩
+    have hxC : x ∈ C := by
+      have : x ∈ J₁ ∪ J₂ := Or.inr hxJ₂
+      simpa [hJ] using this
+    have hxS : x ∈ C \ ({p₁, p₂} : Set E2) := ⟨hxC, hxEnds⟩
+    have hxJ₁ : x ∈ J₁ := hsubJ₁ hxS
+    have hxInt : x ∈ J₁ ∩ J₂ := ⟨hxJ₁, hxJ₂⟩
+    exact hxEnds (by simpa [hJi] using hxInt)
+  · rcases hJ₁ne with ⟨x, hxJ₁, hxEnds⟩
+    have hxC : x ∈ C := by
+      have : x ∈ J₁ ∪ J₂ := Or.inl hxJ₁
+      simpa [hJ] using this
+    have hxS : x ∈ C \ ({p₁, p₂} : Set E2) := ⟨hxC, hxEnds⟩
+    have hxJ₂ : x ∈ J₂ := hsubJ₂ hxS
+    have hxInt : x ∈ J₁ ∩ J₂ := ⟨hxJ₁, hxJ₂⟩
+    exact hxEnds (by simpa [hJi] using hxInt)
 
 /-- Mizar Th48: Uniqueness of arc decomposition — there is
     only one way to split an SCC into two arcs between given points.
     If P = P₁ ∪ P₂ where P₁, P₂ are arcs from p₁ to p₂,
     then {P₁, P₂} is determined. -/
-theorem jordan6_48 (C : Set E2) (hC : IsSimpleClosedCurve C)
+theorem jordan6_48 (C : Set E2) (_hC : IsSimpleClosedCurve C)
     (p₁ p₂ : E2) (J₁ J₂ K₁ K₂ : Set E2)
     (hJ₁ : IsArc J₁ p₁ p₂) (hJ₂ : IsArc J₂ p₁ p₂)
     (hK₁ : IsArc K₁ p₁ p₂) (hK₂ : IsArc K₂ p₁ p₂)
     (hJ : C = J₁ ∪ J₂) (hK : C = K₁ ∪ K₂)
     (hJi : J₁ ∩ J₂ = {p₁, p₂}) (hKi : K₁ ∩ K₂ = {p₁, p₂}) :
-    (J₁ = K₁ ∧ J₂ = K₂) ∨ (J₁ = K₂ ∧ J₂ = K₁) := sorry
+    (J₁ = K₁ ∧ J₂ = K₂) ∨ (J₁ = K₂ ∧ J₂ = K₁) := by
+  let E : Set E2 := {p₁, p₂}
+  have hArcClosed : ∀ {A : Set E2} {a b : E2}, IsArc A a b → IsClosed A := by
+    intro A a b hA
+    obtain ⟨f, _, hfcont, hfrange, _, _⟩ := hA
+    have hcompact : IsCompact (Set.range f) := by
+      simpa using (isCompact_univ.image hfcont)
+    simpa [hfrange] using hcompact.isClosed
+  have hArcEndpoints : ∀ {A : Set E2} {a b : E2}, IsArc A a b → a ∈ A ∧ b ∈ A := by
+    intro A a b hA
+    obtain ⟨f, _, _, hfrange, hf0, hf1⟩ := hA
+    constructor
+    · simpa [hfrange] using (show a ∈ Set.range f from ⟨⟨0, le_refl 0, zero_le_one⟩, hf0⟩)
+    · simpa [hfrange] using (show b ∈ Set.range f from ⟨⟨1, zero_le_one, le_refl 1⟩, hf1⟩)
+  have hArcDiffNonempty :
+      ∀ {A : Set E2} {a b : E2}, IsArc A a b → (A \ ({a, b} : Set E2)).Nonempty := by
+    intro A a b hA
+    obtain ⟨f, hfinj, _, hfrange, hf0, hf1⟩ := hA
+    let tm : Set.Icc (0 : ℝ) 1 := ⟨(1 : ℝ) / 2, by constructor <;> norm_num⟩
+    have htm_ne0 : tm ≠ ⟨0, le_refl 0, zero_le_one⟩ := by
+      intro htm
+      have : ((tm : Set.Icc (0 : ℝ) 1) : ℝ) = 0 := congrArg Subtype.val htm
+      norm_num at this
+    have htm_ne1 : tm ≠ ⟨1, zero_le_one, le_refl 1⟩ := by
+      intro htm
+      have : ((tm : Set.Icc (0 : ℝ) 1) : ℝ) = 1 := congrArg Subtype.val htm
+      norm_num at this
+    have hmid_ne_a : f tm ≠ a := by
+      intro hEq
+      exact htm_ne0 (hfinj (hEq.trans hf0.symm))
+    have hmid_ne_b : f tm ≠ b := by
+      intro hEq
+      exact htm_ne1 (hfinj (hEq.trans hf1.symm))
+    refine ⟨f tm, ?_⟩
+    refine ⟨by simpa [hfrange] using (show f tm ∈ Set.range f from ⟨tm, rfl⟩), ?_⟩
+    simp [hmid_ne_a, hmid_ne_b]
+  have hK₁closed : IsClosed K₁ := hArcClosed hK₁
+  have hK₂closed : IsClosed K₂ := hArcClosed hK₂
+  have hK₁ends : p₁ ∈ K₁ ∧ p₂ ∈ K₁ := hArcEndpoints hK₁
+  have hK₂ends : p₁ ∈ K₂ ∧ p₂ ∈ K₂ := hArcEndpoints hK₂
+  have hJ₁subC : J₁ ⊆ C := by
+    intro x hx
+    have : x ∈ J₁ ∪ J₂ := Or.inl hx
+    simpa [hJ] using this
+  have hJ₂subC : J₂ ⊆ C := by
+    intro x hx
+    have : x ∈ J₁ ∪ J₂ := Or.inr hx
+    simpa [hJ] using this
+  have hExtendSubset : ∀ {A B : Set E2}, p₁ ∈ B → p₂ ∈ B → A \ E ⊆ B → A ⊆ B := by
+    intro A B hp₁B hp₂B hAB x hxA
+    by_cases hxEnds : x ∈ E
+    · simp only [E, Set.mem_insert_iff, Set.mem_singleton_iff] at hxEnds
+      rcases hxEnds with rfl | rfl
+      · exact hp₁B
+      · exact hp₂B
+    · exact hAB ⟨hxA, hxEnds⟩
+  have hJ₁pre : IsPreconnected (J₁ \ E) := by
+    simpa [E] using jordan6_40 J₁ p₁ p₂ hJ₁
+  have hJ₁cover : J₁ \ E ⊆ K₁ ∪ K₂ := by
+    intro x hx
+    have hxC : x ∈ C := hJ₁subC hx.1
+    simpa [hK] using hxC
+  have hJ₁disj : (J₁ \ E) ∩ (K₁ ∩ K₂) = ∅ := by
+    ext x
+    constructor
+    · intro hx
+      have hxEnds : x ∈ E := by
+        simpa [E, hKi] using hx.2
+      exact hx.1.2 hxEnds
+    · intro hx
+      simp at hx
+  have hJ₁split : J₁ \ E ⊆ K₁ ∨ J₁ \ E ⊆ K₂ := by
+    exact (isPreconnected_iff_subset_of_disjoint_closed (s := J₁ \ E)).1 hJ₁pre
+      K₁ K₂ hK₁closed hK₂closed hJ₁cover hJ₁disj
+  rcases hJ₁split with hJ₁subK₁ | hJ₁subK₂
+  · have hJ₁subK₁' : J₁ ⊆ K₁ := hExtendSubset hK₁ends.1 hK₁ends.2 hJ₁subK₁
+    have hJ₁eqK₁ : J₁ = K₁ := jordan6_46 J₁ K₁ p₁ p₂ hJ₁ hK₁ hJ₁subK₁'
+    have hJ₂subK₂ : J₂ ⊆ K₂ := by
+      intro x hxJ₂
+      by_cases hxEnds : x ∈ E
+      · simp only [E, Set.mem_insert_iff, Set.mem_singleton_iff] at hxEnds
+        rcases hxEnds with rfl | rfl
+        · exact hK₂ends.1
+        · exact hK₂ends.2
+      · have hxC : x ∈ C := hJ₂subC hxJ₂
+        have hxUnion : x ∈ K₁ ∪ K₂ := by simpa [hK] using hxC
+        rcases hxUnion with hxK₁ | hxK₂
+        · have hxJ₁ : x ∈ J₁ := hJ₁eqK₁.symm ▸ hxK₁
+          have hxInt : x ∈ J₁ ∩ J₂ := ⟨hxJ₁, hxJ₂⟩
+          have : x ∈ E := by simpa [E, hJi] using hxInt
+          exact False.elim (hxEnds this)
+        · exact hxK₂
+    have hJ₂eqK₂ : J₂ = K₂ := jordan6_46 J₂ K₂ p₁ p₂ hJ₂ hK₂ hJ₂subK₂
+    exact Or.inl ⟨hJ₁eqK₁, hJ₂eqK₂⟩
+  · have hJ₁subK₂' : J₁ ⊆ K₂ := hExtendSubset hK₂ends.1 hK₂ends.2 hJ₁subK₂
+    have hJ₁eqK₂ : J₁ = K₂ := jordan6_46 J₁ K₂ p₁ p₂ hJ₁ hK₂ hJ₁subK₂'
+    have hJ₂subK₁ : J₂ ⊆ K₁ := by
+      intro x hxJ₂
+      by_cases hxEnds : x ∈ E
+      · simp only [E, Set.mem_insert_iff, Set.mem_singleton_iff] at hxEnds
+        rcases hxEnds with rfl | rfl
+        · exact hK₁ends.1
+        · exact hK₁ends.2
+      · have hxC : x ∈ C := hJ₂subC hxJ₂
+        have hxUnion : x ∈ K₁ ∪ K₂ := by simpa [hK] using hxC
+        rcases hxUnion with hxK₁ | hxK₂
+        · exact hxK₁
+        · have hxJ₁ : x ∈ J₁ := hJ₁eqK₂.symm ▸ hxK₂
+          have hxInt : x ∈ J₁ ∩ J₂ := ⟨hxJ₁, hxJ₂⟩
+          have : x ∈ E := by simpa [E, hJi] using hxInt
+          exact False.elim (hxEnds this)
+    have hJ₂eqK₁ : J₂ = K₁ := jordan6_46 J₂ K₁ p₁ p₂ hJ₂ hK₁ hJ₂subK₁
+    exact Or.inr ⟨hJ₁eqK₂, hJ₂eqK₁⟩
 
 -- ---- Vertical line meets both arcs (Th49–51) ----
 

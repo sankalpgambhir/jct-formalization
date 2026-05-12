@@ -560,18 +560,16 @@ lemma scc_empty_interior (C : Set E2) (hC : IsSimpleClosedCurve C) (x : E2)
 -- ============================================================================
 
 /-- Every point of a simple closed curve C is in the closure of each maximal
-    connected component P of Cᶜ.
-    Mizar: Lm15 (jordan.miz lines 3823–3918).
+  connected component P of Cᶜ.
+  Mizar: Lm15 (jordan.miz lines 3823–3918).
 
-    The proof assumes IsJordan C (two components) and proceeds by contradiction:
-    if c ∈ C \ closure P, then frontier P ⊊ C, triggering the Borsuk retraction
-    argument that produces a fixed-point-free self-map of a disk, contradicting
-    Brouwer FPT.
+  The proof proceeds by contradiction: if c ∈ C \ closure P, then frontier P
+  is a proper closed subset of C, so the Borsuk retraction argument produces a
+  fixed-point-free self-map of a disk, contradicting Brouwer FPT.
 
-    This is the key lemma used in jordan_component_frontier to establish
-    frontier P = C. -/
+  This is the key lemma used in jordan_component_frontier to establish
+  frontier P = C. -/
 theorem scc_component_closure_of_jordan (C : Set E2) (hC : IsSimpleClosedCurve C)
-    (hJ : IsJordan C)
     (P : Set E2) (hPpre : IsPreconnected P) (hPne : P.Nonempty) (hPsub : P ⊆ Cᶜ)
     (hPmax : ∀ Q, IsPreconnected Q → P ⊆ Q → Q ⊆ Cᶜ → Q = P)
     (hPproper : P ≠ Cᶜ)
