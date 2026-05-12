@@ -546,6 +546,7 @@ private lemma LSeg_swap (a b : E2) : LSeg a b = LSeg b a := by
             fin_cases i <;>
                 simp [PiLp.add_apply, PiLp.smul_apply, smul_eq_mul] <;> ring
 
+set_option maxHeartbeats 1000000 in
 theorem same_arc_fashoda_contra (C : Set E2) (hC : IsSimpleClosedCurve C)
         (hK : IsCompact C) (A B : Set E2)
         (hAarc : IsArc A (wMin C) (eMax C))
@@ -860,36 +861,41 @@ theorem same_arc_fashoda_contra (C : Set E2) (hC : IsSimpleClosedCurve C)
                 rw [hbranch]
                 fin_cases i
                 · have htop0 : top 0 = mid := by
-                    simpa [E2.x_eq] using (show top.x = mid by simp [top, E2.x_mk])
+                                        simpa [E2.x_eq] using (show top.x = mid by simp [top, E2.x_mk])
                   have hU0' : (UMP C) 0 = mid := by
-                    simpa [E2.x_eq] using hUx
+                                        simpa [E2.x_eq] using hUx
                   have hx : g3n τ 0 = (1 / 2 : ℝ) := by
-                    change (((g3r τ).x - wBound C) / (eBound C - wBound C)) = (1 / 2 : ℝ)
-                    have hg3x : (g3r τ).x = mid := by
-                        rw [E2.x_eq]
-                        simp [g3r, PiLp.add_apply, PiLp.smul_apply, smul_eq_mul, htop0, hU0']
-                        ring
-                    rw [hg3x]
-                    dsimp [mid]
-                    field_simp [sub_ne_zero.mpr (ne_of_gt hwe)]
-                    ring_nf
-                change g3n τ 0 ∈ Set.Icc (0 : ℝ) 1
-                rw [hx]
-                norm_num
+                                        change (((g3r τ).x - wBound C) / (eBound C - wBound C)) = (1 / 2 : ℝ)
+                                        have hg3x : (g3r τ).x = mid := by
+                                            rw [E2.x_eq]
+                                            simp [g3r, PiLp.add_apply, PiLp.smul_apply, smul_eq_mul, htop0, hU0']
+                                            ring
+                                        rw [hg3x]
+                                        dsimp [mid]
+                                        field_simp [sub_ne_zero.mpr (ne_of_gt hwe)]
+                                        ring_nf
+                  change g3n τ 0 ∈ Set.Icc (0 : ℝ) 1
+                  rw [hx]
+                  norm_num
                 · have hseg : 3 * τ - 2 ∈ Set.Icc (0 : ℝ) 1 := by
-                    constructor
-                    · nlinarith [h23]
-                    · nlinarith [hτ1]
-                have hU1 : norm (UMP C) 1 ∈ Set.Icc (0 : ℝ) 1 := hnorm_mem_C (hBsub hU) 1
-                have hy : g3n τ 1 = (1 - (3 * τ - 2)) * (norm (UMP C) 1) + (3 * τ - 2) * (norm top 1) := by
-                    change (((g3r τ).y - sBound C) / (nBound C - sBound C)) =
-                        (1 - (3 * τ - 2)) * (((UMP C).y - sBound C) / (nBound C - sBound C)) +
-                        (3 * τ - 2) * ((top.y - sBound C) / (nBound C - sBound C))
-                    rw [show top.y = nBound C by simp [top, E2.y_mk]]
-                    field_simp [sub_ne_zero.mpr (ne_of_gt hsn)]
-                    ring
-                rw [hy, hnorm_top1]
-                simpa using convex_combo_mem_Icc hU1 (by norm_num) hseg
+                                        constructor
+                                        · nlinarith [h23]
+                                        · nlinarith [hτ1]
+                  have hU1 : norm (UMP C) 1 ∈ Set.Icc (0 : ℝ) 1 := hnorm_mem_C (hBsub hU) 1
+                  have hy : g3n τ 1 = (1 - (3 * τ - 2)) * (norm (UMP C) 1) + (3 * τ - 2) * (norm top 1) := by
+                            change (((g3r τ).y - sBound C) / (nBound C - sBound C)) =
+                                (1 - (3 * τ - 2)) * (((UMP C).y - sBound C) / (nBound C - sBound C)) +
+                                (3 * τ - 2) * ((top.y - sBound C) / (nBound C - sBound C))
+                            rw [E2.y_eq]
+                            simp [g3r, PiLp.add_apply, PiLp.smul_apply, smul_eq_mul]
+                            rw [show top.ofLp 1 = nBound C by simpa [E2.y_eq] using (show top.y = nBound C by simp [top, E2.y_mk])]
+                            field_simp [sub_ne_zero.mpr (ne_of_gt hsn)]
+                            ring
+                  have hmem1 : (g3n τ).ofLp 1 ∈ Set.Icc (0 : ℝ) 1 := by
+                            change g3n τ 1 ∈ Set.Icc (0 : ℝ) 1
+                            rw [hy, hnorm_top1]
+                            exact convex_combo_mem_Icc hU1 (by norm_num) hseg
+                  simpa using hmem1
         have hg0branch : gNormReal (0 : ℝ) = g1n 0 := by
             dsimp [gNormReal, g12n, Set.piecewise]
             norm_num
@@ -905,18 +911,18 @@ theorem same_arc_fashoda_contra (C : Set E2) (hC : IsSimpleClosedCurve C)
             rw [hg1branch]
             change (norm (g3r (1 : ℝ))) 1 = 1
             have hg3r1 : g3r (1 : ℝ) = top := by
-                simp [g3r]
+                norm_num [g3r]
             rw [hg3r1, hnorm_top1]
         let fSq : Set.Icc (0 : ℝ) 1 → Fin 2 → ℝ := fun s => f s
         let gSq : Set.Icc (0 : ℝ) 1 → Fin 2 → ℝ := fun s => g s
         have hfSq_cont : Continuous fSq := by
             apply continuous_pi
             intro i
-            simpa [fSq] using (continuous_apply i).comp hf_cont
+            simpa [fSq] using (PiLp.continuous_apply 2 (fun _ => ℝ) i).comp hf_cont
         have hgSq_cont : Continuous gSq := by
             apply continuous_pi
             intro i
-            simpa [gSq] using (continuous_apply i).comp hg_cont
+            simpa [gSq] using (PiLp.continuous_apply 2 (fun _ => ℝ) i).comp hg_cont
         have hfSq_range : ∀ s, ∀ i, fSq s i ∈ Set.Icc (0 : ℝ) 1 := by
             simpa [fSq] using hf_range
         have hgSq_range : ∀ s, ∀ i, gSq s i ∈ Set.Icc (0 : ℝ) 1 := by
@@ -935,12 +941,10 @@ theorem same_arc_fashoda_contra (C : Set E2) (hC : IsSimpleClosedCurve C)
             exact hg1
         obtain ⟨s, t, hEqSq⟩ := fashoda_meet hfSq_cont hgSq_cont hfSq_range hgSq_range hfSq0 hfSq1 hgSq0 hgSq1
         have hEq : f s = g t := by
-            simpa [fSq, gSq] using hEqSq
+            apply PiLp.ext
+            intro i
+            simpa [fSq, gSq] using congrArg (fun u => u i) hEqSq
         have hsA : α s ∈ A := hαrange ▸ Set.mem_range_self s
-        have hEqOrig : α s = g2r (0 : ℝ) := by
-                -- placeholder for branch split below
-                have : α s = gNormReal t := hnorm_inj (by simpa [f, g] using hEq)
-                simpa using this
         let τ : ℝ := t
         by_cases h1 : τ ≤ (1 / 3 : ℝ)
         · have h12 : τ ≤ (2 / 3 : ℝ) := by linarith [t.2.1, t.2.2, h1]
@@ -983,7 +987,7 @@ theorem same_arc_fashoda_contra (C : Set E2) (hC : IsSimpleClosedCurve C)
             let u : Set.Icc (0 : ℝ) 1 := ⟨3 * τ - 1, hu⟩
             have hgSub : g2r τ ∈ Set.range sub := by
                 refine ⟨u, ?_⟩
-                simpa [g2r, u] using Set.IccExtend_of_mem (show (0 : ℝ) ≤ 1 by norm_num) sub hu
+                simpa [g2r, u] using (Set.IccExtend_of_mem (show (0 : ℝ) ≤ 1 by norm_num) sub hu).symm
             exact Set.disjoint_left.mp hsub_missA hgSub hgA
           · have hEqBranch : gNormReal τ = g3n τ := by
                 dsimp [gNormReal, g12n, Set.piecewise]

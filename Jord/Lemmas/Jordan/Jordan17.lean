@@ -39,6 +39,36 @@ theorem jordan17_2 (C : Set E2) (hC : IsSimpleClosedCurve C) (hK : IsCompact C) 
     there exists a third point strictly between them. -/
 theorem jordan17_6 (P : Set E2) (a b p₁ p₂ : E2) (hP : IsArc P a b)
     (hp₁ : p₁ ∈ P) (hp₂ : p₂ ∈ P) (hne : p₁ ≠ p₂) :
-    ∃ q ∈ P, q ≠ p₁ ∧ q ≠ p₂ := sorry
+        ∃ q ∈ P, q ≠ p₁ ∧ q ≠ p₂ := by
+    obtain ⟨f, hfinj, _, hfrange, _, _⟩ := hP
+    rw [← hfrange] at hp₁ hp₂
+    obtain ⟨t₁, ht₁⟩ := hp₁
+    obtain ⟨t₂, ht₂⟩ := hp₂
+    have htne : t₁ ≠ t₂ := by
+        intro ht
+        apply hne
+        rw [← ht₁, ht, ht₂]
+    let tm : Set.Icc (0 : ℝ) 1 :=
+        ⟨((t₁ : ℝ) + (t₂ : ℝ)) / 2, by
+            constructor <;> nlinarith [t₁.2.1, t₁.2.2, t₂.2.1, t₂.2.2]⟩
+    have hmid_ne_t₁ : tm ≠ t₁ := by
+        intro htm
+        apply htne
+        apply Subtype.ext
+        have hval : (((t₁ : ℝ) + (t₂ : ℝ)) / 2 : ℝ) = t₁ := congrArg Subtype.val htm
+        nlinarith
+    have hmid_ne_t₂ : tm ≠ t₂ := by
+        intro htm
+        apply htne.symm
+        apply Subtype.ext
+        have hval : (((t₁ : ℝ) + (t₂ : ℝ)) / 2 : ℝ) = t₂ := congrArg Subtype.val htm
+        nlinarith
+    refine ⟨f tm, ?_, ?_⟩
+    · simpa [hfrange] using (show f tm ∈ Set.range f from ⟨tm, rfl⟩)
+    · constructor
+      · intro hq
+        exact hmid_ne_t₁ (hfinj (hq.trans ht₁.symm))
+      · intro hq
+        exact hmid_ne_t₂ (hfinj (hq.trans ht₂.symm))
 
 end
