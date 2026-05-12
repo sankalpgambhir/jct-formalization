@@ -445,6 +445,14 @@ private lemma insideComponent_of_bounded_connectedComponent {A : Set E2} {x : E2
   intro Q hQ hBQ hQA
   exact (hQ.subset_connectedComponentIn (hBQ (mem_connectedComponentIn hx)) hQA).antisymm hBQ
 
+private lemma outsideComponent_of_unbounded_connectedComponent {A : Set E2} {x : E2}
+    (hx : x ∈ Aᶜ) (hUnbdd : ¬ Bornology.IsBounded (connectedComponentIn Aᶜ x)) :
+    IsOutsideComponentOf (connectedComponentIn Aᶜ x) A := by
+  refine ⟨isPreconnected_connectedComponentIn, ⟨x, mem_connectedComponentIn hx⟩,
+    connectedComponentIn_subset _ _, hUnbdd, ?_⟩
+  intro Q hQ hBQ hQA
+  exact (hQ.subset_connectedComponentIn (hBQ (mem_connectedComponentIn hx)) hQA).antisymm hBQ
+
 /-- UBD C is a maximal preconnected component of Cᶜ.
     Proof: jordan2c_53' shows all outside components merge into one (B₀).
     Hence UBD C = B₀ and inherits B₀'s maximality. -/
@@ -2507,10 +2515,15 @@ private lemma ump_top_segment_inter_curve_eq_singleton (D : Set E2)
 
 private lemma normalized_gap_point_not_in_UBD (C : Set E2) (hC : IsSimpleClosedCurve C)
     (hK : IsCompact C) (hmax : RealizeMaxDist a₀ b₀ C) :
-    ∃ x : E2, x ∈ Cᶜ ∧ x.x = 0 ∧ sBound C < x.y ∧ x.y < nBound C ∧ x ∉ UBD C := by
-  obtain ⟨Jc, Jd, l, _, x, hJc, hJd, hUnion, hInter, hUMPJc, hLMPJd,
-    hlJc, _, hlx, _, hxCc, _, _, hxx, hx_gt_neg3, hx_lt_3, hs_lt_x, hx_lt_n,
-    _, hdxJc, hlxJd⟩ :=
+    ∃ Jc Jd : Set E2, ∃ l k x : E2,
+      IsArc Jc a₀ b₀ ∧ IsArc Jd a₀ b₀ ∧ C = Jc ∪ Jd ∧ Jc ∩ Jd = {a₀, b₀} ∧
+      UMP C ∈ Jc ∧ LMP C ∈ Jd ∧ l ∈ Jc ∧ k ∈ Jd ∧ l.x = 0 ∧ k.x = 0 ∧
+      x ∈ Cᶜ ∧ x ∈ LSeg l k ∧ x ∉ ({l, k} : Set E2) ∧ x.x = 0 ∧
+      sBound C < x.y ∧ x.y < nBound C ∧ (LSeg l k \ {l, k}) ⊆ Cᶜ ∧ x ∉ UBD C := by
+  obtain ⟨Jc, Jd, l, k, x, hJc, hJd, hUnion, hInter, hUMPJc, hLMPJd,
+    hlJc, hkJd, hlx, hkx, hxCc, hxLk, hxNotEnds, hxx, hx_gt_neg3, hx_lt_3, hs_lt_x,
+    hx_lt_n,
+    hlkCompl, hdxJc, hlxJd⟩ :=
     normalized_gap_barrier_spec C hC hK hmax
   let c : E2 := E2.mk 0 3
   let d : E2 := E2.mk 0 (-3)
@@ -2678,12 +2691,13 @@ private lemma normalized_gap_point_not_in_UBD (C : Set E2) (hC : IsSimpleClosedC
       have hγDisjJd : Disjoint (Set.range γ) Jd :=
         path_trans_disjoint γ₃ η hγ₃DisjJd hηdisjJd
       exact path_top_bottom_meets_arc Jd hJd hJdSub γ hγRect hγDisjJd
-  exact ⟨x, hxCc, hxx, hs_lt_x, hx_lt_n, hxNotUBD⟩
+  exact ⟨Jc, Jd, l, k, x, hJc, hJd, hUnion, hInter, hUMPJc, hLMPJd, hlJc, hkJd,
+    hlx, hkx, hxCc, hxLk, hxNotEnds, hxx, hs_lt_x, hx_lt_n, hlkCompl, hxNotUBD⟩
 
 private lemma bdd_nonempty_normalized (C : Set E2) (hC : IsSimpleClosedCurve C)
     (hK : IsCompact C) (hmax : RealizeMaxDist a₀ b₀ C) :
     (BDD C).Nonempty := by
-  obtain ⟨x, hxCc, _, _, _, hxNotUBD⟩ :=
+  obtain ⟨_, _, _, _, x, _, _, _, _, _, _, _, _, _, _, hxCc, _, _, _, _, _, _, hxNotUBD⟩ :=
     normalized_gap_point_not_in_UBD C hC hK hmax
   have hxUnion : x ∈ BDD C ∪ UBD C := by
     rw [← bdd_ubd_partition C hC]
@@ -2693,6 +2707,201 @@ private lemma bdd_nonempty_normalized (C : Set E2) (hC : IsSimpleClosedCurve C)
     · exact hxBDD
     · exact False.elim (hxNotUBD hxUBD)
   exact ⟨x, hxBDD⟩
+
+private lemma normalized_gap_inside_component (C : Set E2) (hC : IsSimpleClosedCurve C)
+    (hK : IsCompact C) (hmax : RealizeMaxDist a₀ b₀ C) :
+    ∃ x : E2, x ∈ Cᶜ ∧ x.x = 0 ∧ sBound C < x.y ∧ x.y < nBound C ∧
+      IsInsideComponentOf (connectedComponentIn Cᶜ x) C := by
+  obtain ⟨_, _, _, _, x, _, _, _, _, _, _, _, _, _, _, hxCc, _, _, hxx, hs_lt_x, hx_lt_n,
+    _, hxNotUBD⟩ :=
+    normalized_gap_point_not_in_UBD C hC hK hmax
+  have hQbdd : Bornology.IsBounded (connectedComponentIn Cᶜ x) := by
+    by_contra hQunbdd
+    have hxUBD : x ∈ UBD C := by
+      refine ⟨connectedComponentIn Cᶜ x,
+        outsideComponent_of_unbounded_connectedComponent hxCc hQunbdd,
+        mem_connectedComponentIn hxCc⟩
+    exact hxNotUBD hxUBD
+  exact ⟨x, hxCc, hxx, hs_lt_x, hx_lt_n,
+    insideComponent_of_bounded_connectedComponent hxCc hQbdd⟩
+
+private lemma normalized_gap_component_contains_open_segment (C : Set E2)
+    (hC : IsSimpleClosedCurve C) (hK : IsCompact C)
+    (hmax : RealizeMaxDist a₀ b₀ C) :
+    ∃ Jc Jd : Set E2, ∃ l k x : E2,
+      IsArc Jc a₀ b₀ ∧ IsArc Jd a₀ b₀ ∧ C = Jc ∪ Jd ∧ Jc ∩ Jd = {a₀, b₀} ∧
+      UMP C ∈ Jc ∧ LMP C ∈ Jd ∧ l ∈ Jc ∧ k ∈ Jd ∧ l.x = 0 ∧ k.x = 0 ∧
+      x ∈ Cᶜ ∧ IsInsideComponentOf (connectedComponentIn Cᶜ x) C ∧
+      (LSeg l k \ {l, k}) ⊆ connectedComponentIn Cᶜ x := by
+  obtain ⟨Jc, Jd, l, k, x, hJc, hJd, hUnion, hInter, hUMPJc, hLMPJd, hlJc, hkJd,
+    hlx, hkx, hxCc, hxLk, hxNotEnds, _, _, _, hlkCompl, hxNotUBD⟩ :=
+    normalized_gap_point_not_in_UBD C hC hK hmax
+  have hQbdd : Bornology.IsBounded (connectedComponentIn Cᶜ x) := by
+    by_contra hQunbdd
+    have hxUBD : x ∈ UBD C := by
+      refine ⟨connectedComponentIn Cᶜ x,
+        outsideComponent_of_unbounded_connectedComponent hxCc hQunbdd,
+        mem_connectedComponentIn hxCc⟩
+    exact hxNotUBD hxUBD
+  have hQ : IsInsideComponentOf (connectedComponentIn Cᶜ x) C :=
+    insideComponent_of_bounded_connectedComponent hxCc hQbdd
+  have hSegQ : (LSeg l k \ {l, k}) ⊆ connectedComponentIn Cᶜ x := by
+    intro q hq
+    have hqSeg : q ∈ LSeg l k := hq.1
+    have hqNotEnds : q ∉ ({l, k} : Set E2) := hq.2
+    rcases hxLk with ⟨u, hu0, hu1, hxu⟩
+    rcases hqSeg with ⟨t, ht0, ht1, hqt⟩
+    have hlk : l ≠ k := by
+      intro hEq
+      have hxk : x = k := by
+        rw [hxu, hEq]
+        calc
+          (1 - u) • k + u • k = ((1 - u) + u) • k := by rw [← add_smul]
+          _ = k := by simp
+      apply hxNotEnds
+      simpa [Set.mem_insert_iff, Set.mem_singleton_iff, hxk]
+    have hu_ne0 : u ≠ 0 := by
+      intro hu_eq
+      apply hxNotEnds
+      simp only [Set.mem_insert_iff, Set.mem_singleton_iff]
+      left
+      rw [hxu, hu_eq]
+      simp
+    have hu_ne1 : u ≠ 1 := by
+      intro hu_eq
+      apply hxNotEnds
+      simp only [Set.mem_insert_iff, Set.mem_singleton_iff]
+      right
+      rw [hxu, hu_eq]
+      simp
+    have ht_ne0 : t ≠ 0 := by
+      intro ht_eq
+      apply hqNotEnds
+      simp only [Set.mem_insert_iff, Set.mem_singleton_iff]
+      left
+      rw [hqt, ht_eq]
+      simp
+    have ht_ne1 : t ≠ 1 := by
+      intro ht_eq
+      apply hqNotEnds
+      simp only [Set.mem_insert_iff, Set.mem_singleton_iff]
+      right
+      rw [hqt, ht_eq]
+      simp
+    have hu_pos : 0 < u := lt_of_le_of_ne hu0 hu_ne0.symm
+    have hu_lt1 : u < 1 := lt_of_le_of_ne hu1 hu_ne1
+    have ht_pos : 0 < t := lt_of_le_of_ne ht0 ht_ne0.symm
+    have ht_lt1 : t < 1 := lt_of_le_of_ne ht1 ht_ne1
+    have hsegSub : segment ℝ x q ⊆ Cᶜ := by
+      intro r hr
+      rcases hr with ⟨s, s', hs0, hs'0, hss', hrEq⟩
+      let v : ℝ := s * u + s' * t
+      have hv0 : 0 ≤ v := by
+        dsimp [v]
+        nlinarith
+      have hv1 : v ≤ 1 := by
+        dsimp [v]
+        nlinarith
+      have hv_pos : 0 < v := by
+        by_cases hs : s = 0
+        · subst hs
+          have hs'1 : s' = 1 := by linarith
+          have hv_eq : v = t := by
+            dsimp [v]
+            rw [hs'1]
+            ring
+          rw [hv_eq]
+          exact ht_pos
+        · have hs_pos : 0 < s := lt_of_le_of_ne hs0 (by intro hs0'; exact hs hs0'.symm)
+          have h1 : 0 < s * u := mul_pos hs_pos hu_pos
+          have h2 : 0 ≤ s' * t := mul_nonneg hs'0 ht0
+          dsimp [v]
+          linarith
+      have hv_lt1 : v < 1 := by
+        have hu_comp_pos : 0 < 1 - u := by linarith
+        have ht_comp_pos : 0 < 1 - t := by linarith
+        have hcomp : 1 - v = s * (1 - u) + s' * (1 - t) := by
+          dsimp [v]
+          nlinarith
+        by_cases hs : s = 0
+        · subst hs
+          have hs'1 : s' = 1 := by linarith
+          have hv_eq : v = t := by
+            dsimp [v]
+            rw [hs'1]
+            ring
+          rw [hv_eq]
+          exact ht_lt1
+        · have hs_pos : 0 < s := lt_of_le_of_ne hs0 (by intro hs0'; exact hs hs0'.symm)
+          have h1 : 0 < s * (1 - u) := mul_pos hs_pos hu_comp_pos
+          have h2 : 0 ≤ s' * (1 - t) := mul_nonneg hs'0 (le_of_lt ht_comp_pos)
+          have hcomp_pos : 0 < 1 - v := by
+            linarith
+          linarith
+      have hrEqLk : r = (1 - v) • l + v • k := by
+        dsimp [v]
+        rw [← hrEq, hxu, hqt]
+        calc
+          s • ((1 - u) • l + u • k) + s' • ((1 - t) • l + t • k)
+              = ((s * (1 - u)) • l + (s * u) • k) +
+                  ((s' * (1 - t)) • l + (s' * t) • k) := by
+                    simp [smul_add, smul_smul, mul_comm, mul_left_comm, mul_assoc]
+          _ = ((s * (1 - u)) • l + (s' * (1 - t)) • l) +
+                ((s * u) • k + (s' * t) • k) := by
+                  abel_nf
+          _ = (s * (1 - u) + s' * (1 - t)) • l + (s * u + s' * t) • k := by
+                rw [← add_smul, ← add_smul]
+          _ = (1 - v) • l + v • k := by
+                have hcoeff : s * (1 - u) + s' * (1 - t) = 1 - (s * u + s' * t) := by
+                  nlinarith [hss']
+                simp [v, hcoeff]
+      have hr_ne_l : r ≠ l := by
+        intro hr_eq
+        have hv_zero : v = 0 := by
+          have hsmul : v • (k - l) = 0 := by
+            calc
+              v • (k - l) = ((1 - v) • l + v • k) - l := by
+                ext i
+                fin_cases i
+                · simp [PiLp.add_apply, PiLp.smul_apply, smul_eq_mul]
+                  ring
+                · simp [PiLp.add_apply, PiLp.smul_apply, smul_eq_mul]
+                  ring
+              _ = 0 := by rw [← hrEqLk, hr_eq, sub_self]
+          rcases smul_eq_zero.mp hsmul with hv_zero | hkl_zero
+          · exact hv_zero
+          · exact False.elim (hlk (sub_eq_zero.mp hkl_zero).symm)
+        exact hv_pos.ne' hv_zero
+      have hr_ne_k : r ≠ k := by
+        intro hr_eq
+        have hv_one : v = 1 := by
+          have hsmul : (1 - v) • (l - k) = 0 := by
+            calc
+              (1 - v) • (l - k) = ((1 - v) • l + v • k) - k := by
+                ext i
+                fin_cases i
+                · simp [PiLp.add_apply, PiLp.smul_apply, smul_eq_mul]
+                  ring
+                · simp [PiLp.add_apply, PiLp.smul_apply, smul_eq_mul]
+                  ring
+              _ = 0 := by rw [← hrEqLk, hr_eq, sub_self]
+          rcases smul_eq_zero.mp hsmul with hv_zero | hlk_zero
+          · linarith
+          · exact False.elim (hlk (sub_eq_zero.mp hlk_zero))
+        exact hv_lt1.ne hv_one
+      apply hlkCompl
+      refine ⟨?_, ?_⟩
+      · exact ⟨v, hv0, hv1, hrEqLk⟩
+      · intro hrEnds
+        simp only [Set.mem_insert_iff, Set.mem_singleton_iff] at hrEnds
+        exact hrEnds.elim hr_ne_l hr_ne_k
+    have hsegPre : IsPreconnected (segment ℝ x q) :=
+      (convex_segment (𝕜 := ℝ) x q).isPreconnected
+    have hsegQ' : segment ℝ x q ⊆ connectedComponentIn Cᶜ x :=
+      hsegPre.subset_connectedComponentIn (left_mem_segment ℝ x q) hsegSub
+    exact hsegQ' (right_mem_segment ℝ x q)
+  exact ⟨Jc, Jd, l, k, x, hJc, hJd, hUnion, hInter, hUMPJc, hLMPJd, hlJc, hkJd,
+    hlx, hkx, hxCc, hQ, hSegQ⟩
 
 private lemma bdd_nonempty (C : Set E2) (hC : IsSimpleClosedCurve C)
     (hK : IsCompact C) : (BDD C).Nonempty := by
@@ -2720,10 +2929,607 @@ private lemma bdd_nonempty (C : Set E2) (hC : IsSimpleClosedCurve C)
   refine ⟨h.symm '' B, inside_component_preimage_homeomorph h hB, ?_⟩
   exact ⟨y, hyB, rfl⟩
 
+private lemma component_frontier_eq_curve (C : Set E2) (hC : IsSimpleClosedCurve C)
+    (P : Set E2) (hP : IsPreconnected P ∧ P.Nonempty ∧ P ⊆ Cᶜ ∧
+      ∀ Q, IsPreconnected Q → P ⊆ Q → Q ⊆ Cᶜ → Q = P)
+    (hPproper : P ≠ Cᶜ) : frontier P = C := by
+  have hC' := hC
+  obtain ⟨f, _, hfcont, hfrange⟩ := hC
+  have hCclosed : IsClosed C := hfrange ▸ (isCompact_range hfcont).isClosed
+  have hPopen : IsOpen P :=
+    component_open_in_plane C hCclosed P hP.1 hP.2.1 hP.2.2.1 hP.2.2.2
+  apply Set.Subset.antisymm
+  · exact frontier_component_subset_curve C hCclosed P hPopen hP.1 hP.2.1 hP.2.2.1 hP.2.2.2
+  · intro c hc
+    rw [← closure_diff_interior, hPopen.interior_eq]
+    have hccl : c ∈ closure P :=
+      scc_component_closure_of_jordan C hC' P hP.1 hP.2.1 hP.2.2.1 hP.2.2.2 hPproper c hc
+    refine ⟨hccl, ?_⟩
+    intro hcP
+    exact hP.2.2.1 hcP hc
+
+private lemma inside_component_ne_compl (C : Set E2) (hK : IsCompact C)
+    {P : Set E2} (hP : IsInsideComponentOf P C) : P ≠ Cᶜ := by
+  intro hEq
+  rw [hEq] at hP
+  have hUnivBdd : Bornology.IsBounded (Set.univ : Set E2) := by
+    rw [← Set.union_compl_self C]
+    exact hK.isBounded.union hP.2.2.2.1
+  rw [Metric.isBounded_iff] at hUnivBdd
+  obtain ⟨D, hD⟩ := hUnivBdd
+  have hfar := hD (Set.mem_univ (0 : E2))
+    (Set.mem_univ ((|D| + 2) • EuclideanSpace.single 0 (1 : ℝ)))
+  simp only [dist_zero_left, norm_smul, PiLp.norm_single, norm_one, mul_one] at hfar
+  rw [Real.norm_eq_abs, abs_of_nonneg (by linarith [abs_nonneg D])] at hfar
+  linarith [le_abs_self D]
+
+private lemma inside_component_frontier_eq_curve (C : Set E2) (hC : IsSimpleClosedCurve C)
+    (hK : IsCompact C) {P : Set E2} (hP : IsInsideComponentOf P C) : frontier P = C := by
+  exact component_frontier_eq_curve C hC P
+    ⟨hP.1, hP.2.1, hP.2.2.1, hP.2.2.2.2⟩
+    (inside_component_ne_compl C hK hP)
+
+private lemma inside_component_isPathConnected (C : Set E2) (hC : IsSimpleClosedCurve C)
+    {P : Set E2} (hP : IsInsideComponentOf P C) : IsPathConnected P := by
+  have hPconn : IsConnected P := ⟨hP.2.1, hP.1⟩
+  obtain ⟨f, _, hfcont, hfrange⟩ := hC
+  have hCclosed : IsClosed C := hfrange ▸ (isCompact_range hfcont).isClosed
+  have hPopen : IsOpen P :=
+    component_open_in_plane C hCclosed P hP.1 hP.2.1 hP.2.2.1 hP.2.2.2.2
+  exact hPopen.isConnected_iff_isPathConnected.mp hPconn
+
+private lemma inside_components_eq_of_nonempty_intersection (C : Set E2)
+    {P Q : Set E2} (hP : IsInsideComponentOf P C) (hQ : IsInsideComponentOf Q C)
+    (hPQ : (P ∩ Q).Nonempty) : P = Q := by
+  have hUnionPre : IsPreconnected (P ∪ Q) := hP.1.union' hPQ hQ.1
+  have hUnionSub : P ∪ Q ⊆ Cᶜ := Set.union_subset hP.2.2.1 hQ.2.2.1
+  have hQsubP : Q ⊆ P := by
+    have hEq : P ∪ Q = P := hP.2.2.2.2 (P ∪ Q) hUnionPre Set.subset_union_left hUnionSub
+    rw [← hEq]
+    exact Set.subset_union_right
+  exact hQ.2.2.2.2 P hP.1 hQsubP hP.2.2.1
+
+private lemma north_halfline_UMP_sub_UBD_local (C : Set E2) (hK : IsCompact C) :
+    northHalfline (UMP C) \ {UMP C} ⊆ UBD C := by
+  intro q ⟨hqNorth, _⟩
+  simp only [northHalfline, Set.mem_setOf_eq] at hqNorth
+  have hqx : q.x = (UMP C).x := hqNorth.1
+  have hqy : q.y > (UMP C).y := hqNorth.2
+  apply mem_UBD_of_above C (UMP C).x q.y
+  · intro z hzx hzy hzC
+    have hmid : (UMP C).x = (eBound C + wBound C) / 2 := by
+      simp only [UMP, E2.x_mk]
+    have hzSlice : z ∈ C ∩ verticalLine ((eBound C + wBound C) / 2) :=
+      ⟨hzC, by rwa [← hmid]⟩
+    have hsliceCompact : IsCompact (C ∩ verticalLine ((eBound C + wBound C) / 2)) :=
+      hK.inter_right (isClosed_eq continuous_E2_x continuous_const)
+    have hBdd : BddAbove (E2.y '' (C ∩ verticalLine ((eBound C + wBound C) / 2))) :=
+      (hsliceCompact.image continuous_E2_y).bddAbove
+    have hzyLe : z.y ≤ (UMP C).y := by
+      show E2.y z ≤ E2.y (UMP C)
+      simp only [UMP, E2.y_mk]
+      exact le_csSup hBdd ⟨z, hzSlice, rfl⟩
+    linarith
+  · exact hqx
+  · exact le_refl _
+
+private lemma south_halfline_LMP_sub_UBD_local (C : Set E2) (hK : IsCompact C) :
+    southHalfline (LMP C) \ {LMP C} ⊆ UBD C := by
+  intro q ⟨hqSouth, _⟩
+  simp only [southHalfline, Set.mem_setOf_eq] at hqSouth
+  have hqx : q.x = (LMP C).x := hqSouth.1
+  have hqy : q.y < (LMP C).y := hqSouth.2
+  apply mem_UBD_of_below C (LMP C).x q.y
+  · intro z hzx hzy hzC
+    have hmid : (LMP C).x = (eBound C + wBound C) / 2 := by
+      simp only [LMP, E2.x_mk]
+    have hzSlice : z ∈ C ∩ verticalLine ((eBound C + wBound C) / 2) :=
+      ⟨hzC, by rwa [← hmid]⟩
+    have hsliceCompact : IsCompact (C ∩ verticalLine ((eBound C + wBound C) / 2)) :=
+      hK.inter_right (isClosed_eq continuous_E2_x continuous_const)
+    have hBdd : BddBelow (E2.y '' (C ∩ verticalLine ((eBound C + wBound C) / 2))) :=
+      (hsliceCompact.image continuous_E2_y).bddBelow
+    have hzyGe : (LMP C).y ≤ z.y := by
+      show E2.y (LMP C) ≤ E2.y z
+      simp only [LMP, E2.y_mk]
+      exact csInf_le hBdd ⟨z, hzSlice, rfl⟩
+    linarith
+  · exact hqx
+  · exact le_refl _
+
+private lemma top_segment_disjoint_inside_component (C : Set E2)
+    (hC : IsSimpleClosedCurve C) (hK : IsCompact C)
+    (hmax : RealizeMaxDist a₀ b₀ C)
+    {P : Set E2} (hP : IsInsideComponentOf P C) :
+    Disjoint (LSeg (E2.mk 0 3) (UMP C)) P := by
+  rw [Set.disjoint_left]
+  intro x hxL hxPmem
+  have hLsub : LSeg (E2.mk 0 3) (UMP C) ⊆ northHalfline (UMP C) ∪ {UMP C} :=
+    jordan_th87 C hC hmax hK
+  rcases hLsub hxL with hxN | hxUMP
+  · have hxC : x ∉ C := hP.2.2.1 hxPmem
+    have hxNorth : x ∈ northHalfline (UMP C) \ {UMP C} := by
+      refine ⟨hxN, ?_⟩
+      intro hxeq
+      rw [Set.mem_singleton_iff] at hxeq
+      exact hxC (hxeq ▸ UMP_mem C hC hK hmax)
+    have hxUBD : x ∈ UBD C := north_halfline_UMP_sub_UBD_local C hK hxNorth
+    have hxBDD : x ∈ BDD C := ⟨P, hP, hxPmem⟩
+    exact Set.disjoint_left.mp (bdd_ubd_disjoint C hC) hxBDD hxUBD
+  · rw [Set.mem_singleton_iff] at hxUMP
+    exact hP.2.2.1 hxPmem (hxUMP ▸ UMP_mem C hC hK hmax)
+
+private lemma bottom_segment_disjoint_inside_component (C : Set E2)
+    (hC : IsSimpleClosedCurve C) (hK : IsCompact C)
+    (hmax : RealizeMaxDist a₀ b₀ C)
+    {P : Set E2} (hP : IsInsideComponentOf P C) :
+    Disjoint (LSeg (LMP C) (E2.mk 0 (-3))) P := by
+  rw [Set.disjoint_left]
+  intro x hxL hxPmem
+  have hLsub : LSeg (LMP C) (E2.mk 0 (-3)) ⊆ southHalfline (LMP C) ∪ {LMP C} :=
+    jordan_th88 C hC hmax hK
+  rcases hLsub hxL with hxS | hxLMP
+  · have hxC : x ∉ C := hP.2.2.1 hxPmem
+    have hxSouth : x ∈ southHalfline (LMP C) \ {LMP C} := by
+      refine ⟨hxS, ?_⟩
+      intro hxeq
+      rw [Set.mem_singleton_iff] at hxeq
+      exact hxC (hxeq ▸ LMP_mem C hC hK hmax)
+    have hxUBD : x ∈ UBD C := south_halfline_LMP_sub_UBD_local C hK hxSouth
+    have hxBDD : x ∈ BDD C := ⟨P, hP, hxPmem⟩
+    exact Set.disjoint_left.mp (bdd_ubd_disjoint C hC) hxBDD hxUBD
+  · rw [Set.mem_singleton_iff] at hxLMP
+    exact hP.2.2.1 hxPmem (hxLMP ▸ LMP_mem C hC hK hmax)
+
+private lemma inside_component_subset_rectangle (C : Set E2) (hC : IsSimpleClosedCurve C)
+    (hK : IsCompact C) (hmax : RealizeMaxDist a₀ b₀ C)
+    {P : Set E2} (hP : IsInsideComponentOf P C) :
+    P ⊆ ClosedInsideOfRectangle (-1) 1 (-3) 3 := by
+  simp only [ClosedInsideOfRectangle, Trectangle]
+  intro x hxP
+  simp only [Set.mem_setOf_eq]
+  have hCsub : C ⊆ Trectangle (-1) 1 (-3) 3 := by
+    intro p hp
+    simp only [Trectangle, Set.mem_setOf_eq]
+    have hxa := coord_bound_from_maxdist p C hp hmax 0 b₀ hmax.2.1
+    have hxb := coord_bound_from_maxdist p C hp hmax 0 a₀ hmax.1
+    have hya := coord_bound_from_maxdist p C hp hmax 1 a₀ hmax.1
+    rw [b₀_coord0, Real.dist_eq] at hxa
+    rw [a₀_coord0, Real.dist_eq] at hxb
+    rw [a₀_coord1, Real.dist_eq, sub_zero] at hya
+    exact ⟨by simp only [E2.x]; linarith [(abs_le.mp hxa).1],
+      by simp only [E2.x]; linarith [(abs_le.mp hxb).2],
+      by simp only [E2.y]; linarith [(abs_le.mp hya).1],
+      by simp only [E2.y]; linarith [(abs_le.mp hya).2]⟩
+  have hCompSub : (Trectangle (-1) 1 (-3) 3)ᶜ ⊆ Cᶜ := Set.compl_subset_compl.mpr hCsub
+  have hxCc : x ∈ Cᶜ := hP.2.2.1 hxP
+  by_contra hxnrect
+  simp only [not_and_or, not_le] at hxnrect
+  suffices ∃ H : Set E2, IsPreconnected H ∧ ¬Bornology.IsBounded H ∧ H ⊆ Cᶜ ∧ x ∈ H by
+    obtain ⟨H, hHpre, hHunbdd, hHsub, hxH⟩ := this
+    have hInter : (P ∩ H).Nonempty := ⟨x, hxP, hxH⟩
+    have hUnionPre : IsPreconnected (P ∪ H) := hP.1.union' hInter hHpre
+    have hUnionSub : P ∪ H ⊆ Cᶜ := Set.union_subset hP.2.2.1 hHsub
+    have hEq : P ∪ H = P := hP.2.2.2.2 (P ∪ H) hUnionPre Set.subset_union_left hUnionSub
+    have hHsubP : H ⊆ P := by
+      rw [← hEq]
+      exact Set.subset_union_right
+    exact hHunbdd (hP.2.2.2.1.subset hHsubP)
+  rcases hxnrect with hlt | hgt | hlt | hgt
+  · exact ⟨{p : E2 | E2.x p < -1},
+      (convex_halfSpace_lt (EuclideanSpace.projₗ (𝕜 := ℝ) (0 : Fin 2)).isLinear (-1)).isPreconnected,
+      by
+        intro hbdd
+        rw [Metric.isBounded_iff] at hbdd
+        obtain ⟨D, hD⟩ := hbdd
+        have h1 : E2.mk (-2 : ℝ) 0 ∈ {p : E2 | E2.x p < -1} := by simp [E2.x_mk]
+        have h2 : E2.mk (-3 : ℝ) 0 ∈ {p : E2 | E2.x p < -1} := by simp [E2.x_mk]
+        have hDge : D ≥ 1 := by
+          have hcoord :=
+            PiLp.dist_apply_le (E2.mk (-2 : ℝ) 0) (E2.mk (-3 : ℝ) 0) (0 : Fin 2)
+          have hx2 : (E2.mk (-2 : ℝ) 0 : E2) (0 : Fin 2) = (-2 : ℝ) := E2.x_mk (-2) 0
+          have hx3 : (E2.mk (-3 : ℝ) 0 : E2) (0 : Fin 2) = (-3 : ℝ) := E2.x_mk (-3) 0
+          rw [hx2, hx3, Real.dist_eq] at hcoord
+          norm_num at hcoord
+          nlinarith [hD h1 h2, hcoord]
+        have h3 : E2.mk (-(D + 3) : ℝ) 0 ∈ {p : E2 | E2.x p < -1} := by
+          simp only [Set.mem_setOf_eq, E2.x_mk]
+          linarith
+        have hcoord : D + 1 ≤ dist (E2.mk (-2 : ℝ) 0) (E2.mk (-(D + 3) : ℝ) 0) := by
+          have hcoord' : |(-2 : ℝ) - (-(D + 3) : ℝ)| ≤
+              dist (E2.mk (-2 : ℝ) 0) (E2.mk (-(D + 3) : ℝ) 0) := by
+            simpa [E2.x_mk, Real.dist_eq] using
+              (PiLp.dist_apply_le (E2.mk (-2 : ℝ) 0) (E2.mk (-(D + 3) : ℝ) 0) (0 : Fin 2))
+          have hcalc : (-2 : ℝ) - (-(D + 3) : ℝ) = D + 1 := by ring
+          rw [hcalc, abs_of_nonneg (by linarith [hDge])] at hcoord'
+          exact hcoord'
+        linarith [hD h1 h3, hcoord],
+      fun p hp => hCompSub (by
+        simp only [Trectangle, Set.mem_compl_iff, Set.mem_setOf_eq, not_and_or, not_le]
+        exact Or.inl hp),
+      hlt⟩
+  · exact ⟨{p : E2 | E2.x p > 1},
+      (convex_halfSpace_gt (EuclideanSpace.projₗ (𝕜 := ℝ) (0 : Fin 2)).isLinear 1).isPreconnected,
+      by
+        intro hbdd
+        rw [Metric.isBounded_iff] at hbdd
+        obtain ⟨D, hD⟩ := hbdd
+        have h1 : E2.mk (2 : ℝ) 0 ∈ {p : E2 | E2.x p > 1} := by simp [E2.x_mk]
+        have h2 : E2.mk (3 : ℝ) 0 ∈ {p : E2 | E2.x p > 1} := by simp [E2.x_mk]
+        have hDge : D ≥ 1 := by
+          have hcoord : |(2 : ℝ) - (3 : ℝ)| ≤ dist (E2.mk (2 : ℝ) 0) (E2.mk (3 : ℝ) 0) := by
+            simpa [E2.x_mk, Real.dist_eq] using
+              (PiLp.dist_apply_le (E2.mk (2 : ℝ) 0) (E2.mk (3 : ℝ) 0) (0 : Fin 2))
+          norm_num at hcoord
+          nlinarith [hD h1 h2, hcoord]
+        have h3 : E2.mk (D + 3 : ℝ) 0 ∈ {p : E2 | E2.x p > 1} := by
+          simp only [Set.mem_setOf_eq, E2.x_mk]
+          linarith
+        have hcoord : D + 1 ≤ dist (E2.mk (2 : ℝ) 0) (E2.mk (D + 3 : ℝ) 0) := by
+          have hcoord' : |(2 : ℝ) - (D + 3 : ℝ)| ≤ dist (E2.mk (2 : ℝ) 0) (E2.mk (D + 3 : ℝ) 0) := by
+            simpa [E2.x_mk, Real.dist_eq] using
+              (PiLp.dist_apply_le (E2.mk (2 : ℝ) 0) (E2.mk (D + 3 : ℝ) 0) (0 : Fin 2))
+          have hcalc : (2 : ℝ) - (D + 3 : ℝ) = -(D + 1) := by ring
+          rw [hcalc, abs_of_nonpos (by linarith [hDge])] at hcoord'
+          have hcalc' : -(-(D + 1 : ℝ)) = D + 1 := by ring
+          simpa [hcalc'] using hcoord'
+        linarith [hD h1 h3, hcoord],
+      fun p hp => hCompSub (by
+        simp only [Trectangle, Set.mem_compl_iff, Set.mem_setOf_eq, not_and_or, not_le]
+        exact Or.inr (Or.inl hp)),
+      hgt⟩
+  · exact ⟨{p : E2 | E2.y p < -3},
+      (convex_halfSpace_lt (EuclideanSpace.projₗ (𝕜 := ℝ) (1 : Fin 2)).isLinear (-3)).isPreconnected,
+      by
+        intro hbdd
+        rw [Metric.isBounded_iff] at hbdd
+        obtain ⟨D, hD⟩ := hbdd
+        have h1 : E2.mk 0 (-4 : ℝ) ∈ {p : E2 | E2.y p < -3} := by norm_num [E2.y_mk]
+        have h2 : E2.mk 0 (-5 : ℝ) ∈ {p : E2 | E2.y p < -3} := by norm_num [E2.y_mk]
+        have hDge : D ≥ 1 := by
+          have hcoord :=
+            PiLp.dist_apply_le (E2.mk 0 (-4 : ℝ)) (E2.mk 0 (-5 : ℝ)) (1 : Fin 2)
+          have hy4 : (E2.mk 0 (-4 : ℝ) : E2) (1 : Fin 2) = (-4 : ℝ) := E2.y_mk 0 (-4)
+          have hy5 : (E2.mk 0 (-5 : ℝ) : E2) (1 : Fin 2) = (-5 : ℝ) := E2.y_mk 0 (-5)
+          rw [hy4, hy5, Real.dist_eq] at hcoord
+          norm_num at hcoord
+          nlinarith [hD h1 h2, hcoord]
+        have h3 : E2.mk 0 (-(D + 5) : ℝ) ∈ {p : E2 | E2.y p < -3} := by
+          simp only [Set.mem_setOf_eq, E2.y_mk]
+          linarith
+        have hcoord : D + 1 ≤ dist (E2.mk 0 (-4 : ℝ)) (E2.mk 0 (-(D + 5) : ℝ)) := by
+          have hcoord' : |(-4 : ℝ) - (-(D + 5) : ℝ)| ≤
+              dist (E2.mk 0 (-4 : ℝ)) (E2.mk 0 (-(D + 5) : ℝ)) := by
+            simpa [E2.y_mk, Real.dist_eq] using
+              (PiLp.dist_apply_le (E2.mk 0 (-4 : ℝ)) (E2.mk 0 (-(D + 5) : ℝ)) (1 : Fin 2))
+          have hcalc : (-4 : ℝ) - (-(D + 5) : ℝ) = D + 1 := by ring
+          rw [hcalc, abs_of_nonneg (by linarith [hDge])] at hcoord'
+          exact hcoord'
+        linarith [hD h1 h3, hcoord],
+      fun p hp => hCompSub (by
+        simp only [Trectangle, Set.mem_compl_iff, Set.mem_setOf_eq, not_and_or, not_le]
+        exact Or.inr (Or.inr (Or.inl hp))),
+      hlt⟩
+  · exact ⟨{p : E2 | E2.y p > 3},
+      (convex_halfSpace_gt (EuclideanSpace.projₗ (𝕜 := ℝ) (1 : Fin 2)).isLinear 3).isPreconnected,
+      by
+        intro hbdd
+        rw [Metric.isBounded_iff] at hbdd
+        obtain ⟨D, hD⟩ := hbdd
+        have h1 : E2.mk 0 (4 : ℝ) ∈ {p : E2 | E2.y p > 3} := by norm_num [E2.y_mk]
+        have h2 : E2.mk 0 (5 : ℝ) ∈ {p : E2 | E2.y p > 3} := by norm_num [E2.y_mk]
+        have hDge : D ≥ 1 := by
+          have hcoord : |(4 : ℝ) - (5 : ℝ)| ≤ dist (E2.mk 0 (4 : ℝ)) (E2.mk 0 (5 : ℝ)) := by
+            simpa [E2.y_mk, Real.dist_eq] using
+              (PiLp.dist_apply_le (E2.mk 0 (4 : ℝ)) (E2.mk 0 (5 : ℝ)) (1 : Fin 2))
+          norm_num at hcoord
+          nlinarith [hD h1 h2, hcoord]
+        have h3 : E2.mk 0 (D + 5 : ℝ) ∈ {p : E2 | E2.y p > 3} := by
+          simp only [Set.mem_setOf_eq, E2.y_mk]
+          linarith
+        have hcoord : D + 1 ≤ dist (E2.mk 0 (4 : ℝ)) (E2.mk 0 (D + 5 : ℝ)) := by
+          have hcoord' : |(4 : ℝ) - (D + 5 : ℝ)| ≤ dist (E2.mk 0 (4 : ℝ)) (E2.mk 0 (D + 5 : ℝ)) := by
+            simpa [E2.y_mk, Real.dist_eq] using
+              (PiLp.dist_apply_le (E2.mk 0 (4 : ℝ)) (E2.mk 0 (D + 5 : ℝ)) (1 : Fin 2))
+          have hcalc : (4 : ℝ) - (D + 5 : ℝ) = -(D + 1) := by ring
+          rw [hcalc, abs_of_nonpos (by linarith [hDge])] at hcoord'
+          have hcalc' : -(-(D + 1 : ℝ)) = D + 1 := by ring
+          simpa [hcalc'] using hcoord'
+        linarith [hD h1 h3, hcoord],
+      fun p hp => hCompSub (by
+        simp only [Trectangle, Set.mem_compl_iff, Set.mem_setOf_eq, not_and_or, not_le]
+        exact Or.inr (Or.inr (Or.inr hp))),
+      hgt⟩
+
 private lemma bdd_preconnected_normalized (C : Set E2)
     (hC : IsSimpleClosedCurve C) (hK : IsCompact C)
     (hmax : RealizeMaxDist a₀ b₀ C) : IsPreconnected (BDD C) := by
-  sorry
+  obtain ⟨Jc, Jd, l, k, x, hJc, hJd, hUnion, hInter, hUMPJc, hLMPJd,
+    hlJc, hkJd, hlx, hkx, hxCc, hQ0, hSegQ0⟩ :=
+    normalized_gap_component_contains_open_segment C hC hK hmax
+  let Q : Set E2 := connectedComponentIn Cᶜ x
+  have hQ : IsInsideComponentOf Q C := by
+    simpa [Q] using hQ0
+  have hSegQ : (LSeg l k \ ({l, k} : Set E2)) ⊆ Q := by
+    simpa [Q] using hSegQ0
+  let c : E2 := E2.mk 0 3
+  let d : E2 := E2.mk 0 (-3)
+  let m : E2 := UMP C
+  let j : E2 := LMP C
+  have hCsubRect : C ⊆ Trectangle (-1) 1 (-3) 3 := jordan_th71 C hmax
+  have hJcSub : Jc ⊆ Trectangle (-1) 1 (-3) 3 := by
+    intro p hp
+    exact hCsubRect (by rw [hUnion]; exact Or.inl hp)
+  have hJdSub : Jd ⊆ Trectangle (-1) 1 (-3) 3 := by
+    intro p hp
+    exact hCsubRect (by rw [hUnion]; exact Or.inr hp)
+  have hmC : m ∈ C := by
+    simpa [m] using UMP_mem C hC hK hmax
+  have hjC : j ∈ C := by
+    simpa [j] using LMP_mem C hC hK hmax
+  have hmT : m ∈ Trectangle (-1) 1 (-3) 3 := hCsubRect hmC
+  have hjT : j ∈ Trectangle (-1) 1 (-3) 3 := hCsubRect hjC
+  have haT : a₀ ∈ Trectangle (-1) 1 (-3) 3 := hCsubRect hmax.1
+  have hbT : b₀ ∈ Trectangle (-1) 1 (-3) 3 := hCsubRect hmax.2.1
+  have x_zero_ne_a : ∀ {p : E2}, p.x = 0 → p ≠ a₀ := by
+    intro p hp0 hEq
+    have : p.x = (-1 : ℝ) := by
+      simpa [E2.x, a₀_coord0] using congrArg E2.x hEq
+    rw [hp0] at this
+    norm_num at this
+  have x_zero_ne_b : ∀ {p : E2}, p.x = 0 → p ≠ b₀ := by
+    intro p hp0 hEq
+    have : p.x = (1 : ℝ) := by
+      simpa [E2.x, b₀_coord0] using congrArg E2.x hEq
+    rw [hp0] at this
+    norm_num at this
+  have hmx : m.x = 0 := by
+    simpa [m] using jordan_th81 C hmax
+  have hjx : j.x = 0 := by
+    simpa [j] using jordan_th82 C hmax
+  have hmneA : m ≠ a₀ := x_zero_ne_a hmx
+  have hmneB : m ≠ b₀ := x_zero_ne_b hmx
+  have hjneA : j ≠ a₀ := x_zero_ne_a hjx
+  have hjneB : j ≠ b₀ := x_zero_ne_b hjx
+  have hla : l ≠ a₀ := x_zero_ne_a hlx
+  have hlb : l ≠ b₀ := x_zero_ne_b hlx
+  have hka : k ≠ a₀ := x_zero_ne_a hkx
+  have hkb : k ≠ b₀ := x_zero_ne_b hkx
+  have hVerticalDisjAB :
+      ∀ {p q : E2}, p.x = 0 → q.x = 0 →
+        Disjoint (LSeg p q) ({a₀, b₀} : Set E2) := by
+    intro p q hp0 hq0
+    rw [Set.disjoint_left]
+    intro y hySeg hyAB
+    have hyx : y.x = 0 := by
+      calc
+        y.x = p.x := x_eq_of_mem_LSeg_vertical (by calc
+          p.x = 0 := hp0
+          _ = q.x := hq0.symm) hySeg
+        _ = 0 := hp0
+    rcases (by simpa [Set.mem_insert_iff, Set.mem_singleton_iff] using hyAB : y = a₀ ∨ y = b₀) with hya | hyb
+    · exact x_zero_ne_a hyx hya
+    · exact x_zero_ne_b hyx hyb
+  have hSegFromCenterBall :
+      ∀ {p q : E2} {r : ℝ}, q ∈ Metric.ball p r →
+        Set.range (segPath p q) ⊆ Metric.ball p r := by
+    intro p q r hq y hy
+    rw [segPath_range] at hy
+    rcases hy with ⟨t, ht0, ht1, rfl⟩
+    rw [Metric.mem_ball] at hq ⊢
+    rw [dist_eq_norm] at hq ⊢
+    have hEq : (1 - t) • p + t • q - p = t • (q - p) := by
+      ext i
+      fin_cases i <;> simp [PiLp.add_apply, PiLp.smul_apply, smul_eq_mul] <;> ring
+    rw [hEq, norm_smul, Real.norm_of_nonneg ht0]
+    nlinarith [hq, ht1, norm_nonneg (q - p)]
+  have hUnique : ∀ {P : Set E2}, IsInsideComponentOf P C → P = Q := by
+    intro P hP
+    by_contra hPQ
+    have hPpath : IsPathConnected P := inside_component_isPathConnected C hC hP
+    have hPrect : P ⊆ Trectangle (-1) 1 (-3) 3 :=
+      inside_component_subset_rectangle C hC hK hmax hP
+    have hPcmDisjP : Disjoint (Set.range (segPath c m)) P := by
+      simpa [c, m, segPath_range] using
+        top_segment_disjoint_inside_component C hC hK hmax hP
+    obtain ⟨fml, hfml_cont, hfml0, hfml1, hfml_sub, hfml_miss⟩ :=
+      arc_path_avoids_endpoints Jc a₀ b₀ m l hJc hUMPJc hlJc hmneA hmneB hla hlb
+    let Pml : Path m l := {
+      toFun := fml
+      continuous_toFun := hfml_cont
+      source' := hfml0
+      target' := hfml1
+    }
+    have hPmlRect : Set.range Pml ⊆ Trectangle (-1) 1 (-3) 3 := by
+      intro y hy
+      exact hJcSub (hfml_sub (by simpa [Pml] using hy))
+    have hPmlDisjP : Disjoint (Set.range Pml) P := by
+      rw [Set.disjoint_left]
+      intro y hyPml hyPmem
+      have hyJc : y ∈ Jc := hfml_sub (by simpa [Pml] using hyPml)
+      exact hP.2.2.1 hyPmem (by rw [hUnion]; exact Or.inl hyJc)
+    have hQPDisj : Disjoint Q P := by
+      rw [Set.disjoint_left]
+      intro y hyQ hyPmem
+      exact hPQ (inside_components_eq_of_nonempty_intersection C hP hQ ⟨y, hyPmem, hyQ⟩)
+    have hSegOpenDisjP : Disjoint (LSeg l k \ ({l, k} : Set E2)) P :=
+      hQPDisj.mono_left hSegQ
+    have hPlkDisjP : Disjoint (Set.range (segPath l k)) P := by
+      rw [segPath_range, Set.disjoint_left]
+      intro y hySeg hyPmem
+      by_cases hyEnds : y ∈ ({l, k} : Set E2)
+      · have hyC : y ∈ C := by
+          rcases (by simpa [Set.mem_insert_iff, Set.mem_singleton_iff] using hyEnds : y = l ∨ y = k) with hyl | hyk
+          · rw [hyl, hUnion]
+            exact Or.inl hlJc
+          · rw [hyk, hUnion]
+            exact Or.inr hkJd
+        exact hP.2.2.1 hyPmem hyC
+      · exact Set.disjoint_left.mp hSegOpenDisjP ⟨hySeg, hyEnds⟩ hyPmem
+    obtain ⟨fkj, hfkj_cont, hfkj0, hfkj1, hfkj_sub, hfkj_miss⟩ :=
+      arc_path_avoids_endpoints Jd a₀ b₀ k j hJd hkJd hLMPJd hka hkb hjneA hjneB
+    let Pkj : Path k j := {
+      toFun := fkj
+      continuous_toFun := hfkj_cont
+      source' := hfkj0
+      target' := hfkj1
+    }
+    have hPkjRect : Set.range Pkj ⊆ Trectangle (-1) 1 (-3) 3 := by
+      intro y hy
+      exact hJdSub (hfkj_sub (by simpa [Pkj] using hy))
+    have hPkjDisjP : Disjoint (Set.range Pkj) P := by
+      rw [Set.disjoint_left]
+      intro y hyPkj hyPmem
+      have hyJd : y ∈ Jd := hfkj_sub (by simpa [Pkj] using hyPkj)
+      exact hP.2.2.1 hyPmem (by rw [hUnion]; exact Or.inr hyJd)
+    have hPjdDisjP : Disjoint (Set.range (segPath j d)) P := by
+      simpa [j, d, segPath_range] using
+        bottom_segment_disjoint_inside_component C hC hK hmax hP
+    let beta1 : Path c l := (segPath c m).trans Pml
+    let beta2 : Path c k := beta1.trans (segPath l k)
+    let beta3 : Path c j := beta2.trans Pkj
+    let beta : Path c d := beta3.trans (segPath j d)
+    have hPcmRect : Set.range (segPath c m) ⊆ Trectangle (-1) 1 (-3) 3 := by
+      rw [segPath_range]
+      exact lseg_subset_trectangle (by simp [c, Trectangle, E2.x_mk, E2.y_mk]) hmT
+    have hPlkRect : Set.range (segPath l k) ⊆ Trectangle (-1) 1 (-3) 3 := by
+      rw [segPath_range]
+      exact lseg_subset_trectangle (hJcSub hlJc) (hJdSub hkJd)
+    have hPjdRect : Set.range (segPath j d) ⊆ Trectangle (-1) 1 (-3) 3 := by
+      rw [segPath_range]
+      exact lseg_subset_trectangle hjT (by simp [d, Trectangle, E2.x_mk, E2.y_mk])
+    have hBeta1Rect : Set.range beta1 ⊆ Trectangle (-1) 1 (-3) 3 :=
+      path_trans_range_subset (segPath c m) Pml hPcmRect hPmlRect
+    have hBeta2Rect : Set.range beta2 ⊆ Trectangle (-1) 1 (-3) 3 :=
+      path_trans_range_subset beta1 (segPath l k) hBeta1Rect hPlkRect
+    have hBeta3Rect : Set.range beta3 ⊆ Trectangle (-1) 1 (-3) 3 :=
+      path_trans_range_subset beta2 Pkj hBeta2Rect hPkjRect
+    have hBetaRect : Set.range beta ⊆ Trectangle (-1) 1 (-3) 3 :=
+      path_trans_range_subset beta3 (segPath j d) hBeta3Rect hPjdRect
+    have hBeta1DisjP : Disjoint (Set.range beta1) P :=
+      path_trans_disjoint (segPath c m) Pml hPcmDisjP hPmlDisjP
+    have hBeta2DisjP : Disjoint (Set.range beta2) P :=
+      path_trans_disjoint beta1 (segPath l k) hBeta1DisjP hPlkDisjP
+    have hBeta3DisjP : Disjoint (Set.range beta3) P :=
+      path_trans_disjoint beta2 Pkj hBeta2DisjP hPkjDisjP
+    have hBetaDisjP : Disjoint (Set.range beta) P :=
+      path_trans_disjoint beta3 (segPath j d) hBeta3DisjP hPjdDisjP
+    have hPcmDisjAB : Disjoint (Set.range (segPath c m)) ({a₀, b₀} : Set E2) := by
+      simpa [c, m, segPath_range] using
+        hVerticalDisjAB (by simp [c, E2.x_mk]) hmx
+    have hPmlDisjAB : Disjoint (Set.range Pml) ({a₀, b₀} : Set E2) := by
+      rw [Set.disjoint_left]
+      intro y hyPml hyAB
+      have hyRange : y ∈ Set.range fml := by
+        simpa [Pml] using hyPml
+      have : y ∈ Set.range fml ∩ ({a₀, b₀} : Set E2) := ⟨hyRange, hyAB⟩
+      have : y ∈ (∅ : Set E2) := by simpa [hfml_miss] using this
+      exact this.elim
+    have hPlkDisjAB : Disjoint (Set.range (segPath l k)) ({a₀, b₀} : Set E2) := by
+      simpa [segPath_range] using hVerticalDisjAB hlx hkx
+    have hPkjDisjAB : Disjoint (Set.range Pkj) ({a₀, b₀} : Set E2) := by
+      rw [Set.disjoint_left]
+      intro y hyPkj hyAB
+      have hyRange : y ∈ Set.range fkj := by
+        simpa [Pkj] using hyPkj
+      have : y ∈ Set.range fkj ∩ ({a₀, b₀} : Set E2) := ⟨hyRange, hyAB⟩
+      have : y ∈ (∅ : Set E2) := by simpa [hfkj_miss] using this
+      exact this.elim
+    have hPjdDisjAB : Disjoint (Set.range (segPath j d)) ({a₀, b₀} : Set E2) := by
+      simpa [j, d, segPath_range] using
+        hVerticalDisjAB hjx (by simp [d, E2.x_mk])
+    have hBeta1DisjAB : Disjoint (Set.range beta1) ({a₀, b₀} : Set E2) :=
+      path_trans_disjoint (segPath c m) Pml hPcmDisjAB hPmlDisjAB
+    have hBeta2DisjAB : Disjoint (Set.range beta2) ({a₀, b₀} : Set E2) :=
+      path_trans_disjoint beta1 (segPath l k) hBeta1DisjAB hPlkDisjAB
+    have hBeta3DisjAB : Disjoint (Set.range beta3) ({a₀, b₀} : Set E2) :=
+      path_trans_disjoint beta2 Pkj hBeta2DisjAB hPkjDisjAB
+    have hBetaDisjAB : Disjoint (Set.range beta) ({a₀, b₀} : Set E2) :=
+      path_trans_disjoint beta3 (segPath j d) hBeta3DisjAB hPjdDisjAB
+    have haComp : a₀ ∈ (Set.range beta)ᶜ := by
+      rw [Set.mem_compl_iff]
+      intro haBeta
+      exact Set.disjoint_left.mp hBetaDisjAB haBeta (by simp [Set.mem_insert_iff, Set.mem_singleton_iff])
+    have hbComp : b₀ ∈ (Set.range beta)ᶜ := by
+      rw [Set.mem_compl_iff]
+      intro hbBeta
+      exact Set.disjoint_left.mp hBetaDisjAB hbBeta (by simp [Set.mem_insert_iff, Set.mem_singleton_iff])
+    have hBetaClosed : IsClosed (Set.range beta) :=
+      (isCompact_range beta.continuous).isClosed
+    rcases Metric.mem_nhds_iff.mp (hBetaClosed.isOpen_compl.mem_nhds haComp) with
+      ⟨ra, hraPos, hBallASub⟩
+    rcases Metric.mem_nhds_iff.mp (hBetaClosed.isOpen_compl.mem_nhds hbComp) with
+      ⟨rb, hrbPos, hBallBSub⟩
+    have hPfront : frontier P = C := inside_component_frontier_eq_curve C hC hK hP
+    have haCl : a₀ ∈ closure P := by
+      apply frontier_subset_closure
+      rw [hPfront]
+      exact hmax.1
+    have hbCl : b₀ ∈ closure P := by
+      apply frontier_subset_closure
+      rw [hPfront]
+      exact hmax.2.1
+    obtain ⟨u, huA, huP⟩ :=
+      (mem_closure_iff_nhds.mp haCl) (Metric.ball a₀ ra)
+        (Metric.mem_nhds_iff.mpr ⟨ra, hraPos, Set.Subset.rfl⟩)
+    obtain ⟨v, hvB, hvP⟩ :=
+      (mem_closure_iff_nhds.mp hbCl) (Metric.ball b₀ rb)
+        (Metric.mem_nhds_iff.mpr ⟨rb, hrbPos, Set.Subset.rfl⟩)
+    obtain ⟨uv, huvMem⟩ := path_of_isPathConnected hPpath huP hvP
+    let au : Path a₀ u := segPath a₀ u
+    let vb0 : Path b₀ v := segPath b₀ v
+    let AB1 : Path a₀ v := au.trans uv
+    let AB : Path a₀ b₀ := AB1.trans vb0.symm
+    have hAuRect : Set.range au ⊆ Trectangle (-1) 1 (-3) 3 := by
+      simpa [au, segPath_range] using lseg_subset_trectangle haT (hPrect huP)
+    have hVb0Rect : Set.range vb0 ⊆ Trectangle (-1) 1 (-3) 3 := by
+      simpa [vb0, segPath_range] using lseg_subset_trectangle hbT (hPrect hvP)
+    have hVbRect : Set.range vb0.symm ⊆ Trectangle (-1) 1 (-3) 3 := by
+      simpa [vb0.symm_range] using hVb0Rect
+    have hUvRect : Set.range uv ⊆ Trectangle (-1) 1 (-3) 3 := by
+      intro y hy
+      rcases hy with ⟨t, rfl⟩
+      exact hPrect (huvMem t)
+    have hAB1Rect : Set.range AB1 ⊆ Trectangle (-1) 1 (-3) 3 :=
+      path_trans_range_subset au uv hAuRect hUvRect
+    have hABRect : Set.range AB ⊆ Trectangle (-1) 1 (-3) 3 :=
+      path_trans_range_subset AB1 vb0.symm hAB1Rect hVbRect
+    have hAuBall : Set.range au ⊆ Metric.ball a₀ ra := by
+      simpa [au] using hSegFromCenterBall huA
+    have hVb0Ball : Set.range vb0 ⊆ Metric.ball b₀ rb := by
+      simpa [vb0] using hSegFromCenterBall hvB
+    have hVbBall : Set.range vb0.symm ⊆ Metric.ball b₀ rb := by
+      simpa [vb0.symm_range] using hVb0Ball
+    have hAuDisjBeta : Disjoint (Set.range au) (Set.range beta) := by
+      rw [Set.disjoint_left]
+      intro y hyAu hyBeta
+      exact hBallASub (hAuBall hyAu) hyBeta
+    have hUvDisjBeta : Disjoint (Set.range uv) (Set.range beta) := by
+      rw [Set.disjoint_left]
+      intro y hyUv hyBeta
+      rcases hyUv with ⟨t, rfl⟩
+      exact Set.disjoint_left.mp hBetaDisjP hyBeta (huvMem t)
+    have hVbDisjBeta : Disjoint (Set.range vb0.symm) (Set.range beta) := by
+      rw [Set.disjoint_left]
+      intro y hyVb hyBeta
+      exact hBallBSub (hVbBall hyVb) hyBeta
+    have hAB1DisjBeta : Disjoint (Set.range AB1) (Set.range beta) :=
+      path_trans_disjoint au uv hAuDisjBeta hUvDisjBeta
+    have hABDisjBeta : Disjoint (Set.range AB) (Set.range beta) :=
+      path_trans_disjoint AB1 vb0.symm hAB1DisjBeta hVbDisjBeta
+    have hMeet := path_top_bottom_meets_path_left_right AB hABRect beta hBetaRect
+    exact hMeet hABDisjBeta.symm
+  have hBDDEq : BDD C = Q := by
+    ext y
+    constructor
+    · intro hy
+      rw [BDD] at hy
+      rcases Set.mem_sUnion.mp hy with ⟨P, hP, hyP⟩
+      simpa [hUnique hP] using hyP
+    · intro hyQ
+      rw [BDD]
+      exact Set.mem_sUnion.mpr ⟨Q, hQ, hyQ⟩
+  simpa [hBDDEq] using hQ.1
 
 /-- BDD C is preconnected for any simple closed curve C in E2.
     Mizar: Th95+Th96 (jordan.miz lines 5469–6355).
