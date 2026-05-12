@@ -1,0 +1,1689 @@
+⚠ [2360/2370] Replayed Jord.Brouwer.cubical_sperner_prep
+warning: Jord/Brouwer/cubical_sperner_prep.lean:66:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Brouwer/cubical_sperner_prep.lean:101:13: This simp argument is unused:
+  Fin.coe_eq_castSucc
+
+Hint: Omit it from the simp argument list.
+  simp only [̵F̵i̵n̵.̵c̵o̵e̵_̵e̵q̵_̵c̵a̵s̵t̵S̵u̵c̵c̵,̵ ̵F̵i̵n̵.̵c̵o̵e̵S̵u̵c̵c̵_̵e̵q̵_̵s̵u̵c̵c̵,̵[̲F̲i̲n̲.̲c̲o̲e̲S̲u̲c̲c̲_̲e̲q̲_̲s̲u̲c̲c̲,̲ Fin.val_fin_le] at h3
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Brouwer/cubical_sperner_prep.lean:101:34: This simp argument is unused:
+  Fin.coeSucc_eq_succ
+
+Hint: Omit it from the simp argument list.
+  simp only [Fin.coe_eq_castSucc, Fin.c̵o̵e̵S̵u̵c̵c̵_̵e̵q̵_̵s̵u̵c̵c̵,̵ ̵F̵i̵n̵.̵val_fin_le] at h3
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Brouwer/cubical_sperner_prep.lean:183:56: This simp argument is unused:
+  Fin.is_lt
+
+Hint: Omit it from the simp argument list.
+  simp only [hlt, ↓reduceIte, add_lt_add_iff_right,̵ ̵F̵i̵n̵.̵i̵s̵_̵l̵t̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Brouwer/cubical_sperner_prep.lean:248:21: This simp argument is unused:
+  Fin.ofNat_eq_cast
+
+Hint: Omit it from the simp argument list.
+  simp only [h6,̵ ̵F̵i̵n̵.̵o̵f̵N̵a̵t̵_̵e̵q̵_̵c̵a̵s̵t̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Brouwer/cubical_sperner_prep.lean:274:51: This simp argument is unused:
+  Fin.val_fin_lt
+
+Hint: Omit it from the simp argument list.
+  simp only [h3, ↓reduceIte, h4, Fin.mk_lt_mk, F̵i̵n̵.̵v̵a̵l̵_̵f̵i̵n̵_̵l̵t̵,̵ ̵gt_iff_lt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Brouwer/cubical_sperner_prep.lean:280:51: This simp argument is unused:
+  Fin.val_fin_lt
+
+Hint: Omit it from the simp argument list.
+  simp only [h3, ↓reduceIte, h4, Fin.mk_lt_mk, F̵i̵n̵.̵v̵a̵l̵_̵f̵i̵n̵_̵l̵t̵,̵ ̵gt_iff_lt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Brouwer/cubical_sperner_prep.lean:522:53: This simp argument is unused:
+  Nat.add_left_cancel_iff
+
+Hint: Omit it from the simp argument list.
+  simp only [h3, hij, lt_self_iff_false, ↓reduceIte,̵ ̵N̵a̵t̵.̵a̵d̵d̵_̵l̵e̵f̵t̵_̵c̵a̵n̵c̵e̵l̵_̵i̵f̵f̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2361/2370] Replayed Jord.Brouwer.cubical_sperner
+warning: Jord/Brouwer/cubical_sperner.lean:58:8: `Function.Surjective.injective_of_fintype` has been deprecated: Use `Function.Surjective.injective_of_finite` instead
+warning: Jord/Brouwer/cubical_sperner.lean:501:13: This simp argument is unused:
+  Fin.natCast_eq_last
+
+Hint: Omit it from the simp argument list.
+  simp only [F̵i̵n̵.̵n̵a̵t̵C̵a̵s̵t̵_̵e̵q̵_̵l̵a̵s̵t̵,̵ ̵Nat.succ_eq_add_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Brouwer/cubical_sperner.lean:762:23: This simp argument is unused:
+  Fin.natCast_eq_last
+
+Hint: Omit it from the simp argument list.
+  simp only [̵F̵i̵n̵.̵n̵a̵t̵C̵a̵s̵t̵_̵e̵q̵_̵l̵a̵s̵t̵,̵ ̵F̵i̵n̵.̵v̵a̵l̵_̵l̵a̵s̵t̵,̵[̲F̲i̲n̲.̲v̲a̲l̲_̲l̲a̲s̲t̲,̲ le_refl, le_add_iff_nonneg_right, zero_le, and_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Brouwer/cubical_sperner.lean:762:44: This simp argument is unused:
+  Fin.val_last
+
+Hint: Omit it from the simp argument list.
+  simp only [Fin.natCast_eq_last, F̵i̵n̵.̵v̵a̵l̵_̵l̵a̵s̵t̵,̵ ̵le_refl, le_add_iff_nonneg_right, zero_le, and_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2362/2370] Replayed Jord.Brouwer.apply_cubical_sperner
+warning: Jord/Brouwer/apply_cubical_sperner.lean:63:25: This simp argument is unused:
+  ne_eq
+
+Hint: Omit it from the simp argument list.
+  simp only [Fin.is_le', n̵e̵_̵e̵q̵,̵ ̵Fin.val_fin_le, true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2365/2370] Replayed Jord.Brouwer.convex_homeos
+warning: Jord/Brouwer/convex_homeos.lean:47:57: This simp argument is unused:
+  pL
+
+Hint: Omit it from the simp argument list.
+  simp only [Metric.mem_ball, dist_self, zero_lt_one,̵ ̵p̵L̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Brouwer/convex_homeos.lean:84:13: This simp argument is unused:
+  Pi.basisFun_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [Pi.b̵a̵s̵i̵s̵F̵u̵n̵_̵a̵p̵p̵l̵y̵,̵ ̵P̵i̵.̵one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2368/2370] Replayed Jord.Lemmas.Jordan.SphereArc
+warning: Jord/Lemmas/Jordan/SphereArc.lean:113:31: unused variable `h0`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/SphereArc.lean:126:44: unused variable `h1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/SphereArc.lean:166:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:171:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:176:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:197:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:201:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:205:10: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:208:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:216:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:220:10: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:224:12: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:227:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:234:10: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:239:12: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:243:14: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:246:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:253:10: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:257:12: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:262:14: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:319:14: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:323:10: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:328:12: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:405:31: unused variable `ht0`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/SphereArc.lean:509:40: unused variable `ht0`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/SphereArc.lean:544:8: unused variable `h`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2369/2370] Replayed Jord.Lemmas.Jordan.Jordan6
+warning: Jord/Lemmas/Jordan/Jordan6.lean:196:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Jord/Lemmas/Jordan/Jordan6.lean:364:8: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Jord/Lemmas/Jordan/Jordan6.lean:348:28: This simp argument is unused:
+  hs1
+
+Hint: Omit it from the simp argument list.
+  simp [arc2, arc2Sphere, h̵s̵1̵,̵ ̵cutSqParam_one, ht0, ht0u]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/Jordan6.lean:486:12: This simp argument is unused:
+  Metric.mem_sphere
+
+Hint: Omit it from the simp argument list.
+  simp [M̵e̵t̵r̵i̵c̵.̵m̵e̵m̵_̵s̵p̵h̵e̵r̵e̵,̵ ̵Prod.dist_eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/Jordan6.lean:486:31: This simp argument is unused:
+  Prod.dist_eq
+
+Hint: Omit it from the simp argument list.
+  simp [Metric.mem_sphere,̵ ̵P̵r̵o̵d̵.̵d̵i̵s̵t̵_̵e̵q̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/Jordan6.lean:518:12: This simp argument is unused:
+  Metric.mem_sphere
+
+Hint: Omit it from the simp argument list.
+  simp [M̵e̵t̵r̵i̵c̵.̵m̵e̵m̵_̵s̵p̵h̵e̵r̵e̵,̵ ̵Prod.dist_eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/Jordan6.lean:518:31: This simp argument is unused:
+  Prod.dist_eq
+
+Hint: Omit it from the simp argument list.
+  simp [Metric.mem_sphere,̵ ̵P̵r̵o̵d̵.̵d̵i̵s̵t̵_̵e̵q̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/Jordan6.lean:550:10: This simp argument is unused:
+  Metric.mem_sphere
+
+Hint: Omit it from the simp argument list.
+  simp [M̵e̵t̵r̵i̵c̵.̵m̵e̵m̵_̵s̵p̵h̵e̵r̵e̵,̵ ̵Prod.dist_eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/Jordan6.lean:550:29: This simp argument is unused:
+  Prod.dist_eq
+
+Hint: Omit it from the simp argument list.
+  simp [Metric.mem_sphere,̵ ̵P̵r̵o̵d̵.̵d̵i̵s̵t̵_̵e̵q̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/Jordan6.lean:552:10: This simp argument is unused:
+  Metric.mem_sphere
+
+Hint: Omit it from the simp argument list.
+  simp [M̵e̵t̵r̵i̵c̵.̵m̵e̵m̵_̵s̵p̵h̵e̵r̵e̵,̵ ̵Prod.dist_eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/Jordan6.lean:552:29: This simp argument is unused:
+  Prod.dist_eq
+
+Hint: Omit it from the simp argument list.
+  simp [Metric.mem_sphere,̵ ̵P̵r̵o̵d̵.̵d̵i̵s̵t̵_̵e̵q̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/Jordan6.lean:895:8: declaration uses `sorry`
+warning: Jord/Lemmas/Jordan/Jordan6.lean:903:8: declaration uses `sorry`
+✖ [2370/2370] Building Jord.Lemmas.Jordan.Jordan21 (4.7s)
+trace: .> LEAN_PATH=/home/sankalp/projects/leaner/miz-jord/jord/.lake/packages/Cli/.lake/build/lib/lean:/home/sankalp/projects/leaner/miz-jord/jord/.lake/packages/batteries/.lake/build/lib/lean:/home/sankalp/projects/leaner/miz-jord/jord/.lake/packages/Qq/.lake/build/lib/lean:/home/sankalp/projects/leaner/miz-jord/jord/.lake/packages/aesop/.lake/build/lib/lean:/home/sankalp/projects/leaner/miz-jord/jord/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/sankalp/projects/leaner/miz-jord/jord/.lake/packages/importGraph/.lake/build/lib/lean:/home/sankalp/projects/leaner/miz-jord/jord/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/sankalp/projects/leaner/miz-jord/jord/.lake/packages/plausible/.lake/build/lib/lean:/home/sankalp/projects/leaner/miz-jord/jord/.lake/packages/mathlib/.lake/build/lib/lean:/home/sankalp/projects/leaner/miz-jord/jord/.lake/build/lib/lean /home/sankalp/.elan/toolchains/leanprover--lean4---v4.30.0-rc1/bin/lean /home/sankalp/projects/leaner/miz-jord/jord/Jord/Lemmas/Jordan/Jordan21.lean -o /home/sankalp/projects/leaner/miz-jord/jord/.lake/build/lib/lean/Jord/Lemmas/Jordan/Jordan21.olean -i /home/sankalp/projects/leaner/miz-jord/jord/.lake/build/lib/lean/Jord/Lemmas/Jordan/Jordan21.ilean -c /home/sankalp/projects/leaner/miz-jord/jord/.lake/build/ir/Jord/Lemmas/Jordan/Jordan21.c --setup /home/sankalp/projects/leaner/miz-jord/jord/.lake/build/ir/Jord/Lemmas/Jordan/Jordan21.setup.json --json
+error: Jord/Lemmas/Jordan/Jordan21.lean:36:8: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+case refine_1
+A : Set E2
+a b : E2
+f : ↑(Icc 0 1) → E2
+hfinj : Function.Injective f
+hfcont : Continuous f
+hfrange : range f = A
+hf0 : f ⟨0, IsArc._proof_1⟩ = a
+hf1 : f ⟨1, IsArc._proof_2⟩ = b
+rev : ↑(Icc 0 1) → ↑(Icc 0 1) := fun t ↦ ⟨1 - ↑t, ⋯⟩
+s t : ↑(Icc 0 1)
+hEq : (f ∘ rev) s = (f ∘ rev) t
+⊢ s = t
+error: Jord/Lemmas/Jordan/Jordan21.lean:30:23: unsolved goals
+case refine_2
+A : Set E2
+a b : E2
+f : ↑(Icc 0 1) → E2
+hfinj : Function.Injective f
+hfcont : Continuous f
+hfrange : range f = A
+hf0 : f ⟨0, IsArc._proof_1⟩ = a
+hf1 : f ⟨1, IsArc._proof_2⟩ = b
+rev : ↑(Icc 0 1) → ↑(Icc 0 1) := fun t ↦ ⟨1 - ↑t, ⋯⟩
+⊢ Continuous (f ∘ rev)
+
+case refine_3
+A : Set E2
+a b : E2
+f : ↑(Icc 0 1) → E2
+hfinj : Function.Injective f
+hfcont : Continuous f
+hfrange : range f = A
+hf0 : f ⟨0, IsArc._proof_1⟩ = a
+hf1 : f ⟨1, IsArc._proof_2⟩ = b
+rev : ↑(Icc 0 1) → ↑(Icc 0 1) := fun t ↦ ⟨1 - ↑t, ⋯⟩
+⊢ range (f ∘ rev) = A
+
+case refine_4
+A : Set E2
+a b : E2
+f : ↑(Icc 0 1) → E2
+hfinj : Function.Injective f
+hfcont : Continuous f
+hfrange : range f = A
+hf0 : f ⟨0, IsArc._proof_1⟩ = a
+hf1 : f ⟨1, IsArc._proof_2⟩ = b
+rev : ↑(Icc 0 1) → ↑(Icc 0 1) := fun t ↦ ⟨1 - ↑t, ⋯⟩
+⊢ (f ∘ rev) ⟨0, IsArc._proof_1⟩ = b
+
+case refine_5
+A : Set E2
+a b : E2
+f : ↑(Icc 0 1) → E2
+hfinj : Function.Injective f
+hfcont : Continuous f
+hfrange : range f = A
+hf0 : f ⟨0, IsArc._proof_1⟩ = a
+hf1 : f ⟨1, IsArc._proof_2⟩ = b
+rev : ↑(Icc 0 1) → ↑(Icc 0 1) := fun t ↦ ⟨1 - ↑t, ⋯⟩
+⊢ (f ∘ rev) ⟨1, IsArc._proof_2⟩ = a
+error: Jord/Lemmas/Jordan/Jordan21.lean:37:8: unexpected token 'have'; expected command
+error: Jord/Lemmas/Jordan/Jordan21.lean:94:26: Function expected at
+  p.x
+but this term has type
+  ℝ
+
+Note: Expected a function because this term is being applied to the argument
+  simp
+error: Jord/Lemmas/Jordan/Jordan21.lean:97:26: Function expected at
+  p.y
+but this term has type
+  ℝ
+
+Note: Expected a function because this term is being applied to the argument
+  simp
+error: Jord/Lemmas/Jordan/Jordan21.lean:116:26: Function expected at
+  p.x
+but this term has type
+  ℝ
+
+Note: Expected a function because this term is being applied to the argument
+  simp
+error: Jord/Lemmas/Jordan/Jordan21.lean:119:26: Function expected at
+  p.y
+but this term has type
+  ℝ
+
+Note: Expected a function because this term is being applied to the argument
+  simp
+error: Jord/Lemmas/Jordan/Jordan21.lean:133:19: Application type mismatch: The argument
+  IsCompact.bddAbove himg_cpt
+has type
+  BddAbove (E2.y '' (C ∩ verticalLine mid))
+but is expected to have type
+  BddAbove (E2.y '' (C ∩ verticalLine ((eBound C + wBound C) / 2)))
+in the application
+  le_csSup (IsCompact.bddAbove himg_cpt)
+error: Jord/Lemmas/Jordan/Jordan21.lean:133:41: Application type mismatch: The argument
+  hxSlice
+has type
+  x ∈ C ∩ verticalLine mid
+but is expected to have type
+  x ∈ C ∩ verticalLine ((eBound C + wBound C) / 2)
+in the application
+  And.intro hxSlice
+warning: Jord/Lemmas/Jordan/Jordan21.lean:132:20: This simp argument is unused:
+  mid
+
+Hint: Omit it from the simp argument list.
+  simp only [UMP, m̵i̵d̵,̵ ̵E2.y_mk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+error: Jord/Lemmas/Jordan/Jordan21.lean:145:19: Application type mismatch: The argument
+  IsCompact.bddBelow himg_cpt
+has type
+  BddBelow (E2.y '' (C ∩ verticalLine mid))
+but is expected to have type
+  BddBelow (E2.y '' (C ∩ verticalLine ((eBound C + wBound C) / 2)))
+in the application
+  csInf_le (IsCompact.bddBelow himg_cpt)
+error: Jord/Lemmas/Jordan/Jordan21.lean:145:41: Application type mismatch: The argument
+  hxSlice
+has type
+  x ∈ C ∩ verticalLine mid
+but is expected to have type
+  x ∈ C ∩ verticalLine ((eBound C + wBound C) / 2)
+in the application
+  And.intro hxSlice
+warning: Jord/Lemmas/Jordan/Jordan21.lean:144:20: This simp argument is unused:
+  mid
+
+Hint: Omit it from the simp argument list.
+  simp only [LMP, m̵i̵d̵,̵ ̵E2.y_mk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+error: Jord/Lemmas/Jordan/Jordan21.lean:153:8: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+case h.mp
+C : Set E2
+hC : IsSimpleClosedCurve C
+hK : IsCompact C
+x : E2
+hxSeg : x ∈ LSeg (E2.mk ((wBound C + eBound C) / 2) (nBound C)) (UMP C)
+hxC : x ∈ C
+⊢ x ∈ {UMP C}
+error: Jord/Lemmas/Jordan/Jordan21.lean:149:85: unsolved goals
+case h.mpr
+C : Set E2
+hC : IsSimpleClosedCurve C
+hK : IsCompact C
+x : E2
+⊢ x ∈ {UMP C} → x ∈ LSeg (E2.mk ((wBound C + eBound C) / 2) (nBound C)) (UMP C) ∩ C
+error: Jord/Lemmas/Jordan/Jordan21.lean:153:11: unexpected token '['; expected command
+error: Jord/Lemmas/Jordan/Jordan21.lean:185:8: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+case h.mp
+C : Set E2
+hC : IsSimpleClosedCurve C
+hK : IsCompact C
+x : E2
+hxSeg : x ∈ LSeg (LMP C) (E2.mk ((wBound C + eBound C) / 2) (sBound C))
+hxC : x ∈ C
+⊢ x ∈ {LMP C}
+error: Jord/Lemmas/Jordan/Jordan21.lean:181:85: unsolved goals
+case h.mpr
+C : Set E2
+hC : IsSimpleClosedCurve C
+hK : IsCompact C
+x : E2
+⊢ x ∈ {LMP C} → x ∈ LSeg (LMP C) (E2.mk ((wBound C + eBound C) / 2) (sBound C)) ∩ C
+error: Jord/Lemmas/Jordan/Jordan21.lean:185:11: unexpected token '['; expected command
+error: Jord/Lemmas/Jordan/Jordan21.lean:252:14: Unknown identifier `jordan21_36`
+error: Jord/Lemmas/Jordan/Jordan21.lean:267:16: unsolved goals
+case inr
+P : Set E2
+a b m l : E2
+hm : m ∈ P
+hl : l ∈ P
+hma : m ≠ a
+hmb : m ≠ b
+hla : l ≠ a
+hlb : l ≠ b
+φ : ↑(Icc 0 1) → E2
+hφinj : Function.Injective φ
+hφcont : Continuous φ
+hφrange : range φ = P
+hφ0 : φ ⟨0, IsArc._proof_1⟩ = a
+hφ1 : φ ⟨1, IsArc._proof_2⟩ = b
+tm : ↑(Icc 0 1)
+htm : φ tm = m
+tl : ↑(Icc 0 1)
+htl : φ tl = l
+h : 0 = ↑tm
+⊢ False
+error: Jord/Lemmas/Jordan/Jordan21.lean:260:62: unsolved goals
+P : Set E2
+a b m l : E2
+hm : m ∈ P
+hl : l ∈ P
+hma : m ≠ a
+hmb : m ≠ b
+hla : l ≠ a
+hlb : l ≠ b
+φ : ↑(Icc 0 1) → E2
+hφinj : Function.Injective φ
+hφcont : Continuous φ
+hφrange : range φ = P
+hφ0 : φ ⟨0, IsArc._proof_1⟩ = a
+hφ1 : φ ⟨1, IsArc._proof_2⟩ = b
+tm : ↑(Icc 0 1)
+htm : φ tm = m
+tl : ↑(Icc 0 1)
+htl : φ tl = l
+htm_pos : 0 < ↑tm
+⊢ ∃ f, Continuous f ∧ f ⟨0, ⋯⟩ = m ∧ f ⟨1, ⋯⟩ = l ∧ range f ⊆ P ∧ range f ∩ {a, b} = ∅
+error: Jord/Lemmas/Jordan/Jordan21.lean:268:20: unexpected identifier; expected command
+error: Jord/Lemmas/Jordan/Jordan21.lean:358:24: linarith failed to find a contradiction
+case left.h
+w e x : ℝ
+hwe : w < e
+hx : w ≤ x ∧ x ≤ e
+a✝ : (x - w) / (e - w) < 0
+⊢ False
+failed
+error: Jord/Lemmas/Jordan/Jordan21.lean:358:24: linarith failed to find a contradiction
+case right.h
+w e x : ℝ
+hwe : w < e
+hx : w ≤ x ∧ x ≤ e
+a✝ : 1 < (x - w) / (e - w)
+⊢ False
+failed
+error: Jord/Lemmas/Jordan/Jordan21.lean:363:24: linarith failed to find a contradiction
+case left.h
+s n y : ℝ
+hsn : s < n
+hy : s ≤ y ∧ y ≤ n
+a✝ : (y - s) / (n - s) < 0
+⊢ False
+failed
+error: Jord/Lemmas/Jordan/Jordan21.lean:363:24: linarith failed to find a contradiction
+case right.h
+s n y : ℝ
+hsn : s < n
+hy : s ≤ y ∧ y ≤ n
+a✝ : 1 < (y - s) / (n - s)
+⊢ False
+failed
+error: Jord/Lemmas/Jordan/Jordan21.lean:375:20: unexpected token; expected '⟩'
+error: Jord/Lemmas/Jordan/Jordan21.lean:375:12: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+case h.mp
+a b : E2
+t : ℝ
+ht0 : 0 ≤ t
+ht1 : t ≤ 1
+⊢ (1 - t) • a + t • b ∈ LSeg b a
+error: Jord/Lemmas/Jordan/Jordan21.lean:371:60: unsolved goals
+case h.mpr
+a b x : E2
+⊢ x ∈ LSeg b a → x ∈ LSeg a b
+error: Jord/Lemmas/Jordan/Jordan21.lean:423:32: Type mismatch: After simplification, term
+  hxIn
+ has type
+  x ∈ LSeg (LMP C) bot ∧ x ∈ C
+but is expected to have type
+  x = LMP C
+error: Jord/Lemmas/Jordan/Jordan21.lean:433:32: Type mismatch: After simplification, term
+  hxIn
+ has type
+  x ∈ LSeg top (UMP C) ∧ x ∈ C
+but is expected to have type
+  x = UMP C
+warning: Jord/Lemmas/Jordan/Jordan21.lean:446:24: Try `simp at this` instead of `simpa using this`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+error: Jord/Lemmas/Jordan/Jordan21.lean:452:16: Tactic `apply` failed: could not unify the conclusion of `@continuous_pi`
+  Continuous ?f
+with the goal
+  Continuous norm
+
+Note: The full type of `@continuous_pi` is
+  ∀ {X : Type ?u.6893.6046} {ι : Type ?u.6893.6045} {A : ι → Type ?u.6893.6044} [inst : TopologicalSpace X]
+    [T : (i : ι) → TopologicalSpace (A i)] {f : X → (i : ι) → A i}, (∀ (i : ι), Continuous fun a ↦ f a i) → Continuous f
+
+C : Set E2
+hC : IsSimpleClosedCurve C
+hK : IsCompact C
+A B : Set E2
+hAarc : IsArc A (wMin C) (eMax C)
+hBarc : IsArc B (wMin C) (eMax C)
+hAsub : A ⊆ C
+hBsub : B ⊆ C
+hInter : A ∩ B = {wMin C, eMax C}
+hL : LMP C ∈ B
+hU : UMP C ∈ B
+mid : ℝ := (wBound C + eBound C) / 2
+bot : E2 := E2.mk mid (sBound C)
+top : E2 := E2.mk mid (nBound C)
+hwe : wBound C < eBound C
+hsn : sBound C < nBound C
+hLneW : LMP C ≠ wMin C
+hLneE : LMP C ≠ eMax C
+hUneW : UMP C ≠ wMin C
+hUneE : UMP C ≠ eMax C
+hLnotA : LMP C ∉ A
+hUnotA : UMP C ∉ A
+sub : ↑(Icc 0 1) → E2
+hsubcont : Continuous sub
+hsub0 : sub ⟨0, ⋯⟩ = LMP C
+hsub1 : sub ⟨1, ⋯⟩ = UMP C
+hsubsub : range sub ⊆ B
+hsubmiss : range sub ∩ {wMin C, eMax C} = ∅
+hbot_missA : Disjoint (LSeg (LMP C) bot) A
+htop_missA : Disjoint (LSeg top (UMP C)) A
+hsub_missA : Disjoint (range sub) A
+norm : E2 → E2 := fun p ↦ E2.mk ((p.x - wBound C) / (eBound C - wBound C)) ((p.y - sBound C) / (nBound C - sBound C))
+⊢ Continuous norm
+error: Jord/Lemmas/Jordan/Jordan21.lean:488:50: unsolved goals
+C : Set E2
+hC : IsSimpleClosedCurve C
+hK : IsCompact C
+A B : Set E2
+hAarc : IsArc A (wMin C) (eMax C)
+hBarc : IsArc B (wMin C) (eMax C)
+hAsub : A ⊆ C
+hBsub : B ⊆ C
+hInter : A ∩ B = {wMin C, eMax C}
+hL : LMP C ∈ B
+hU : UMP C ∈ B
+mid : ℝ := (wBound C + eBound C) / 2
+bot : E2 := E2.mk mid (sBound C)
+top : E2 := E2.mk mid (nBound C)
+hwe : wBound C < eBound C
+hsn : sBound C < nBound C
+hLneW : LMP C ≠ wMin C
+hLneE : LMP C ≠ eMax C
+hUneW : UMP C ≠ wMin C
+hUneE : UMP C ≠ eMax C
+hLnotA : LMP C ∉ A
+hUnotA : UMP C ∉ A
+sub : ↑(Icc 0 1) → E2
+hsubcont : Continuous sub
+hsub0 : sub ⟨0, ⋯⟩ = LMP C
+hsub1 : sub ⟨1, ⋯⟩ = UMP C
+hsubsub : range sub ⊆ B
+hsubmiss : range sub ∩ {wMin C, eMax C} = ∅
+hbot_missA : Disjoint (LSeg (LMP C) bot) A
+htop_missA : Disjoint (LSeg top (UMP C)) A
+hsub_missA : Disjoint (range sub) A
+norm : E2 → E2 := fun p ↦ E2.mk ((p.x - wBound C) / (eBound C - wBound C)) ((p.y - sBound C) / (nBound C - sBound C))
+hnorm_cont : Continuous norm
+hnorm_inj : Function.Injective norm
+hnorm_mem_C : ∀ {p : E2}, p ∈ C → ∀ (i : Fin 2), (norm p).ofLp i ∈ Icc 0 1
+hnorm_bot0 : (norm bot).ofLp 0 = 1 / 2
+⊢ (E2.mk (((E2.mk mid (sBound C)).x - wBound C) / (eBound C - wBound C)) 0).ofLp 1 = 0
+error: Jord/Lemmas/Jordan/Jordan21.lean:496:12: Type mismatch: After simplification, term
+  hnorm_bot0
+ has type
+  (E2.mk (((wBound C + eBound C) / 2 - wBound C) / (eBound C - wBound C))
+          (((E2.mk ((wBound C + eBound C) / 2) (sBound C)).y - sBound C) / (nBound C - sBound C))).ofLp
+      0 =
+    2⁻¹
+but is expected to have type
+  (E2.mk (((eBound C + wBound C) / 2 - wBound C) / (eBound C - wBound C))
+          (((E2.mk ((eBound C + wBound C) / 2) (sInf (E2.y '' (C ∩ verticalLine ((eBound C + wBound C) / 2))))).y -
+              sBound C) /
+            (nBound C - sBound C))).ofLp
+      0 =
+    2⁻¹
+error: Jord/Lemmas/Jordan/Jordan21.lean:498:12: Type mismatch: After simplification, term
+  hnorm_bot0
+ has type
+  (E2.mk (((wBound C + eBound C) / 2 - wBound C) / (eBound C - wBound C))
+          (((E2.mk ((wBound C + eBound C) / 2) (sBound C)).y - sBound C) / (nBound C - sBound C))).ofLp
+      0 =
+    2⁻¹
+but is expected to have type
+  (E2.mk (((eBound C + wBound C) / 2 - wBound C) / (eBound C - wBound C))
+          (((E2.mk ((eBound C + wBound C) / 2) (sSup (E2.y '' (C ∩ verticalLine ((eBound C + wBound C) / 2))))).y -
+              sBound C) /
+            (nBound C - sBound C))).ofLp
+      0 =
+    2⁻¹
+error: Jord/Lemmas/Jordan/Jordan21.lean:506:16: Type mismatch: After simplification, term
+  have this :=
+    Eq.mpr
+      (id
+        (Mathlib.Tactic.FieldSimp.eq_eq_cancel_eq
+          (Mathlib.Tactic.FieldSimp.eq_mul_of_eq_eq_eq_mul (Eq.trans (congr_arg₂ HDiv.hDiv rfl rfl) rfl)
+            (Eq.trans
+              (Mathlib.Tactic.FieldSimp.NF.div_eq_eval
+                (Mathlib.Tactic.FieldSimp.subst_sub
+                  (Mathlib.Tactic.FieldSimp.eq_mul_of_eq_eq_eq_mul rfl
+                    (Eq.trans (Eq.trans (Eq.refl (wBound C)) (Mathlib.Tactic.FieldSimp.NF.atom_eq_eval (wBound C)))
+                      (Eq.symm
+                        (Mathlib.Tactic.FieldSimp.NF.eval_cons_mul_eval 1 (wBound C)
+                          (one_mul (Mathlib.Tactic.FieldSimp.NF.eval [])))))
+                    rfl (Mathlib.Tactic.FieldSimp.eq_div_of_eq_one_of_subst (Eq.symm (div_one 1)) rfl))
+                  (Mathlib.Tactic.FieldSimp.eq_mul_of_eq_eq_eq_mul rfl
+                    (Eq.trans (Eq.trans (Eq.refl (wBound C)) (Mathlib.Tactic.FieldSimp.NF.atom_eq_eval (wBound C)))
+                      (Eq.symm
+                        (Mathlib.Tactic.FieldSimp.NF.eval_cons_mul_eval 1 (wBound C)
+                          (one_mul (Mathlib.Tactic.FieldSimp.NF.eval [])))))
+                    rfl (Mathlib.Tactic.FieldSimp.eq_div_of_eq_one_of_subst (Eq.symm (div_one 1)) rfl))
+                  (Mathlib.Tactic.FieldSimp.NF.atom_eq_eval (1 - 1))
+                  (Mathlib.Tactic.FieldSimp.NF.mul_eq_eval₃ (1, 1 - 1) (mul_one ((1, wBound C) ::ᵣ []).eval)))
+                (Mathlib.Tactic.FieldSimp.subst_sub
+                  (Mathlib.Tactic.FieldSimp.eq_mul_of_eq_eq_eq_mul rfl
+                    (Eq.trans (Eq.trans (Eq.refl (eBound C)) (Mathlib.Tactic.FieldSimp.NF.atom_eq_eval (eBound C)))
+                      (Eq.symm
+                        (Mathlib.Tactic.FieldSimp.NF.eval_mul_eval_cons 1 (eBound C)
+                          (one_mul (Mathlib.Tactic.FieldSimp.NF.eval [])))))
+                    rfl
+                    (Mathlib.Tactic.FieldSimp.eq_div_of_eq_one_of_subst
+                      (Mathlib.Tactic.FieldSimp.NF.cons_eq_div_of_eq_div 1 (eBound C) (Eq.symm (div_one 1)))
+                      (Eq.mpr
+                        (id
+                          (congrArg (fun _a ↦ _a = eBound C) (Mathlib.Tactic.FieldSimp.NF.eval_cons (1, eBound C) [])))
+                        (Eq.trans (one_mul (Mathlib.Tactic.FieldSimp.zpow' (1, eBound C).2 (1, eBound C).1))
+                          (Mathlib.Tactic.FieldSimp.zpow'_one (eBound C))))))
+                  (Mathlib.Tactic.FieldSimp.eq_mul_of_eq_eq_eq_mul rfl
+                    (Eq.trans (Eq.trans (Eq.refl (wBound C)) (Mathlib.Tactic.FieldSimp.NF.atom_eq_eval (wBound C)))
+                      (Eq.symm
+                        (Mathlib.Tactic.FieldSimp.NF.eval_mul_eval_cons 1 (wBound C)
+                          (one_mul (Mathlib.Tactic.FieldSimp.NF.eval [])))))
+                    rfl
+                    (Mathlib.Tactic.FieldSimp.eq_div_of_eq_one_of_subst
+                      (Mathlib.Tactic.FieldSimp.NF.cons_eq_div_of_eq_div 1 (wBound C) (Eq.symm (div_one 1)))
+                      (Eq.mpr
+                        (id
+                          (congrArg (fun _a ↦ _a = wBound C) (Mathlib.Tactic.FieldSimp.NF.eval_cons (1, wBound C) [])))
+                        (Eq.trans (one_mul (Mathlib.Tactic.FieldSimp.zpow' (1, wBound C).2 (1, wBound C).1))
+                          (Mathlib.Tactic.FieldSimp.zpow'_one (wBound C))))))
+                  (Mathlib.Tactic.FieldSimp.NF.atom_eq_eval (eBound C - wBound C))
+                  (one_mul ((1, eBound C - wBound C) ::ᵣ []).eval))
+                (Mathlib.Tactic.FieldSimp.NF.div_eq_eval₃ (1, eBound C - wBound C)
+                  (div_one ((1, 1 - 1) ::ᵣ ((1, wBound C) ::ᵣ [])).eval)))
+              (Eq.symm
+                (Mathlib.Tactic.FieldSimp.NF.eval_cons_mul_eval (-1) (eBound C - wBound C)
+                  (Mathlib.Tactic.FieldSimp.NF.eval_mul_eval_cons 1 (1 - 1)
+                    (Mathlib.Tactic.FieldSimp.NF.eval_mul_eval_cons 1 (wBound C)
+                      (one_mul (Mathlib.Tactic.FieldSimp.NF.eval [])))))))
+            rfl
+            (Mathlib.Tactic.FieldSimp.eq_div_of_eq_one_of_subst
+              (Mathlib.Tactic.FieldSimp.NF.cons_eq_div_of_eq_div 1 (1 - 1)
+                (Mathlib.Tactic.FieldSimp.NF.cons_eq_div_of_eq_div 1 (wBound C) (Eq.symm (div_one 1))))
+              (Eq.trans (Mathlib.Tactic.FieldSimp.NF.eval_cons (1, 1 - 1) ((1, wBound C) ::ᵣ []))
+                (congr_arg₂ HMul.hMul
+                  (Eq.mpr
+                    (id (congrArg (fun _a ↦ _a = wBound C) (Mathlib.Tactic.FieldSimp.NF.eval_cons (1, wBound C) [])))
+                    (Eq.trans (one_mul (Mathlib.Tactic.FieldSimp.zpow' (1, wBound C).2 (1, wBound C).1))
+                      (Mathlib.Tactic.FieldSimp.zpow'_one (wBound C))))
+                  (Mathlib.Tactic.FieldSimp.zpow'_one (1 - 1))))))
+          (Mathlib.Tactic.FieldSimp.eq_mul_of_eq_eq_eq_mul rfl
+            (Eq.trans (Eq.trans (Eq.refl 0) (Mathlib.Tactic.FieldSimp.NF.atom_eq_eval 0))
+              (Eq.symm
+                (Mathlib.Tactic.FieldSimp.NF.eval_mul_eval_cons 1 0
+                  (Mathlib.Tactic.FieldSimp.NF.eval_cons_mul_eval_cons_neg (-1)
+                    (of_eq_true (Eq.trans (congrArg Not (eq_false (sub_ne_zero.mpr (ne_of_gt hwe)))) not_false_eq_true))
+                    (one_mul (Mathlib.Tactic.FieldSimp.NF.eval []))))))
+            rfl
+            (Mathlib.Tactic.FieldSimp.eq_div_of_eq_one_of_subst
+              (Mathlib.Tactic.FieldSimp.NF.cons_eq_div_of_eq_div 1 0
+                (Mathlib.Tactic.FieldSimp.NF.cons_eq_div_of_eq_div 1 (eBound C - wBound C) (Eq.symm (div_one 1))))
+              (Eq.trans (Mathlib.Tactic.FieldSimp.NF.eval_cons (1, 0) ((1, eBound C - wBound C) ::ᵣ []))
+                (congr_arg₂ HMul.hMul
+                  (Eq.mpr
+                    (id
+                      (congrArg (fun _a ↦ _a = eBound C - wBound C)
+                        (Mathlib.Tactic.FieldSimp.NF.eval_cons (1, eBound C - wBound C) [])))
+                    (Eq.trans
+                      (one_mul (Mathlib.Tactic.FieldSimp.zpow' (1, eBound C - wBound C).2 (1, eBound C - wBound C).1))
+                      (Mathlib.Tactic.FieldSimp.zpow'_one (eBound C - wBound C))))
+                  (Mathlib.Tactic.FieldSimp.zpow'_one 0)))))
+          (Mathlib.Tactic.FieldSimp.NF.cons_ne_zero (-1)
+            (of_eq_true (Eq.trans (congrArg Not (eq_false (sub_ne_zero.mpr (ne_of_gt hwe)))) not_false_eq_true))
+            one_ne_zero)))
+      (of_eq_true
+        (Eq.trans
+          (congr
+            (congrArg Eq
+              (Mathlib.Tactic.Ring.Common.mul_congr
+                (Mathlib.Tactic.Ring.Common.atom_pf (wBound C) rfl
+                  (Eq.mpr
+                    (id
+                      (congrArg (fun _a ↦ wBound C ^ Nat.rawCast 1 * Nat.rawCast 1 = wBound C ^ Nat.rawCast 1 * _a)
+                        (Eq.symm rfl)))
+                    (Eq.refl (wBound C ^ Nat.rawCast 1 * Nat.rawCast 1))))
+                (Mathlib.Tactic.Ring.Common.sub_congr
+                  (Mathlib.Tactic.Ring.cast_pos (Mathlib.Meta.NormNum.isNat_ofNat ℝ Nat.cast_one))
+                  (Mathlib.Tactic.Ring.cast_pos (Mathlib.Meta.NormNum.isNat_ofNat ℝ Nat.cast_one))
+                  (Mathlib.Tactic.Ring.Common.sub_pf
+                    (Mathlib.Tactic.Ring.Common.neg_add
+                      (Mathlib.Meta.NormNum.IsInt.to_raw_eq
+                        (Mathlib.Meta.NormNum.isInt_neg (Eq.refl Neg.neg)
+                          (Mathlib.Meta.NormNum.IsNat.to_isInt (Mathlib.Meta.NormNum.IsNat.of_raw ℝ 1))
+                          (Eq.refl (Int.negOfNat 1))))
+                      Mathlib.Tactic.Ring.Common.neg_zero)
+                    (Mathlib.Tactic.Ring.Common.add_pf_add_overlap_zero
+                      (Mathlib.Meta.NormNum.IsInt.to_isNat
+                        (Mathlib.Meta.NormNum.isInt_add (Eq.refl HAdd.hAdd)
+                          (Mathlib.Meta.NormNum.IsNat.to_isInt (Mathlib.Meta.NormNum.IsNat.of_raw ℝ 1))
+                          (Mathlib.Meta.NormNum.IsInt.of_raw ℝ (Int.negOfNat 1)) (Eq.refl (Int.ofNat 0))))
+                      (Mathlib.Tactic.Ring.Common.add_pf_zero_add 0))))
+                (Mathlib.Tactic.Ring.Common.add_mul
+                  (Mathlib.Tactic.Ring.Common.mul_zero (wBound C ^ Nat.rawCast 1 * Nat.rawCast 1))
+                  (Mathlib.Tactic.Ring.Common.zero_mul 0) (Mathlib.Tactic.Ring.Common.add_pf_zero_add 0))))
+            (Mathlib.Tactic.Ring.Common.mul_congr
+              (Mathlib.Tactic.Ring.Common.sub_congr
+                (Mathlib.Tactic.Ring.Common.atom_pf (eBound C) rfl
+                  (Eq.mpr
+                    (id
+                      (congrArg (fun _a ↦ eBound C ^ Nat.rawCast 1 * Nat.rawCast 1 = eBound C ^ Nat.rawCast 1 * _a)
+                        (Eq.symm rfl)))
+                    (Eq.refl (eBound C ^ Nat.rawCast 1 * Nat.rawCast 1))))
+                (Mathlib.Tactic.Ring.Common.atom_pf (wBound C) rfl
+                  (Eq.mpr
+                    (id
+                      (congrArg (fun _a ↦ wBound C ^ Nat.rawCast 1 * Nat.rawCast 1 = wBound C ^ Nat.rawCast 1 * _a)
+                        (Eq.symm rfl)))
+                    (Eq.refl (wBound C ^ Nat.rawCast 1 * Nat.rawCast 1))))
+                (Mathlib.Tactic.Ring.Common.sub_pf
+                  (Mathlib.Tactic.Ring.Common.neg_add
+                    (Mathlib.Tactic.Ring.Common.neg_mul (wBound C) (Nat.rawCast 1)
+                      (Mathlib.Meta.NormNum.IsInt.to_raw_eq
+                        (Mathlib.Meta.NormNum.isInt_neg (Eq.refl Neg.neg)
+                          (Mathlib.Meta.NormNum.IsNat.to_isInt (Mathlib.Meta.NormNum.IsNat.of_raw ℝ 1))
+                          (Eq.refl (Int.negOfNat 1)))))
+                    Mathlib.Tactic.Ring.Common.neg_zero)
+                  (Mathlib.Tactic.Ring.Common.add_pf_add_gt (wBound C ^ Nat.rawCast 1 * (Int.negOfNat 1).rawCast)
+                    (Mathlib.Tactic.Ring.Common.add_pf_add_zero (eBound C ^ Nat.rawCast 1 * Nat.rawCast 1 + 0)))))
+              (Mathlib.Tactic.Ring.cast_zero (Mathlib.Meta.NormNum.isNat_ofNat ℝ Nat.cast_zero))
+              (Mathlib.Tactic.Ring.Common.add_mul
+                (Mathlib.Tactic.Ring.Common.mul_zero (wBound C ^ Nat.rawCast 1 * (Int.negOfNat 1).rawCast))
+                (Mathlib.Tactic.Ring.Common.add_mul
+                  (Mathlib.Tactic.Ring.Common.mul_zero (eBound C ^ Nat.rawCast 1 * Nat.rawCast 1))
+                  (Mathlib.Tactic.Ring.Common.zero_mul 0) (Mathlib.Tactic.Ring.Common.add_pf_zero_add 0))
+                (Mathlib.Tactic.Ring.Common.add_pf_zero_add 0))))
+          (eq_self 0)));
+  this
+ has type
+  True
+but is expected to have type
+  (E2.mk (((α 0).x - wBound C) / (eBound C - wBound C)) (((α 0).y - sBound C) / (nBound C - sBound C))).ofLp 0 = 0
+error: Jord/Lemmas/Jordan/Jordan21.lean:511:16: Type mismatch: After simplification, term
+  have this :=
+    of_eq_true
+      (Eq.trans
+        (Mathlib.Tactic.FieldSimp.eq_eq_cancel_eq
+          (Mathlib.Tactic.FieldSimp.eq_mul_of_eq_eq_eq_mul (Eq.trans (congr_arg₂ HDiv.hDiv rfl rfl) rfl)
+            (Eq.trans
+              (Mathlib.Tactic.FieldSimp.NF.div_eq_eval
+                (Mathlib.Tactic.FieldSimp.subst_sub
+                  (Mathlib.Tactic.FieldSimp.eq_mul_of_eq_eq_eq_mul rfl
+                    (Eq.trans (Eq.trans (Eq.refl (eBound C)) (Mathlib.Tactic.FieldSimp.NF.atom_eq_eval (eBound C)))
+                      (Eq.symm
+                        (Mathlib.Tactic.FieldSimp.NF.eval_mul_eval_cons 1 (eBound C)
+                          (one_mul (Mathlib.Tactic.FieldSimp.NF.eval [])))))
+                    rfl
+                    (Mathlib.Tactic.FieldSimp.eq_div_of_eq_one_of_subst
+                      (Mathlib.Tactic.FieldSimp.NF.cons_eq_div_of_eq_div 1 (eBound C) (Eq.symm (div_one 1)))
+                      (Eq.mpr
+                        (id
+                          (congrArg (fun _a ↦ _a = eBound C) (Mathlib.Tactic.FieldSimp.NF.eval_cons (1, eBound C) [])))
+                        (Eq.trans (one_mul (Mathlib.Tactic.FieldSimp.zpow' (1, eBound C).2 (1, eBound C).1))
+                          (Mathlib.Tactic.FieldSimp.zpow'_one (eBound C))))))
+                  (Mathlib.Tactic.FieldSimp.eq_mul_of_eq_eq_eq_mul rfl
+                    (Eq.trans (Eq.trans (Eq.refl (wBound C)) (Mathlib.Tactic.FieldSimp.NF.atom_eq_eval (wBound C)))
+                      (Eq.symm
+                        (Mathlib.Tactic.FieldSimp.NF.eval_mul_eval_cons 1 (wBound C)
+                          (one_mul (Mathlib.Tactic.FieldSimp.NF.eval [])))))
+                    rfl
+                    (Mathlib.Tactic.FieldSimp.eq_div_of_eq_one_of_subst
+                      (Mathlib.Tactic.FieldSimp.NF.cons_eq_div_of_eq_div 1 (wBound C) (Eq.symm (div_one 1)))
+                      (Eq.mpr
+                        (id
+                          (congrArg (fun _a ↦ _a = wBound C) (Mathlib.Tactic.FieldSimp.NF.eval_cons (1, wBound C) [])))
+                        (Eq.trans (one_mul (Mathlib.Tactic.FieldSimp.zpow' (1, wBound C).2 (1, wBound C).1))
+                          (Mathlib.Tactic.FieldSimp.zpow'_one (wBound C))))))
+                  (Mathlib.Tactic.FieldSimp.NF.atom_eq_eval (eBound C - wBound C))
+                  (one_mul ((1, eBound C - wBound C) ::ᵣ []).eval))
+                (Mathlib.Tactic.FieldSimp.subst_sub
+                  (Mathlib.Tactic.FieldSimp.eq_mul_of_eq_eq_eq_mul rfl
+                    (Eq.trans (Eq.trans (Eq.refl (eBound C)) (Mathlib.Tactic.FieldSimp.NF.atom_eq_eval (eBound C)))
+                      (Eq.symm
+                        (Mathlib.Tactic.FieldSimp.NF.eval_mul_eval_cons 1 (eBound C)
+                          (one_mul (Mathlib.Tactic.FieldSimp.NF.eval [])))))
+                    rfl
+                    (Mathlib.Tactic.FieldSimp.eq_div_of_eq_one_of_subst
+                      (Mathlib.Tactic.FieldSimp.NF.cons_eq_div_of_eq_div 1 (eBound C) (Eq.symm (div_one 1)))
+                      (Eq.mpr
+                        (id
+                          (congrArg (fun _a ↦ _a = eBound C) (Mathlib.Tactic.FieldSimp.NF.eval_cons (1, eBound C) [])))
+                        (Eq.trans (one_mul (Mathlib.Tactic.FieldSimp.zpow' (1, eBound C).2 (1, eBound C).1))
+                          (Mathlib.Tactic.FieldSimp.zpow'_one (eBound C))))))
+                  (Mathlib.Tactic.FieldSimp.eq_mul_of_eq_eq_eq_mul rfl
+                    (Eq.trans (Eq.trans (Eq.refl (wBound C)) (Mathlib.Tactic.FieldSimp.NF.atom_eq_eval (wBound C)))
+                      (Eq.symm
+                        (Mathlib.Tactic.FieldSimp.NF.eval_mul_eval_cons 1 (wBound C)
+                          (one_mul (Mathlib.Tactic.FieldSimp.NF.eval [])))))
+                    rfl
+                    (Mathlib.Tactic.FieldSimp.eq_div_of_eq_one_of_subst
+                      (Mathlib.Tactic.FieldSimp.NF.cons_eq_div_of_eq_div 1 (wBound C) (Eq.symm (div_one 1)))
+                      (Eq.mpr
+                        (id
+                          (congrArg (fun _a ↦ _a = wBound C) (Mathlib.Tactic.FieldSimp.NF.eval_cons (1, wBound C) [])))
+                        (Eq.trans (one_mul (Mathlib.Tactic.FieldSimp.zpow' (1, wBound C).2 (1, wBound C).1))
+                          (Mathlib.Tactic.FieldSimp.zpow'_one (wBound C))))))
+                  (Mathlib.Tactic.FieldSimp.NF.atom_eq_eval (eBound C - wBound C))
+                  (one_mul ((1, eBound C - wBound C) ::ᵣ []).eval))
+                (Mathlib.Tactic.FieldSimp.NF.div_eq_eval₂ 1 1 (eBound C - wBound C)
+                  (Mathlib.Tactic.FieldSimp.NF.one_div_eq_eval [])))
+              (Eq.symm
+                (Mathlib.Tactic.FieldSimp.NF.eval_mul_eval_cons_zero (one_mul (Mathlib.Tactic.FieldSimp.NF.eval []))
+                  (Mathlib.Tactic.FieldSimp.NF.eval_cons_of_pow_eq_zero (of_decide_eq_true (id (Eq.refl true)))
+                    (of_eq_true (Eq.trans (congrArg Not (eq_false (sub_ne_zero.mpr (ne_of_gt hwe)))) not_false_eq_true))
+                    []))))
+            rfl (Mathlib.Tactic.FieldSimp.eq_div_of_eq_one_of_subst (Eq.symm (div_one 1)) rfl))
+          (Mathlib.Tactic.FieldSimp.eq_mul_of_eq_eq_eq_mul rfl
+            (Eq.trans (Mathlib.Tactic.FieldSimp.NF.one_eq_eval ℝ)
+              (Eq.symm (one_mul (Mathlib.Tactic.FieldSimp.NF.eval []))))
+            rfl (Mathlib.Tactic.FieldSimp.eq_div_of_eq_one_of_subst (Eq.symm (div_one 1)) rfl))
+          one_ne_zero)
+        (eq_self 1));
+  this
+ has type
+  ¬eBound C - wBound C = 0
+but is expected to have type
+  (E2.mk (((α 1).x - wBound C) / (eBound C - wBound C)) (((α 1).y - sBound C) / (nBound C - sBound C))).ofLp 0 = 1
+info: Jord/Lemmas/Jordan/Jordan21.lean:547:20: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: Jord/Lemmas/Jordan/Jordan21.lean:547:20: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+error: Jord/Lemmas/Jordan/Jordan21.lean:535:72: unsolved goals
+case h.«0»
+C : Set E2
+hC : IsSimpleClosedCurve C
+hK : IsCompact C
+A B : Set E2
+hBarc : IsArc B (wMin C) (eMax C)
+hAsub : A ⊆ C
+hBsub : B ⊆ C
+hInter : A ∩ B = {wMin C, eMax C}
+hL : LMP C ∈ B
+hU : UMP C ∈ B
+mid : ℝ := (wBound C + eBound C) / 2
+bot : E2 := E2.mk mid (sBound C)
+top : E2 := E2.mk mid (nBound C)
+hwe : wBound C < eBound C
+hsn : sBound C < nBound C
+hLneW : LMP C ≠ wMin C
+hLneE : LMP C ≠ eMax C
+hUneW : UMP C ≠ wMin C
+hUneE : UMP C ≠ eMax C
+hLnotA : LMP C ∉ A
+hUnotA : UMP C ∉ A
+sub : ↑(Icc 0 1) → E2
+hsubcont : Continuous sub
+hsub0 : sub ⟨0, ⋯⟩ = LMP C
+hsub1 : sub ⟨1, ⋯⟩ = UMP C
+hsubsub : range sub ⊆ B
+hsubmiss : range sub ∩ {wMin C, eMax C} = ∅
+hbot_missA : Disjoint (LSeg (LMP C) bot) A
+htop_missA : Disjoint (LSeg top (UMP C)) A
+hsub_missA : Disjoint (range sub) A
+norm : E2 → E2 := fun p ↦ E2.mk ((p.x - wBound C) / (eBound C - wBound C)) ((p.y - sBound C) / (nBound C - sBound C))
+hnorm_cont : Continuous norm
+hnorm_inj : Function.Injective norm
+hnorm_mem_C : ∀ {p : E2}, p ∈ C → ∀ (i : Fin 2), (norm p).ofLp i ∈ Icc 0 1
+hnorm_bot0 : (norm bot).ofLp 0 = 1 / 2
+hnorm_bot1 : (norm bot).ofLp 1 = 0
+hnorm_top0 : (norm top).ofLp 0 = 1 / 2
+hnorm_top1 : (norm top).ofLp 1 = 1
+hnorm_L0 : (norm (LMP C)).ofLp 0 = 1 / 2
+hnorm_U0 : (norm (UMP C)).ofLp 0 = 1 / 2
+α : ↑(Icc 0 1) → E2
+left✝ : Function.Injective α
+hαcont : Continuous α
+hαrange : range α = A
+hα0 : α ⟨0, IsArc._proof_1⟩ = wMin C
+hα1 : α ⟨1, IsArc._proof_2⟩ = eMax C
+f : ↑(Icc 0 1) → E2 := fun t ↦ norm (α t)
+hf_cont : Continuous f
+hf_range : ∀ (s : ↑(Icc 0 1)) (i : Fin 2), (f s).ofLp i ∈ Icc 0 1
+hf0 : (f ⟨0, ⋯⟩).ofLp 0 = 0
+hf1 : (f ⟨1, ⋯⟩).ofLp 0 = 1
+g1r : ℝ → E2 := fun t ↦ (1 - 3 * t) • bot + (3 * t) • LMP C
+g2r : ℝ → E2 := fun t ↦ IccExtend ⋯ sub (3 * t - 1)
+g3r : ℝ → E2 := fun t ↦ (1 - (3 * t - 2)) • UMP C + (3 * t - 2) • top
+hg1_cont : Continuous g1r
+hg2_cont : Continuous g2r
+hg3_cont : Continuous g3r
+g1n : ℝ → E2 := fun t ↦ norm (g1r t)
+g2n : ℝ → E2 := fun t ↦ norm (g2r t)
+g3n : ℝ → E2 := fun t ↦ norm (g3r t)
+hg1n_cont : Continuous g1n
+hg2n_cont : Continuous g2n
+hg3n_cont : Continuous g3n
+g12n : ℝ → E2 := (Iic (1 / 3)).piecewise g1n g2n
+ht : 1 / 3 ∈ frontier (Iic (1 / 3))
+⊢ (E2.mk ((LMP C).x * (-wBound C + eBound C)⁻¹ - wBound C * (-wBound C + eBound C)⁻¹)
+          ((LMP C).y * (-sBound C + nBound C)⁻¹ - sBound C * (-sBound C + nBound C)⁻¹)).ofLp
+      0 =
+    (E2.mk (-(wBound C * (-wBound C + eBound C)⁻¹) + (-wBound C + eBound C)⁻¹ * (sub 0).x)
+          (-(sBound C * (-sBound C + nBound C)⁻¹) + (-sBound C + nBound C)⁻¹ * (sub 0).y)).ofLp
+      0
+
+case h.«1»
+C : Set E2
+hC : IsSimpleClosedCurve C
+hK : IsCompact C
+A B : Set E2
+hBarc : IsArc B (wMin C) (eMax C)
+hAsub : A ⊆ C
+hBsub : B ⊆ C
+hInter : A ∩ B = {wMin C, eMax C}
+hL : LMP C ∈ B
+hU : UMP C ∈ B
+mid : ℝ := (wBound C + eBound C) / 2
+bot : E2 := E2.mk mid (sBound C)
+top : E2 := E2.mk mid (nBound C)
+hwe : wBound C < eBound C
+hsn : sBound C < nBound C
+hLneW : LMP C ≠ wMin C
+hLneE : LMP C ≠ eMax C
+hUneW : UMP C ≠ wMin C
+hUneE : UMP C ≠ eMax C
+hLnotA : LMP C ∉ A
+hUnotA : UMP C ∉ A
+sub : ↑(Icc 0 1) → E2
+hsubcont : Continuous sub
+hsub0 : sub ⟨0, ⋯⟩ = LMP C
+hsub1 : sub ⟨1, ⋯⟩ = UMP C
+hsubsub : range sub ⊆ B
+hsubmiss : range sub ∩ {wMin C, eMax C} = ∅
+hbot_missA : Disjoint (LSeg (LMP C) bot) A
+htop_missA : Disjoint (LSeg top (UMP C)) A
+hsub_missA : Disjoint (range sub) A
+norm : E2 → E2 := fun p ↦ E2.mk ((p.x - wBound C) / (eBound C - wBound C)) ((p.y - sBound C) / (nBound C - sBound C))
+hnorm_cont : Continuous norm
+hnorm_inj : Function.Injective norm
+hnorm_mem_C : ∀ {p : E2}, p ∈ C → ∀ (i : Fin 2), (norm p).ofLp i ∈ Icc 0 1
+hnorm_bot0 : (norm bot).ofLp 0 = 1 / 2
+hnorm_bot1 : (norm bot).ofLp 1 = 0
+hnorm_top0 : (norm top).ofLp 0 = 1 / 2
+hnorm_top1 : (norm top).ofLp 1 = 1
+hnorm_L0 : (norm (LMP C)).ofLp 0 = 1 / 2
+hnorm_U0 : (norm (UMP C)).ofLp 0 = 1 / 2
+α : ↑(Icc 0 1) → E2
+left✝ : Function.Injective α
+hαcont : Continuous α
+hαrange : range α = A
+hα0 : α ⟨0, IsArc._proof_1⟩ = wMin C
+hα1 : α ⟨1, IsArc._proof_2⟩ = eMax C
+f : ↑(Icc 0 1) → E2 := fun t ↦ norm (α t)
+hf_cont : Continuous f
+hf_range : ∀ (s : ↑(Icc 0 1)) (i : Fin 2), (f s).ofLp i ∈ Icc 0 1
+hf0 : (f ⟨0, ⋯⟩).ofLp 0 = 0
+hf1 : (f ⟨1, ⋯⟩).ofLp 0 = 1
+g1r : ℝ → E2 := fun t ↦ (1 - 3 * t) • bot + (3 * t) • LMP C
+g2r : ℝ → E2 := fun t ↦ IccExtend ⋯ sub (3 * t - 1)
+g3r : ℝ → E2 := fun t ↦ (1 - (3 * t - 2)) • UMP C + (3 * t - 2) • top
+hg1_cont : Continuous g1r
+hg2_cont : Continuous g2r
+hg3_cont : Continuous g3r
+g1n : ℝ → E2 := fun t ↦ norm (g1r t)
+g2n : ℝ → E2 := fun t ↦ norm (g2r t)
+g3n : ℝ → E2 := fun t ↦ norm (g3r t)
+hg1n_cont : Continuous g1n
+hg2n_cont : Continuous g2n
+hg3n_cont : Continuous g3n
+g12n : ℝ → E2 := (Iic (1 / 3)).piecewise g1n g2n
+ht : 1 / 3 ∈ frontier (Iic (1 / 3))
+⊢ (E2.mk ((LMP C).x * (-wBound C + eBound C)⁻¹ - wBound C * (-wBound C + eBound C)⁻¹)
+          ((LMP C).y * (-sBound C + nBound C)⁻¹ - sBound C * (-sBound C + nBound C)⁻¹)).ofLp
+      1 =
+    (E2.mk (-(wBound C * (-wBound C + eBound C)⁻¹) + (-wBound C + eBound C)⁻¹ * (sub 0).x)
+          (-(sBound C * (-sBound C + nBound C)⁻¹) + (-sBound C + nBound C)⁻¹ * (sub 0).y)).ofLp
+      1
+info: Jord/Lemmas/Jordan/Jordan21.lean:564:20: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: Jord/Lemmas/Jordan/Jordan21.lean:564:20: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+error: Jord/Lemmas/Jordan/Jordan21.lean:552:71: unsolved goals
+case h.«0»
+C : Set E2
+hC : IsSimpleClosedCurve C
+hK : IsCompact C
+A B : Set E2
+hBarc : IsArc B (wMin C) (eMax C)
+hAsub : A ⊆ C
+hBsub : B ⊆ C
+hInter : A ∩ B = {wMin C, eMax C}
+hL : LMP C ∈ B
+hU : UMP C ∈ B
+mid : ℝ := (wBound C + eBound C) / 2
+bot : E2 := E2.mk mid (sBound C)
+top : E2 := E2.mk mid (nBound C)
+hwe : wBound C < eBound C
+hsn : sBound C < nBound C
+hLneW : LMP C ≠ wMin C
+hLneE : LMP C ≠ eMax C
+hUneW : UMP C ≠ wMin C
+hUneE : UMP C ≠ eMax C
+hLnotA : LMP C ∉ A
+hUnotA : UMP C ∉ A
+sub : ↑(Icc 0 1) → E2
+hsubcont : Continuous sub
+hsub0 : sub ⟨0, ⋯⟩ = LMP C
+hsub1 : sub ⟨1, ⋯⟩ = UMP C
+hsubsub : range sub ⊆ B
+hsubmiss : range sub ∩ {wMin C, eMax C} = ∅
+hbot_missA : Disjoint (LSeg (LMP C) bot) A
+htop_missA : Disjoint (LSeg top (UMP C)) A
+hsub_missA : Disjoint (range sub) A
+norm : E2 → E2 := fun p ↦ E2.mk ((p.x - wBound C) / (eBound C - wBound C)) ((p.y - sBound C) / (nBound C - sBound C))
+hnorm_cont : Continuous norm
+hnorm_inj : Function.Injective norm
+hnorm_mem_C : ∀ {p : E2}, p ∈ C → ∀ (i : Fin 2), (norm p).ofLp i ∈ Icc 0 1
+hnorm_bot0 : (norm bot).ofLp 0 = 1 / 2
+hnorm_bot1 : (norm bot).ofLp 1 = 0
+hnorm_top0 : (norm top).ofLp 0 = 1 / 2
+hnorm_top1 : (norm top).ofLp 1 = 1
+hnorm_L0 : (norm (LMP C)).ofLp 0 = 1 / 2
+hnorm_U0 : (norm (UMP C)).ofLp 0 = 1 / 2
+α : ↑(Icc 0 1) → E2
+left✝ : Function.Injective α
+hαcont : Continuous α
+hαrange : range α = A
+hα0 : α ⟨0, IsArc._proof_1⟩ = wMin C
+hα1 : α ⟨1, IsArc._proof_2⟩ = eMax C
+f : ↑(Icc 0 1) → E2 := fun t ↦ norm (α t)
+hf_cont : Continuous f
+hf_range : ∀ (s : ↑(Icc 0 1)) (i : Fin 2), (f s).ofLp i ∈ Icc 0 1
+hf0 : (f ⟨0, ⋯⟩).ofLp 0 = 0
+hf1 : (f ⟨1, ⋯⟩).ofLp 0 = 1
+g1r : ℝ → E2 := fun t ↦ (1 - 3 * t) • bot + (3 * t) • LMP C
+g2r : ℝ → E2 := fun t ↦ IccExtend ⋯ sub (3 * t - 1)
+g3r : ℝ → E2 := fun t ↦ (1 - (3 * t - 2)) • UMP C + (3 * t - 2) • top
+hg1_cont : Continuous g1r
+hg2_cont : Continuous g2r
+hg3_cont : Continuous g3r
+g1n : ℝ → E2 := fun t ↦ norm (g1r t)
+g2n : ℝ → E2 := fun t ↦ norm (g2r t)
+g3n : ℝ → E2 := fun t ↦ norm (g3r t)
+hg1n_cont : Continuous g1n
+hg2n_cont : Continuous g2n
+hg3n_cont : Continuous g3n
+g12n : ℝ → E2 := (Iic (1 / 3)).piecewise g1n g2n
+hg12_eq : EqOn g1n g2n (frontier (Iic (1 / 3)))
+hg12_cont : Continuous g12n
+gNormReal : ℝ → E2 := (Iic (2 / 3)).piecewise g12n g3n
+ht : 2 / 3 ∈ frontier (Iic (2 / 3))
+⊢ ((Iic (1 / 3)).piecewise
+          (fun t ↦
+            E2.mk
+              (((1 - t * 3) • bot + (t * 3) • LMP C).x * (-wBound C + eBound C)⁻¹ - wBound C * (-wBound C + eBound C)⁻¹)
+              (((1 - t * 3) • bot + (t * 3) • LMP C).y * (-sBound C + nBound C)⁻¹ -
+                sBound C * (-sBound C + nBound C)⁻¹))
+          (fun t ↦
+            E2.mk (-(wBound C * (-wBound C + eBound C)⁻¹) + (-wBound C + eBound C)⁻¹ * (IccExtend ⋯ sub (-1 + t * 3)).x)
+              (-(sBound C * (-sBound C + nBound C)⁻¹) + (-sBound C + nBound C)⁻¹ * (IccExtend ⋯ sub (-1 + t * 3)).y))
+          (2 / 3)).ofLp
+      0 =
+    (E2.mk
+          (-(wBound C * (-wBound C + eBound C)⁻¹) + (-wBound C + eBound C)⁻¹ * (1 • UMP C + 0 • E2.mk mid (nBound C)).x)
+          (-(sBound C * (-sBound C + nBound C)⁻¹) +
+            (-sBound C + nBound C)⁻¹ * (1 • UMP C + 0 • E2.mk mid (nBound C)).y)).ofLp
+      0
+
+case h.«1»
+C : Set E2
+hC : IsSimpleClosedCurve C
+hK : IsCompact C
+A B : Set E2
+hBarc : IsArc B (wMin C) (eMax C)
+hAsub : A ⊆ C
+hBsub : B ⊆ C
+hInter : A ∩ B = {wMin C, eMax C}
+hL : LMP C ∈ B
+hU : UMP C ∈ B
+mid : ℝ := (wBound C + eBound C) / 2
+bot : E2 := E2.mk mid (sBound C)
+top : E2 := E2.mk mid (nBound C)
+hwe : wBound C < eBound C
+hsn : sBound C < nBound C
+hLneW : LMP C ≠ wMin C
+hLneE : LMP C ≠ eMax C
+hUneW : UMP C ≠ wMin C
+hUneE : UMP C ≠ eMax C
+hLnotA : LMP C ∉ A
+hUnotA : UMP C ∉ A
+sub : ↑(Icc 0 1) → E2
+hsubcont : Continuous sub
+hsub0 : sub ⟨0, ⋯⟩ = LMP C
+hsub1 : sub ⟨1, ⋯⟩ = UMP C
+hsubsub : range sub ⊆ B
+hsubmiss : range sub ∩ {wMin C, eMax C} = ∅
+hbot_missA : Disjoint (LSeg (LMP C) bot) A
+htop_missA : Disjoint (LSeg top (UMP C)) A
+hsub_missA : Disjoint (range sub) A
+norm : E2 → E2 := fun p ↦ E2.mk ((p.x - wBound C) / (eBound C - wBound C)) ((p.y - sBound C) / (nBound C - sBound C))
+hnorm_cont : Continuous norm
+hnorm_inj : Function.Injective norm
+hnorm_mem_C : ∀ {p : E2}, p ∈ C → ∀ (i : Fin 2), (norm p).ofLp i ∈ Icc 0 1
+hnorm_bot0 : (norm bot).ofLp 0 = 1 / 2
+hnorm_bot1 : (norm bot).ofLp 1 = 0
+hnorm_top0 : (norm top).ofLp 0 = 1 / 2
+hnorm_top1 : (norm top).ofLp 1 = 1
+hnorm_L0 : (norm (LMP C)).ofLp 0 = 1 / 2
+hnorm_U0 : (norm (UMP C)).ofLp 0 = 1 / 2
+α : ↑(Icc 0 1) → E2
+left✝ : Function.Injective α
+hαcont : Continuous α
+hαrange : range α = A
+hα0 : α ⟨0, IsArc._proof_1⟩ = wMin C
+hα1 : α ⟨1, IsArc._proof_2⟩ = eMax C
+f : ↑(Icc 0 1) → E2 := fun t ↦ norm (α t)
+hf_cont : Continuous f
+hf_range : ∀ (s : ↑(Icc 0 1)) (i : Fin 2), (f s).ofLp i ∈ Icc 0 1
+hf0 : (f ⟨0, ⋯⟩).ofLp 0 = 0
+hf1 : (f ⟨1, ⋯⟩).ofLp 0 = 1
+g1r : ℝ → E2 := fun t ↦ (1 - 3 * t) • bot + (3 * t) • LMP C
+g2r : ℝ → E2 := fun t ↦ IccExtend ⋯ sub (3 * t - 1)
+g3r : ℝ → E2 := fun t ↦ (1 - (3 * t - 2)) • UMP C + (3 * t - 2) • top
+hg1_cont : Continuous g1r
+hg2_cont : Continuous g2r
+hg3_cont : Continuous g3r
+g1n : ℝ → E2 := fun t ↦ norm (g1r t)
+g2n : ℝ → E2 := fun t ↦ norm (g2r t)
+g3n : ℝ → E2 := fun t ↦ norm (g3r t)
+hg1n_cont : Continuous g1n
+hg2n_cont : Continuous g2n
+hg3n_cont : Continuous g3n
+g12n : ℝ → E2 := (Iic (1 / 3)).piecewise g1n g2n
+hg12_eq : EqOn g1n g2n (frontier (Iic (1 / 3)))
+hg12_cont : Continuous g12n
+gNormReal : ℝ → E2 := (Iic (2 / 3)).piecewise g12n g3n
+ht : 2 / 3 ∈ frontier (Iic (2 / 3))
+⊢ ((Iic (1 / 3)).piecewise
+          (fun t ↦
+            E2.mk
+              (((1 - t * 3) • bot + (t * 3) • LMP C).x * (-wBound C + eBound C)⁻¹ - wBound C * (-wBound C + eBound C)⁻¹)
+              (((1 - t * 3) • bot + (t * 3) • LMP C).y * (-sBound C + nBound C)⁻¹ -
+                sBound C * (-sBound C + nBound C)⁻¹))
+          (fun t ↦
+            E2.mk (-(wBound C * (-wBound C + eBound C)⁻¹) + (-wBound C + eBound C)⁻¹ * (IccExtend ⋯ sub (-1 + t * 3)).x)
+              (-(sBound C * (-sBound C + nBound C)⁻¹) + (-sBound C + nBound C)⁻¹ * (IccExtend ⋯ sub (-1 + t * 3)).y))
+          (2 / 3)).ofLp
+      1 =
+    (E2.mk
+          (-(wBound C * (-wBound C + eBound C)⁻¹) + (-wBound C + eBound C)⁻¹ * (1 • UMP C + 0 • E2.mk mid (nBound C)).x)
+          (-(sBound C * (-sBound C + nBound C)⁻¹) +
+            (-sBound C + nBound C)⁻¹ * (1 • UMP C + 0 • E2.mk mid (nBound C)).y)).ofLp
+      1
+error: Jord/Lemmas/Jordan/Jordan21.lean:574:16: unsolved goals
+case pos
+C : Set E2
+hC : IsSimpleClosedCurve C
+hK : IsCompact C
+A B : Set E2
+hBarc : IsArc B (wMin C) (eMax C)
+hAsub : A ⊆ C
+hBsub : B ⊆ C
+hInter : A ∩ B = {wMin C, eMax C}
+hL : LMP C ∈ B
+hU : UMP C ∈ B
+mid : ℝ := (wBound C + eBound C) / 2
+bot : E2 := E2.mk mid (sBound C)
+top : E2 := E2.mk mid (nBound C)
+hwe : wBound C < eBound C
+hsn : sBound C < nBound C
+hLneW : LMP C ≠ wMin C
+hLneE : LMP C ≠ eMax C
+hUneW : UMP C ≠ wMin C
+hUneE : UMP C ≠ eMax C
+hLnotA : LMP C ∉ A
+hUnotA : UMP C ∉ A
+sub : ↑(Icc 0 1) → E2
+hsubcont : Continuous sub
+hsub0 : sub ⟨0, ⋯⟩ = LMP C
+hsub1 : sub ⟨1, ⋯⟩ = UMP C
+hsubsub : range sub ⊆ B
+hsubmiss : range sub ∩ {wMin C, eMax C} = ∅
+hbot_missA : Disjoint (LSeg (LMP C) bot) A
+htop_missA : Disjoint (LSeg top (UMP C)) A
+hsub_missA : Disjoint (range sub) A
+norm : E2 → E2 := fun p ↦ E2.mk ((p.x - wBound C) / (eBound C - wBound C)) ((p.y - sBound C) / (nBound C - sBound C))
+hnorm_cont : Continuous norm
+hnorm_inj : Function.Injective norm
+hnorm_mem_C : ∀ {p : E2}, p ∈ C → ∀ (i : Fin 2), (norm p).ofLp i ∈ Icc 0 1
+hnorm_bot0 : (norm bot).ofLp 0 = 1 / 2
+hnorm_bot1 : (norm bot).ofLp 1 = 0
+hnorm_top0 : (norm top).ofLp 0 = 1 / 2
+hnorm_top1 : (norm top).ofLp 1 = 1
+hnorm_L0 : (norm (LMP C)).ofLp 0 = 1 / 2
+hnorm_U0 : (norm (UMP C)).ofLp 0 = 1 / 2
+α : ↑(Icc 0 1) → E2
+left✝ : Function.Injective α
+hαcont : Continuous α
+hαrange : range α = A
+hα0 : α ⟨0, IsArc._proof_1⟩ = wMin C
+hα1 : α ⟨1, IsArc._proof_2⟩ = eMax C
+f : ↑(Icc 0 1) → E2 := fun t ↦ norm (α t)
+hf_cont : Continuous f
+hf_range : ∀ (s : ↑(Icc 0 1)) (i : Fin 2), (f s).ofLp i ∈ Icc 0 1
+hf0 : (f ⟨0, ⋯⟩).ofLp 0 = 0
+hf1 : (f ⟨1, ⋯⟩).ofLp 0 = 1
+g1r : ℝ → E2 := fun t ↦ (1 - 3 * t) • bot + (3 * t) • LMP C
+g2r : ℝ → E2 := fun t ↦ IccExtend ⋯ sub (3 * t - 1)
+g3r : ℝ → E2 := fun t ↦ (1 - (3 * t - 2)) • UMP C + (3 * t - 2) • top
+hg1_cont : Continuous g1r
+hg2_cont : Continuous g2r
+hg3_cont : Continuous g3r
+g1n : ℝ → E2 := fun t ↦ norm (g1r t)
+g2n : ℝ → E2 := fun t ↦ norm (g2r t)
+g3n : ℝ → E2 := fun t ↦ norm (g3r t)
+hg1n_cont : Continuous g1n
+hg2n_cont : Continuous g2n
+hg3n_cont : Continuous g3n
+g12n : ℝ → E2 := (Iic (1 / 3)).piecewise g1n g2n
+hg12_eq : EqOn g1n g2n (frontier (Iic (1 / 3)))
+hg12_cont : Continuous g12n
+gNormReal : ℝ → E2 := (Iic (2 / 3)).piecewise g12n g3n
+hg_eq : EqOn g12n g3n (frontier (Iic (2 / 3)))
+hgNorm_cont : Continuous gNormReal
+g : ↑(Icc 0 1) → E2 := fun t ↦ gNormReal ↑t
+hg_cont : Continuous g
+t : ↑(Icc 0 1)
+i : Fin 2
+τ : ℝ := ↑t
+h1 : τ ≤ 1 / 3
+h12 : τ ≤ 2 / 3
+⊢ (g t).ofLp i ∈ Icc 0 1
+error: Jord/Lemmas/Jordan/Jordan21.lean:570:63: unsolved goals
+case neg
+C : Set E2
+hC : IsSimpleClosedCurve C
+hK : IsCompact C
+A B : Set E2
+hBarc : IsArc B (wMin C) (eMax C)
+hAsub : A ⊆ C
+hBsub : B ⊆ C
+hInter : A ∩ B = {wMin C, eMax C}
+hL : LMP C ∈ B
+hU : UMP C ∈ B
+mid : ℝ := (wBound C + eBound C) / 2
+bot : E2 := E2.mk mid (sBound C)
+top : E2 := E2.mk mid (nBound C)
+hwe : wBound C < eBound C
+hsn : sBound C < nBound C
+hLneW : LMP C ≠ wMin C
+hLneE : LMP C ≠ eMax C
+hUneW : UMP C ≠ wMin C
+hUneE : UMP C ≠ eMax C
+hLnotA : LMP C ∉ A
+hUnotA : UMP C ∉ A
+sub : ↑(Icc 0 1) → E2
+hsubcont : Continuous sub
+hsub0 : sub ⟨0, ⋯⟩ = LMP C
+hsub1 : sub ⟨1, ⋯⟩ = UMP C
+hsubsub : range sub ⊆ B
+hsubmiss : range sub ∩ {wMin C, eMax C} = ∅
+hbot_missA : Disjoint (LSeg (LMP C) bot) A
+htop_missA : Disjoint (LSeg top (UMP C)) A
+hsub_missA : Disjoint (range sub) A
+norm : E2 → E2 := fun p ↦ E2.mk ((p.x - wBound C) / (eBound C - wBound C)) ((p.y - sBound C) / (nBound C - sBound C))
+hnorm_cont : Continuous norm
+hnorm_inj : Function.Injective norm
+hnorm_mem_C : ∀ {p : E2}, p ∈ C → ∀ (i : Fin 2), (norm p).ofLp i ∈ Icc 0 1
+hnorm_bot0 : (norm bot).ofLp 0 = 1 / 2
+hnorm_bot1 : (norm bot).ofLp 1 = 0
+hnorm_top0 : (norm top).ofLp 0 = 1 / 2
+hnorm_top1 : (norm top).ofLp 1 = 1
+hnorm_L0 : (norm (LMP C)).ofLp 0 = 1 / 2
+hnorm_U0 : (norm (UMP C)).ofLp 0 = 1 / 2
+α : ↑(Icc 0 1) → E2
+left✝ : Function.Injective α
+hαcont : Continuous α
+hαrange : range α = A
+hα0 : α ⟨0, IsArc._proof_1⟩ = wMin C
+hα1 : α ⟨1, IsArc._proof_2⟩ = eMax C
+f : ↑(Icc 0 1) → E2 := fun t ↦ norm (α t)
+hf_cont : Continuous f
+hf_range : ∀ (s : ↑(Icc 0 1)) (i : Fin 2), (f s).ofLp i ∈ Icc 0 1
+hf0 : (f ⟨0, ⋯⟩).ofLp 0 = 0
+hf1 : (f ⟨1, ⋯⟩).ofLp 0 = 1
+g1r : ℝ → E2 := fun t ↦ (1 - 3 * t) • bot + (3 * t) • LMP C
+g2r : ℝ → E2 := fun t ↦ IccExtend ⋯ sub (3 * t - 1)
+g3r : ℝ → E2 := fun t ↦ (1 - (3 * t - 2)) • UMP C + (3 * t - 2) • top
+hg1_cont : Continuous g1r
+hg2_cont : Continuous g2r
+hg3_cont : Continuous g3r
+g1n : ℝ → E2 := fun t ↦ norm (g1r t)
+g2n : ℝ → E2 := fun t ↦ norm (g2r t)
+g3n : ℝ → E2 := fun t ↦ norm (g3r t)
+hg1n_cont : Continuous g1n
+hg2n_cont : Continuous g2n
+hg3n_cont : Continuous g3n
+g12n : ℝ → E2 := (Iic (1 / 3)).piecewise g1n g2n
+hg12_eq : EqOn g1n g2n (frontier (Iic (1 / 3)))
+hg12_cont : Continuous g12n
+gNormReal : ℝ → E2 := (Iic (2 / 3)).piecewise g12n g3n
+hg_eq : EqOn g12n g3n (frontier (Iic (2 / 3)))
+hgNorm_cont : Continuous gNormReal
+g : ↑(Icc 0 1) → E2 := fun t ↦ gNormReal ↑t
+hg_cont : Continuous g
+t : ↑(Icc 0 1)
+i : Fin 2
+τ : ℝ := ↑t
+h1 : ¬τ ≤ 1 / 3
+⊢ (g t).ofLp i ∈ Icc 0 1
+error: Jord/Lemmas/Jordan/Jordan21.lean:391:53: unsolved goals
+C : Set E2
+hC : IsSimpleClosedCurve C
+hK : IsCompact C
+A B : Set E2
+hBarc : IsArc B (wMin C) (eMax C)
+hAsub : A ⊆ C
+hBsub : B ⊆ C
+hInter : A ∩ B = {wMin C, eMax C}
+hL : LMP C ∈ B
+hU : UMP C ∈ B
+mid : ℝ := (wBound C + eBound C) / 2
+bot : E2 := E2.mk mid (sBound C)
+top : E2 := E2.mk mid (nBound C)
+hwe : wBound C < eBound C
+hsn : sBound C < nBound C
+hLneW : LMP C ≠ wMin C
+hLneE : LMP C ≠ eMax C
+hUneW : UMP C ≠ wMin C
+hUneE : UMP C ≠ eMax C
+hLnotA : LMP C ∉ A
+hUnotA : UMP C ∉ A
+sub : ↑(Icc 0 1) → E2
+hsubcont : Continuous sub
+hsub0 : sub ⟨0, ⋯⟩ = LMP C
+hsub1 : sub ⟨1, ⋯⟩ = UMP C
+hsubsub : range sub ⊆ B
+hsubmiss : range sub ∩ {wMin C, eMax C} = ∅
+hbot_missA : Disjoint (LSeg (LMP C) bot) A
+htop_missA : Disjoint (LSeg top (UMP C)) A
+hsub_missA : Disjoint (range sub) A
+norm : E2 → E2 := fun p ↦ E2.mk ((p.x - wBound C) / (eBound C - wBound C)) ((p.y - sBound C) / (nBound C - sBound C))
+hnorm_cont : Continuous norm
+hnorm_inj : Function.Injective norm
+hnorm_mem_C : ∀ {p : E2}, p ∈ C → ∀ (i : Fin 2), (norm p).ofLp i ∈ Icc 0 1
+hnorm_bot0 : (norm bot).ofLp 0 = 1 / 2
+hnorm_bot1 : (norm bot).ofLp 1 = 0
+hnorm_top0 : (norm top).ofLp 0 = 1 / 2
+hnorm_top1 : (norm top).ofLp 1 = 1
+hnorm_L0 : (norm (LMP C)).ofLp 0 = 1 / 2
+hnorm_U0 : (norm (UMP C)).ofLp 0 = 1 / 2
+α : ↑(Icc 0 1) → E2
+left✝ : Function.Injective α
+hαcont : Continuous α
+hαrange : range α = A
+hα0 : α ⟨0, IsArc._proof_1⟩ = wMin C
+hα1 : α ⟨1, IsArc._proof_2⟩ = eMax C
+f : ↑(Icc 0 1) → E2 := fun t ↦ norm (α t)
+hf_cont : Continuous f
+hf_range : ∀ (s : ↑(Icc 0 1)) (i : Fin 2), (f s).ofLp i ∈ Icc 0 1
+hf0 : (f ⟨0, ⋯⟩).ofLp 0 = 0
+hf1 : (f ⟨1, ⋯⟩).ofLp 0 = 1
+g1r : ℝ → E2 := fun t ↦ (1 - 3 * t) • bot + (3 * t) • LMP C
+g2r : ℝ → E2 := fun t ↦ IccExtend ⋯ sub (3 * t - 1)
+g3r : ℝ → E2 := fun t ↦ (1 - (3 * t - 2)) • UMP C + (3 * t - 2) • top
+hg1_cont : Continuous g1r
+hg2_cont : Continuous g2r
+hg3_cont : Continuous g3r
+g1n : ℝ → E2 := fun t ↦ norm (g1r t)
+g2n : ℝ → E2 := fun t ↦ norm (g2r t)
+g3n : ℝ → E2 := fun t ↦ norm (g3r t)
+hg1n_cont : Continuous g1n
+hg2n_cont : Continuous g2n
+hg3n_cont : Continuous g3n
+g12n : ℝ → E2 := (Iic (1 / 3)).piecewise g1n g2n
+hg12_eq : EqOn g1n g2n (frontier (Iic (1 / 3)))
+hg12_cont : Continuous g12n
+gNormReal : ℝ → E2 := (Iic (2 / 3)).piecewise g12n g3n
+hg_eq : EqOn g12n g3n (frontier (Iic (2 / 3)))
+hgNorm_cont : Continuous gNormReal
+g : ↑(Icc 0 1) → E2 := fun t ↦ gNormReal ↑t
+hg_cont : Continuous g
+hg_range : ∀ (t : ↑(Icc 0 1)) (i : Fin 2), (g t).ofLp i ∈ Icc 0 1
+⊢ False
+warning: Jord/Lemmas/Jordan/Jordan21.lean:541:47: This simp argument is unused:
+  hsub0
+
+Hint: Omit it from the simp argument list.
+  simp only [g1n, g2n, g1r, g2r, h̵s̵u̵b̵0̵,̵ ̵norm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/Jordan21.lean:545:31: This simp argument is unused:
+  E2.x_mk
+
+Hint: Omit it from the simp argument list.
+  simp [bot, E2.x̵_̵m̵k̵,̵ ̵E̵2̵.̵y_mk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/Jordan21.lean:545:40: This simp argument is unused:
+  E2.y_mk
+
+Hint: Omit it from the simp argument list.
+  simp [bot, E2.x_mk,̵ ̵E̵2̵.̵y̵_̵m̵k̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/Jordan21.lean:558:63: This simp argument is unused:
+  hsub1
+
+Hint: Omit it from the simp argument list.
+  simp only [g12n, g1n, g2n, g3n, g1r, g2r, g3r, h̵s̵u̵b̵1̵,̵ ̵norm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/Jordan21.lean:562:31: This simp argument is unused:
+  E2.x_mk
+
+Hint: Omit it from the simp argument list.
+  simp [top, E2.x̵_̵m̵k̵,̵ ̵E̵2̵.̵y_mk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/Jordan21.lean:562:40: This simp argument is unused:
+  E2.y_mk
+
+Hint: Omit it from the simp argument list.
+  simp [top, E2.x_mk,̵ ̵E̵2̵.̵y̵_̵m̵k̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+error: Jord/Lemmas/Jordan/Jordan21.lean:575:20: unexpected token 'have'; expected command
+error: Jord/Lemmas/Jordan/Jordan21.lean:662:20: Unknown identifier `jordan21_36`
+error: Jord/Lemmas/Jordan/Jordan21.lean:677:8: Unknown identifier `intro`
+error: Jord/Lemmas/Jordan/Jordan21.lean:678:18: unexpected token 'with'; expected command
+error: Jord/Lemmas/Jordan/Jordan21.lean:693:8: Unknown identifier `intro`
+error: Jord/Lemmas/Jordan/Jordan21.lean:683:42: unsolved goals
+case a
+C : Set E2
+hC : IsSimpleClosedCurve C
+hK : IsCompact C
+hSub : UpperArc C ⊆ C
+f : ↑(Icc 0 1) → E2
+left✝¹ : Function.Injective f
+hfcont : Continuous f
+hfrange : range f = UpperArc C
+left✝ : f ⟨0, IsArc._proof_1⟩ = wMin C
+hf1 : f ⟨1, IsArc._proof_2⟩ = eMax C
+heIn : eMax C ∈ UpperArc C
+hUx_cpt : IsCompact (E2.x '' UpperArc C)
+hCx_cpt : IsCompact (E2.x '' C)
+⊢ eBound C ≤ eBound (UpperArc C)
+error: Jord/Lemmas/Jordan/Jordan21.lean:694:18: unexpected token 'with'; expected command
+error: Jord/Lemmas/Jordan/Jordan21.lean:711:8: Unknown identifier `intro`
+error: Jord/Lemmas/Jordan/Jordan21.lean:712:18: unexpected token 'with'; expected command
+error: Jord/Lemmas/Jordan/Jordan21.lean:727:8: Unknown identifier `intro`
+error: Jord/Lemmas/Jordan/Jordan21.lean:717:42: unsolved goals
+case a
+C : Set E2
+hC : IsSimpleClosedCurve C
+hK : IsCompact C
+hSub : LowerArc C ⊆ C
+f : ↑(Icc 0 1) → E2
+left✝ : Function.Injective f
+hfcont : Continuous f
+hfrange : range f = LowerArc C
+hf0 : f ⟨0, IsArc._proof_1⟩ = eMax C
+right✝ : f ⟨1, IsArc._proof_2⟩ = wMin C
+heIn : eMax C ∈ LowerArc C
+hLx_cpt : IsCompact (E2.x '' LowerArc C)
+hCx_cpt : IsCompact (E2.x '' C)
+⊢ eBound C ≤ eBound (LowerArc C)
+error: Jord/Lemmas/Jordan/Jordan21.lean:728:18: unexpected token 'with'; expected command
+error: Jord/Lemmas/Jordan/Jordan21.lean:751:8: unsolved goals
+case inl
+C : Set E2
+hC : IsSimpleClosedCurve C
+hK : IsCompact C
+mid : ℝ := (wBound C + eBound C) / 2
+hwe : wBound C < eBound C
+u : E2
+huU : u ∈ UpperArc C
+hux : u ∈ verticalLine mid
+hLowerRev : IsArc (LowerArc C) (wMin C) (eMax C)
+l : E2
+hlL : l ∈ LowerArc C
+hlx : l ∈ verticalLine mid
+hul : u = l
+hInt : UpperArc C ∩ LowerArc C = {wMin C, eMax C}
+huInt : u ∈ UpperArc C ∩ LowerArc C
+huW : u = wMin C
+this : (wMin C).x = mid
+⊢ False
+error: Jord/Lemmas/Jordan/Jordan21.lean:744:27: unsolved goals
+case inr
+C : Set E2
+hC : IsSimpleClosedCurve C
+hK : IsCompact C
+mid : ℝ := (wBound C + eBound C) / 2
+hwe : wBound C < eBound C
+u : E2
+huU : u ∈ UpperArc C
+hux : u ∈ verticalLine mid
+hLowerRev : IsArc (LowerArc C) (wMin C) (eMax C)
+l : E2
+hlL : l ∈ LowerArc C
+hlx : l ∈ verticalLine mid
+hul : u = l
+hInt : UpperArc C ∩ LowerArc C = {wMin C, eMax C}
+huInt : u ∈ UpperArc C ∩ LowerArc C
+huE : u = eMax C
+⊢ False
+error: Jord/Lemmas/Jordan/Jordan21.lean:734:33: unsolved goals
+C : Set E2
+hC : IsSimpleClosedCurve C
+hK : IsCompact C
+mid : ℝ := (wBound C + eBound C) / 2
+hwe : wBound C < eBound C
+u : E2
+huU : u ∈ UpperArc C
+hux : u ∈ verticalLine mid
+hLowerRev : IsArc (LowerArc C) (wMin C) (eMax C)
+l : E2
+hlL : l ∈ LowerArc C
+hlx : l ∈ verticalLine mid
+hnequl : u ≠ l
+⊢ (LMP C).y < (UMP C).y
+error: Jord/Lemmas/Jordan/Jordan21.lean:752:12: unexpected identifier; expected command
+error: Lean exited with code 1
+Some required targets logged failures:
+- Jord.Lemmas.Jordan.Jordan21
+error: build failed

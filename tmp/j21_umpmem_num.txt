@@ -1,0 +1,15 @@
+88:    have himg_cpt := hslice_cpt.image continuous_E2_y
+89:    obtain ⟨p, ⟨hpC, hpx⟩, hpy⟩ :=
+90:        himg_cpt.isClosed.csSup_mem (hne.image E2.y) himg_cpt.bddAbove
+91:    suffices h : UMP C = p by simpa [h]
+92:    apply PiLp.ext
+93:    intro i
+94:    fin_cases i
+95:    · show E2.x (UMP C) = E2.x p
+96:        simp only [UMP, mid, E2.x_mk]
+97:        exact hpx.symm
+98:    · show E2.y (UMP C) = E2.y p
+99:        simp only [UMP, mid, E2.y_mk]
+100:        exact hpy.symm
+101:
+102:private lemma LMP_mem (C : Set E2) (hC : IsSimpleClosedCurve C)

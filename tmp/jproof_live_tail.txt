@@ -1,0 +1,12 @@
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:456:35: This simp argument is unused:
+  Subtype.coe_mk
+
+Hint: Omit it from the simp argument list.
+  simp only [̵S̵u̵b̵t̵y̵p̵e̵.̵c̵o̵e̵_̵m̵k̵]̵ ̵at hval
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:553:6: declaration uses `sorry`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:573:5: unused variable `hJ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+error: Lean exited with code 1

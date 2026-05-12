@@ -1,0 +1,28 @@
+private theorem isArc_reverse (A : Set E2) (a b : E2) (h : IsArc A a \
+b) :$
+        IsArc A b a := by$
+    obtain \342\237\250f, hfinj, hfcont, hfrange, hf0, hf1\342\237\
+\251 := h$
+    let rev : Set.Icc (0 : \342\204\235) 1 \342\206\222 Set.Icc (0 : \
+\342\204\235) 1 := fun t =>$
+        \342\237\2501 - (t : \342\204\235), by constructor <;> linari\
+th [t.2.1, t.2.2]\342\237\251$
+    refine \342\237\250f \342\210\230 rev, ?_, ?_, ?_, ?_, ?_\342\237\
+\251$
+    \302\267 intro s t hEq$
+        apply Subtype.ext$
+        have h := congrArg Subtype.val (hfinj hEq)$
+        simp [rev] at h$
+        linarith$
+    \302\267 exact hfcont.comp <| by$
+            apply Continuous.subtype_mk$
+            exact continuous_const.sub continuous_subtype_val$
+    \302\267 ext y$
+        constructor$
+        \302\267 rintro \342\237\250t, rfl\342\237\251$
+            exact hfrange \342\226\270 Set.mem_range_self (rev t)$
+        \302\267 intro hy$
+            rw [\342\206\220 hfrange] at hy$
+            rcases hy with \342\237\250t, rfl\342\237\251$
+            refine \342\237\250\342\237\2501 - (t : \342\204\235), by\
+ constructor <;> linarith [t.2.1, t.2.2]\342\237\251, ?_\342\237\251$

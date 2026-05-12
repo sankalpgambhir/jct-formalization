@@ -1,0 +1,40 @@
+344:error: Jord/Lemmas/Jordan/Jordan21.lean:42:4: unsolved goals
+357:error: Jord/Lemmas/Jordan/Jordan21.lean:30:23: unsolved goals
+381:error: Jord/Lemmas/Jordan/Jordan21.lean:44:8: unexpected token '·'; expected command
+382:error: Jord/Lemmas/Jordan/Jordan21.lean:93:26: Function expected at
+389:error: Jord/Lemmas/Jordan/Jordan21.lean:96:26: Function expected at
+396:error: Jord/Lemmas/Jordan/Jordan21.lean:115:26: Function expected at
+403:error: Jord/Lemmas/Jordan/Jordan21.lean:118:26: Function expected at
+410:error: Jord/Lemmas/Jordan/Jordan21.lean:132:19: Application type mismatch: The argument
+418:error: Jord/Lemmas/Jordan/Jordan21.lean:132:41: Application type mismatch: The argument
+433:error: Jord/Lemmas/Jordan/Jordan21.lean:144:19: Application type mismatch: The argument
+441:error: Jord/Lemmas/Jordan/Jordan21.lean:144:41: Application type mismatch: The argument
+456:error: Jord/Lemmas/Jordan/Jordan21.lean:152:8: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+466:error: Jord/Lemmas/Jordan/Jordan21.lean:148:85: unsolved goals
+473:error: Jord/Lemmas/Jordan/Jordan21.lean:152:11: unexpected token '['; expected command
+474:error: Jord/Lemmas/Jordan/Jordan21.lean:184:8: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+484:error: Jord/Lemmas/Jordan/Jordan21.lean:180:85: unsolved goals
+491:error: Jord/Lemmas/Jordan/Jordan21.lean:184:11: unexpected token '['; expected command
+492:error: Jord/Lemmas/Jordan/Jordan21.lean:251:14: Unknown identifier `jordan21_36`
+493:error: Jord/Lemmas/Jordan/Jordan21.lean:266:16: unsolved goals
+515:error: Jord/Lemmas/Jordan/Jordan21.lean:259:62: unsolved goals
+536:error: Jord/Lemmas/Jordan/Jordan21.lean:267:20: unexpected identifier; expected command
+537:error: Jord/Lemmas/Jordan/Jordan21.lean:357:24: linarith failed to find a contradiction
+545:error: Jord/Lemmas/Jordan/Jordan21.lean:357:24: linarith failed to find a contradiction
+553:error: Jord/Lemmas/Jordan/Jordan21.lean:362:24: linarith failed to find a contradiction
+561:error: Jord/Lemmas/Jordan/Jordan21.lean:362:24: linarith failed to find a contradiction
+569:error: Jord/Lemmas/Jordan/Jordan21.lean:374:20: unexpected token; expected '⟩'
+570:error: Jord/Lemmas/Jordan/Jordan21.lean:374:12: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+578:error: Jord/Lemmas/Jordan/Jordan21.lean:370:60: unsolved goals
+582:error: Jord/Lemmas/Jordan/Jordan21.lean:422:32: Type mismatch: After simplification, term
+588:error: Jord/Lemmas/Jordan/Jordan21.lean:432:32: Type mismatch: After simplification, term
+597:error: Jord/Lemmas/Jordan/Jordan21.lean:451:16: Tactic `apply` failed: could not unify the conclusion of `@continuous_pi`
+639:error: Jord/Lemmas/Jordan/Jordan21.lean:503:16: unsolved goals
+680:error: Jord/Lemmas/Jordan/Jordan21.lean:509:16: unsolved goals
+722:error: Jord/Lemmas/Jordan/Jordan21.lean:520:20: Invalid rewrite argument: Expected an equality or iff proof or definition name, but `f ?a✝` is a value of type
+724:error: Jord/Lemmas/Jordan/Jordan21.lean:526:20: Invalid rewrite argument: Expected an equality or iff proof or definition name, but `f ?a✝` is a value of type
+738:error: Jord/Lemmas/Jordan/Jordan21.lean:551:72: unsolved goals
+896:error: Jord/Lemmas/Jordan/Jordan21.lean:568:71: unsolved goals
+1068:error: Jord/Lemmas/Jordan/Jordan21.lean:590:16: unsolved goals
+1147:error: Jord/Lemmas/Jordan/Jordan21.lean:586:63: unsolved goals
+1225:error: Jord/Lemmas/Jordan/Jordan21.lean:390:53: unsolved goals

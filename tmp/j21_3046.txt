@@ -1,0 +1,17 @@
+30:        IsArc A b a := by
+31:    obtain ⟨f, hfinj, hfcont, hfrange, hf0, hf1⟩ := h
+32:    let rev : Set.Icc (0 : ℝ) 1 → Set.Icc (0 : ℝ) 1 := fun t =>
+33:        ⟨1 - (t : ℝ), by constructor <;> linarith [t.2.1, t.2.2]⟩
+34:    refine ⟨f ∘ rev, ?_, ?_, ?_, ?_, ?_⟩
+35:    · exact fun s t hEq => Subtype.ext <| by
+36:            have h := congrArg Subtype.val (hfinj hEq)
+37:            simp [rev] at h
+38:            linarith
+39:    · exact hfcont.comp <| by
+40:            apply Continuous.subtype_mk
+41:            exact continuous_const.sub continuous_subtype_val
+42:    · ext y
+43:        constructor
+44:        · rintro ⟨t, rfl⟩
+45:            exact hfrange ▸ Set.mem_range_self (rev t)
+46:        · intro hy

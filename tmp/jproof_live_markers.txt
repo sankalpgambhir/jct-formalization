@@ -1,0 +1,7 @@
+234:warning: Jord/Lemmas/Jordan/Jordan6.lean:895:8: declaration uses `sorry`
+235:warning: Jord/Lemmas/Jordan/Jordan6.lean:903:8: declaration uses `sorry`
+361:error: Jord/Lemmas/Jordan/BorsukRetraction.lean:147:20: Tactic `subst` failed: invalid equality proof, it is not of the form (x = t) or (t = x)
+383:error: Jord/Lemmas/Jordan/BorsukRetraction.lean:149:4: Unknown identifier `SphereArc.proper_closed_subset_sphere_in_arc`
+384:error: Jord/Lemmas/Jordan/BorsukRetraction.lean:148:9: Tactic `rcases` failed: `x✝ : ?m.255` is not an inductive datatype
+457:warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:553:6: declaration uses `sorry`
+461:error: Lean exited with code 1

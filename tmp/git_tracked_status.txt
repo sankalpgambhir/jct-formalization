@@ -1,0 +1,6 @@
+ D Project.lean
+ D Project/Example.lean
+ D Project/Mathlib/README.md
+ M lake-manifest.json
+ M lakefile.toml
+ M lean-toolchain
