@@ -1,0 +1,40 @@
+294:warning: Jord/Brouwer/cubical_sperner.lean:58:8: `Function.Surjective.injective_of_fintype` has been deprecated: Use `Function.Surjective.injective_of_finite` instead
+295:warning: Jord/Brouwer/cubical_sperner.lean:501:13: This simp argument is unused:
+302:warning: Jord/Brouwer/cubical_sperner.lean:762:23: This simp argument is unused:
+309:warning: Jord/Brouwer/cubical_sperner.lean:762:44: This simp argument is unused:
+317:warning: Jord/Brouwer/apply_cubical_sperner.lean:63:25: This simp argument is unused:
+325:warning: Jord/Brouwer/convex_homeos.lean:47:57: This simp argument is unused:
+332:warning: Jord/Brouwer/convex_homeos.lean:84:13: This simp argument is unused:
+340:warning: Jord/Lemmas/Jordan/Jordan24.lean:67:44: unused variable `hd`
+343:warning: Jord/Lemmas/Jordan/Jordan24.lean:196:40: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+346:warning: Jord/Lemmas/Jordan/Jordan24.lean:249:49: unused variable `hU`
+350:warning: Jord/Lemmas/Jordan/Jordan2c.lean:323:35: unused variable `hf`
+353:warning: Jord/Lemmas/Jordan/Jordan2c.lean:398:37: unused variable `hK`
+357:warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:82:5: unused variable `hPne`
+360:warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:147:37: try 'simp' instead of 'simpa'
+363:warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:172:4: try 'simp' instead of 'simpa'
+366:warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:123:9: unused variable `a`
+369:warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:123:11: unused variable `b`
+372:warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:123:22: unused variable `h`
+375:warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:195:47: unused variable `hr`
+378:warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:196:42: unused variable `hAsub`
+381:warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:197:5: unused variable `hAne`
+384:warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:198:15: unused variable `h`
+387:warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:257:22: unused variable `hr`
+390:warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:258:18: unused variable `hCclosed`
+393:warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:259:38: unused variable `hPpre`
+396:warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:260:5: unused variable `hPne`
+399:warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:261:5: unused variable `hPmax`
+402:warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:263:34: unused variable `hAclosed`
+405:warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:319:13: This simp argument is unused:
+412:warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:339:22: unused variable `hr`
+415:warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:340:18: unused variable `hCclosed`
+418:warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:341:38: unused variable `hPpre`
+421:warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:342:5: unused variable `hPne`
+424:warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:342:25: unused variable `hPsub`
+427:warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:344:5: unused variable `hPmax`
+430:warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:346:34: unused variable `hAclosed`
+433:warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:408:13: This simp argument is unused:
+440:warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:457:35: This simp argument is unused:
+447:warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:554:6: declaration uses `sorry`
+448:warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:574:5: unused variable `hJ`

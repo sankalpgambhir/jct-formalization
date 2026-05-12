@@ -1,0 +1,7 @@
+   892	                                    rw [hy, hnorm_top1]
+   893	                                    simpa using convex_combo_mem_Icc hU1 (by norm_num) hseg
+   894	        have hg0branch : gNormReal (0 : ℝ) = g1n 0 := by
+   895	            dsimp [gNormReal, g12n, Set.piecewise]
+   896	            norm_num
+   897	        have hg0 : (g ⟨0, left_mem_Icc.mpr (by norm_num)⟩) 1 = 0 := by
+   898	            change (gNormReal (0 : ℝ)) 1 = 0

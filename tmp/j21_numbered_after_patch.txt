@@ -1,0 +1,35 @@
+   858	                    · exact False.elim (h2 houter)
+   859	                    · exact False.elim (h2 houter)
+   860	                    · rfl
+   861	                rw [hbranch]
+   862	                fin_cases i
+   863	                                · have htop0 : top 0 = mid := by
+   864	                                        simpa [E2.x_eq] using (show top.x = mid by simp [top, E2.x_mk])
+   865	                                    have hU0' : (UMP C) 0 = mid := by
+   866	                                        simpa [E2.x_eq] using hUx
+   867	                                    have hx : g3n τ 0 = (1 / 2 : ℝ) := by
+   868	                                        change (((g3r τ).x - wBound C) / (eBound C - wBound C)) = (1 / 2 : ℝ)
+   869	                                        have hg3x : (g3r τ).x = mid := by
+   870	                                                rw [E2.x_eq]
+   871	                                                simp [g3r, PiLp.add_apply, PiLp.smul_apply, smul_eq_mul, htop0, hU0']
+   872	                                                ring
+   873	                                        rw [hg3x]
+   874	                                        dsimp [mid]
+   875	                                        field_simp [sub_ne_zero.mpr (ne_of_gt hwe)]
+   876	                                        ring_nf
+   877	                                    change g3n τ 0 ∈ Set.Icc (0 : ℝ) 1
+   878	                                    rw [hx]
+   879	                                    norm_num
+   880	                                · have hseg : 3 * τ - 2 ∈ Set.Icc (0 : ℝ) 1 := by
+   881	                                        constructor
+   882	                                        · nlinarith [h23]
+   883	                                        · nlinarith [hτ1]
+   884	                                    have hU1 : norm (UMP C) 1 ∈ Set.Icc (0 : ℝ) 1 := hnorm_mem_C (hBsub hU) 1
+   885	                                    have hy : g3n τ 1 = (1 - (3 * τ - 2)) * (norm (UMP C) 1) + (3 * τ - 2) * (norm top 1) := by
+   886	                                        change (((g3r τ).y - sBound C) / (nBound C - sBound C)) =
+   887	                                                (1 - (3 * τ - 2)) * (((UMP C).y - sBound C) / (nBound C - sBound C)) +
+   888	                                                (3 * τ - 2) * ((top.y - sBound C) / (nBound C - sBound C))
+   889	                                        rw [show top.y = nBound C by simp [top, E2.y_mk]]
+   890	                                        field_simp [sub_ne_zero.mpr (ne_of_gt hsn)]
+   891	                                        ring
+   892	                                    rw [hy, hnorm_top1]

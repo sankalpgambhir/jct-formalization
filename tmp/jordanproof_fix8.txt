@@ -1,0 +1,674 @@
+⚠ [2326/2374] Replayed Jord.Lemmas.Jordan.SphereArc
+warning: Jord/Lemmas/Jordan/SphereArc.lean:113:31: unused variable `h0`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/SphereArc.lean:126:44: unused variable `h1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/SphereArc.lean:166:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:171:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:176:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:197:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:201:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:205:10: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:208:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:216:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:220:10: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:224:12: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:227:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:234:10: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:239:12: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:243:14: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:246:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:253:10: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:257:12: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:262:14: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:319:14: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:323:10: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:328:12: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:405:31: unused variable `ht0`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/SphereArc.lean:509:40: unused variable `ht0`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/SphereArc.lean:544:8: unused variable `h`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2327/2374] Replayed Jord.Lemmas.Jordan.Jordan6
+warning: Jord/Lemmas/Jordan/Jordan6.lean:196:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Jord/Lemmas/Jordan/Jordan6.lean:364:8: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Jord/Lemmas/Jordan/Jordan6.lean:348:28: This simp argument is unused:
+  hs1
+
+Hint: Omit it from the simp argument list.
+  simp [arc2, arc2Sphere, h̵s̵1̵,̵ ̵cutSqParam_one, ht0, ht0u]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/Jordan6.lean:486:12: This simp argument is unused:
+  Metric.mem_sphere
+
+Hint: Omit it from the simp argument list.
+  simp [M̵e̵t̵r̵i̵c̵.̵m̵e̵m̵_̵s̵p̵h̵e̵r̵e̵,̵ ̵Prod.dist_eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/Jordan6.lean:486:31: This simp argument is unused:
+  Prod.dist_eq
+
+Hint: Omit it from the simp argument list.
+  simp [Metric.mem_sphere,̵ ̵P̵r̵o̵d̵.̵d̵i̵s̵t̵_̵e̵q̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/Jordan6.lean:518:12: This simp argument is unused:
+  Metric.mem_sphere
+
+Hint: Omit it from the simp argument list.
+  simp [M̵e̵t̵r̵i̵c̵.̵m̵e̵m̵_̵s̵p̵h̵e̵r̵e̵,̵ ̵Prod.dist_eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/Jordan6.lean:518:31: This simp argument is unused:
+  Prod.dist_eq
+
+Hint: Omit it from the simp argument list.
+  simp [Metric.mem_sphere,̵ ̵P̵r̵o̵d̵.̵d̵i̵s̵t̵_̵e̵q̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/Jordan6.lean:550:10: This simp argument is unused:
+  Metric.mem_sphere
+
+Hint: Omit it from the simp argument list.
+  simp [M̵e̵t̵r̵i̵c̵.̵m̵e̵m̵_̵s̵p̵h̵e̵r̵e̵,̵ ̵Prod.dist_eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/Jordan6.lean:550:29: This simp argument is unused:
+  Prod.dist_eq
+
+Hint: Omit it from the simp argument list.
+  simp [Metric.mem_sphere,̵ ̵P̵r̵o̵d̵.̵d̵i̵s̵t̵_̵e̵q̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/Jordan6.lean:552:10: This simp argument is unused:
+  Metric.mem_sphere
+
+Hint: Omit it from the simp argument list.
+  simp [M̵e̵t̵r̵i̵c̵.̵m̵e̵m̵_̵s̵p̵h̵e̵r̵e̵,̵ ̵Prod.dist_eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/Jordan6.lean:552:29: This simp argument is unused:
+  Prod.dist_eq
+
+Hint: Omit it from the simp argument list.
+  simp [Metric.mem_sphere,̵ ̵P̵r̵o̵d̵.̵d̵i̵s̵t̵_̵e̵q̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/Jordan6.lean:895:8: declaration uses `sorry`
+warning: Jord/Lemmas/Jordan/Jordan6.lean:903:8: declaration uses `sorry`
+⚠ [2361/2374] Replayed Jord.Brouwer.cubical_sperner_prep
+warning: Jord/Brouwer/cubical_sperner_prep.lean:66:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Brouwer/cubical_sperner_prep.lean:101:13: This simp argument is unused:
+  Fin.coe_eq_castSucc
+
+Hint: Omit it from the simp argument list.
+  simp only [̵F̵i̵n̵.̵c̵o̵e̵_̵e̵q̵_̵c̵a̵s̵t̵S̵u̵c̵c̵,̵ ̵F̵i̵n̵.̵c̵o̵e̵S̵u̵c̵c̵_̵e̵q̵_̵s̵u̵c̵c̵,̵[̲F̲i̲n̲.̲c̲o̲e̲S̲u̲c̲c̲_̲e̲q̲_̲s̲u̲c̲c̲,̲ Fin.val_fin_le] at h3
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Brouwer/cubical_sperner_prep.lean:101:34: This simp argument is unused:
+  Fin.coeSucc_eq_succ
+
+Hint: Omit it from the simp argument list.
+  simp only [Fin.coe_eq_castSucc, Fin.c̵o̵e̵S̵u̵c̵c̵_̵e̵q̵_̵s̵u̵c̵c̵,̵ ̵F̵i̵n̵.̵val_fin_le] at h3
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Brouwer/cubical_sperner_prep.lean:183:56: This simp argument is unused:
+  Fin.is_lt
+
+Hint: Omit it from the simp argument list.
+  simp only [hlt, ↓reduceIte, add_lt_add_iff_right,̵ ̵F̵i̵n̵.̵i̵s̵_̵l̵t̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Brouwer/cubical_sperner_prep.lean:248:21: This simp argument is unused:
+  Fin.ofNat_eq_cast
+
+Hint: Omit it from the simp argument list.
+  simp only [h6,̵ ̵F̵i̵n̵.̵o̵f̵N̵a̵t̵_̵e̵q̵_̵c̵a̵s̵t̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Brouwer/cubical_sperner_prep.lean:274:51: This simp argument is unused:
+  Fin.val_fin_lt
+
+Hint: Omit it from the simp argument list.
+  simp only [h3, ↓reduceIte, h4, Fin.mk_lt_mk, F̵i̵n̵.̵v̵a̵l̵_̵f̵i̵n̵_̵l̵t̵,̵ ̵gt_iff_lt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Brouwer/cubical_sperner_prep.lean:280:51: This simp argument is unused:
+  Fin.val_fin_lt
+
+Hint: Omit it from the simp argument list.
+  simp only [h3, ↓reduceIte, h4, Fin.mk_lt_mk, F̵i̵n̵.̵v̵a̵l̵_̵f̵i̵n̵_̵l̵t̵,̵ ̵gt_iff_lt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Brouwer/cubical_sperner_prep.lean:522:53: This simp argument is unused:
+  Nat.add_left_cancel_iff
+
+Hint: Omit it from the simp argument list.
+  simp only [h3, hij, lt_self_iff_false, ↓reduceIte,̵ ̵N̵a̵t̵.̵a̵d̵d̵_̵l̵e̵f̵t̵_̵c̵a̵n̵c̵e̵l̵_̵i̵f̵f̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2362/2374] Replayed Jord.Brouwer.cubical_sperner
+warning: Jord/Brouwer/cubical_sperner.lean:58:8: `Function.Surjective.injective_of_fintype` has been deprecated: Use `Function.Surjective.injective_of_finite` instead
+warning: Jord/Brouwer/cubical_sperner.lean:501:13: This simp argument is unused:
+  Fin.natCast_eq_last
+
+Hint: Omit it from the simp argument list.
+  simp only [F̵i̵n̵.̵n̵a̵t̵C̵a̵s̵t̵_̵e̵q̵_̵l̵a̵s̵t̵,̵ ̵Nat.succ_eq_add_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Brouwer/cubical_sperner.lean:762:23: This simp argument is unused:
+  Fin.natCast_eq_last
+
+Hint: Omit it from the simp argument list.
+  simp only [̵F̵i̵n̵.̵n̵a̵t̵C̵a̵s̵t̵_̵e̵q̵_̵l̵a̵s̵t̵,̵ ̵F̵i̵n̵.̵v̵a̵l̵_̵l̵a̵s̵t̵,̵[̲F̲i̲n̲.̲v̲a̲l̲_̲l̲a̲s̲t̲,̲ le_refl, le_add_iff_nonneg_right, zero_le, and_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Brouwer/cubical_sperner.lean:762:44: This simp argument is unused:
+  Fin.val_last
+
+Hint: Omit it from the simp argument list.
+  simp only [Fin.natCast_eq_last, F̵i̵n̵.̵v̵a̵l̵_̵l̵a̵s̵t̵,̵ ̵le_refl, le_add_iff_nonneg_right, zero_le, and_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2363/2374] Replayed Jord.Brouwer.apply_cubical_sperner
+warning: Jord/Brouwer/apply_cubical_sperner.lean:63:25: This simp argument is unused:
+  ne_eq
+
+Hint: Omit it from the simp argument list.
+  simp only [Fin.is_le', n̵e̵_̵e̵q̵,̵ ̵Fin.val_fin_le, true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2366/2374] Replayed Jord.Brouwer.convex_homeos
+warning: Jord/Brouwer/convex_homeos.lean:47:57: This simp argument is unused:
+  pL
+
+Hint: Omit it from the simp argument list.
+  simp only [Metric.mem_ball, dist_self, zero_lt_one,̵ ̵p̵L̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Brouwer/convex_homeos.lean:84:13: This simp argument is unused:
+  Pi.basisFun_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [Pi.b̵a̵s̵i̵s̵F̵u̵n̵_̵a̵p̵p̵l̵y̵,̵ ̵P̵i̵.̵one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2369/2374] Replayed Jord.Lemmas.Jordan.Jordan21
+warning: Jord/Lemmas/Jordan/Jordan21.lean:967:36: This simp argument is unused:
+  LSeg
+
+Hint: Omit it from the simp argument list.
+  simp [g1r, bot, L̵S̵e̵g̵,̵ ̵PiLp.add_apply, PiLp.smul_apply, smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/Jordan21.lean:1008:38: This simp argument is unused:
+  LSeg
+
+Hint: Omit it from the simp argument list.
+  simp [g3r, top, L̵S̵e̵g̵,̵ ̵PiLp.add_apply, PiLp.smul_apply, smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/Jordan21.lean:968:20: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Jord/Lemmas/Jordan/Jordan21.lean:1009:22: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Jord/Lemmas/Jordan/Jordan21.lean:968:20: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Jord/Lemmas/Jordan/Jordan21.lean:1009:22: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [2370/2374] Replayed Jord.Lemmas.Jordan.Jordan24
+warning: Jord/Lemmas/Jordan/Jordan24.lean:67:44: unused variable `hd`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/Jordan24.lean:196:40: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Jord/Lemmas/Jordan/Jordan24.lean:249:49: unused variable `hU`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2390/2410] Replayed Jord.Lemmas.Jordan.Jordan2c
+warning: Jord/Lemmas/Jordan/Jordan2c.lean:323:35: unused variable `hf`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/Jordan2c.lean:398:37: unused variable `hK`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2409/2410] Replayed Jord.Lemmas.Jordan.BorsukRetraction
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:82:5: unused variable `hPne`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:147:37: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:172:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:123:9: unused variable `a`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:123:11: unused variable `b`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:123:22: unused variable `h`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:195:47: unused variable `hr`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:196:42: unused variable `hAsub`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:197:5: unused variable `hAne`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:198:15: unused variable `h`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:257:22: unused variable `hr`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:258:18: unused variable `hCclosed`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:259:38: unused variable `hPpre`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:260:5: unused variable `hPne`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:261:5: unused variable `hPmax`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:263:34: unused variable `hAclosed`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:319:13: This simp argument is unused:
+  Set.piecewise
+
+Hint: Omit it from the simp argument list.
+  simp [g, S̵e̵t̵.̵p̵i̵e̵c̵e̵w̵i̵s̵e̵,̵ ̵hxnS, f₂]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:339:22: unused variable `hr`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:340:18: unused variable `hCclosed`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:341:38: unused variable `hPpre`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:342:5: unused variable `hPne`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:342:25: unused variable `hPsub`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:344:5: unused variable `hPmax`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:346:34: unused variable `hAclosed`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:408:13: This simp argument is unused:
+  Set.piecewise
+
+Hint: Omit it from the simp argument list.
+  simp [g, S̵e̵t̵.̵p̵i̵e̵c̵e̵w̵i̵s̵e̵,̵ ̵hxnS, f₂]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:457:35: This simp argument is unused:
+  Subtype.coe_mk
+
+Hint: Omit it from the simp argument list.
+  simp only [̵S̵u̵b̵t̵y̵p̵e̵.̵c̵o̵e̵_̵m̵k̵]̵ ̵at hval
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:554:6: declaration uses `sorry`
+✖ [2410/2410] Building Jord.JordanProof (5.7s)
+trace: .> LEAN_PATH=/home/sankalp/projects/leaner/miz-jord/jord/.lake/packages/Cli/.lake/build/lib/lean:/home/sankalp/projects/leaner/miz-jord/jord/.lake/packages/batteries/.lake/build/lib/lean:/home/sankalp/projects/leaner/miz-jord/jord/.lake/packages/Qq/.lake/build/lib/lean:/home/sankalp/projects/leaner/miz-jord/jord/.lake/packages/aesop/.lake/build/lib/lean:/home/sankalp/projects/leaner/miz-jord/jord/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/sankalp/projects/leaner/miz-jord/jord/.lake/packages/importGraph/.lake/build/lib/lean:/home/sankalp/projects/leaner/miz-jord/jord/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/sankalp/projects/leaner/miz-jord/jord/.lake/packages/plausible/.lake/build/lib/lean:/home/sankalp/projects/leaner/miz-jord/jord/.lake/packages/mathlib/.lake/build/lib/lean:/home/sankalp/projects/leaner/miz-jord/jord/.lake/build/lib/lean /home/sankalp/.elan/toolchains/leanprover--lean4---v4.30.0-rc1/bin/lean /home/sankalp/projects/leaner/miz-jord/jord/Jord/JordanProof.lean -o /home/sankalp/projects/leaner/miz-jord/jord/.lake/build/lib/lean/Jord/JordanProof.olean -i /home/sankalp/projects/leaner/miz-jord/jord/.lake/build/lib/lean/Jord/JordanProof.ilean -c /home/sankalp/projects/leaner/miz-jord/jord/.lake/build/ir/Jord/JordanProof.c --setup /home/sankalp/projects/leaner/miz-jord/jord/.lake/build/ir/Jord/JordanProof.setup.json --json
+error: Jord/JordanProof.lean:175:5: unknown tactic
+error: Jord/JordanProof.lean:173:52: unsolved goals
+⊢ IsPreconnected (Metric.sphere 0 1)
+error: Jord/JordanProof.lean:191:41: Unknown identifier `convex_upward_ray`
+error: Jord/JordanProof.lean:197:16: Unknown identifier `unbounded_upward_ray`
+error: Jord/JordanProof.lean:209:41: Unknown identifier `convex_downward_ray`
+error: Jord/JordanProof.lean:215:16: Unknown identifier `unbounded_downward_ray`
+warning: Jord/JordanProof.lean:222:34: unused variable `hC`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/JordanProof.lean:223:33: unused variable `hp`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/JordanProof.lean:523:34: unused variable `hC`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+error: Jord/JordanProof.lean:782:15: Unknown identifier `scc_isPreconnected`
+error: Jord/JordanProof.lean:776:63: unsolved goals
+D : Set E2
+hC : IsSimpleClosedCurve D
+hmax : RealizeMaxDist a₀ b₀ D
+hne : D.Nonempty
+⊢ (D ∩ verticalLine 0).Nonempty
+warning: Jord/JordanProof.lean:1092:6: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Jord/JordanProof.lean:1097:6: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Jord/JordanProof.lean:1258:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Jord/JordanProof.lean:1573:38: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Jord/JordanProof.lean:1589:29: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Jord/JordanProof.lean:1626:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Jord/JordanProof.lean:1628:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Jord/JordanProof.lean:1685:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Jord/JordanProof.lean:1687:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Jord/JordanProof.lean:1689:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Jord/JordanProof.lean:1691:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Jord/JordanProof.lean:1756:2: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Jord/JordanProof.lean:1762:2: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Jord/JordanProof.lean:1885:5: unused variable `hqC`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/JordanProof.lean:2095:36: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Jord/JordanProof.lean:2095:67: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+error: Jord/JordanProof.lean:2196:56: Application type mismatch: The argument
+  hβRect
+has type
+  ∀ (t : ↑unitInterval), β t ∈ Trectangle (-1) 1 (-3) 3
+but is expected to have type
+  range ⇑β ⊆ Trectangle (-1) 1 (-3) 3
+in the application
+  path_trans_range_subset (segPath d x) β hdxRect hβRect
+error: Jord/JordanProof.lean:2208:8: Unknown identifier `jordan_th44`
+error: Jord/JordanProof.lean:2207:13: Tactic `rcases` failed: `x✝ : ?m.774` is not an inductive datatype
+error: Jord/JordanProof.lean:2305:45: Unknown identifier `jordan_th70`
+error: Jord/JordanProof.lean:2311:17: Application type mismatch: The argument
+  Homeomorph.symm_apply_apply h y
+has type
+  h.symm (h y) = y
+but is expected to have type
+  h.symm y = h.symm y
+in the application
+  ⟨hyB, Homeomorph.symm_apply_apply h y⟩
+warning: Jord/JordanProof.lean:2292:10: This simp argument is unused:
+  Metric.mem_sphere
+
+Hint: Omit it from the simp argument list.
+  simp [M̵e̵t̵r̵i̵c̵.̵m̵e̵m̵_̵s̵p̵h̵e̵r̵e̵,̵ ̵Prod.dist_eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/JordanProof.lean:2292:29: This simp argument is unused:
+  Prod.dist_eq
+
+Hint: Omit it from the simp argument list.
+  simp [Metric.mem_sphere,̵ ̵P̵r̵o̵d̵.̵d̵i̵s̵t̵_̵e̵q̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/JordanProof.lean:2294:10: This simp argument is unused:
+  Metric.mem_sphere
+
+Hint: Omit it from the simp argument list.
+  simp [M̵e̵t̵r̵i̵c̵.̵m̵e̵m̵_̵s̵p̵h̵e̵r̵e̵,̵ ̵Prod.dist_eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/JordanProof.lean:2294:29: This simp argument is unused:
+  Prod.dist_eq
+
+Hint: Omit it from the simp argument list.
+  simp [Metric.mem_sphere,̵ ̵P̵r̵o̵d̵.̵d̵i̵s̵t̵_̵e̵q̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/JordanProof.lean:2318:14: declaration uses `sorry`
+warning: Jord/JordanProof.lean:2328:5: unused variable `hJ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/JordanProof.lean:2545:44: `EuclideanSpace.norm_single` has been deprecated: Use `PiLp.norm_single` instead
+
+Note: The updated constant has a different type:
+  ∀ (p : ENNReal) {ι : Type u_2} (β : ι → Type u_4) [hp : Fact (1 ≤ p)] [inst : Fintype ι]
+    [inst_1 : (i : ι) → SeminormedAddCommGroup (β i)] [inst_2 : DecidableEq ι] (i : ι) (b : β i),
+    ‖PiLp.single p i b‖ = ‖b‖
+instead of
+  ∀ {ι : Type u_1} {𝕜 : Type u_3} [inst : RCLike 𝕜] [inst_1 : DecidableEq ι] [inst_2 : Fintype ι] (i : ι) (a : 𝕜),
+    ‖EuclideanSpace.single i a‖ = ‖a‖
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.norm_single` to `PiLp.norm_single x`).
+warning: Jord/JordanProof.lean:2584:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/JordanProof.lean:2573:5: unused variable `hP`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/JordanProof.lean:2573:41: unused variable `hq₂`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/JordanProof.lean:2574:39: unused variable `hne3`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/JordanProof.lean:2574:56: unused variable `hne4`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/JordanProof.lean:2575:5: unused variable `hne5`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+error: Jord/JordanProof.lean:2818:14: private declaration `path_of_isPathConnected` has already been declared
+error: Jord/JordanProof.lean:2824:14: private declaration `path_first_frontier_hit` has already been declared
+error: Jord/JordanProof.lean:2890:14: private declaration `big_trectangle_bounded` has already been declared
+error: Jord/JordanProof.lean:2915:14: private declaration `outside_component_rectangle_exit` has already been declared
+warning: Jord/JordanProof.lean:3138:34: unused variable `hC`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/JordanProof.lean:3138:63: unused variable `hK`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+error: Jord/JordanProof.lean:3282:36: Unknown identifier `scc_isPreconnected`
+warning: Jord/JordanProof.lean:3391:10: This simp argument is unused:
+  Metric.mem_sphere
+
+Hint: Omit it from the simp argument list.
+  simp [M̵e̵t̵r̵i̵c̵.̵m̵e̵m̵_̵s̵p̵h̵e̵r̵e̵,̵ ̵Prod.dist_eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/JordanProof.lean:3391:29: This simp argument is unused:
+  Prod.dist_eq
+
+Hint: Omit it from the simp argument list.
+  simp [Metric.mem_sphere,̵ ̵P̵r̵o̵d̵.̵d̵i̵s̵t̵_̵e̵q̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/JordanProof.lean:3393:10: This simp argument is unused:
+  Metric.mem_sphere
+
+Hint: Omit it from the simp argument list.
+  simp [M̵e̵t̵r̵i̵c̵.̵m̵e̵m̵_̵s̵p̵h̵e̵r̵e̵,̵ ̵Prod.dist_eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/JordanProof.lean:3393:29: This simp argument is unused:
+  Prod.dist_eq
+
+Hint: Omit it from the simp argument list.
+  simp [Metric.mem_sphere,̵ ̵P̵r̵o̵d̵.̵d̵i̵s̵t̵_̵e̵q̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+error: Lean exited with code 1
+Some required targets logged failures:
+- Jord.JordanProof
+error: build failed

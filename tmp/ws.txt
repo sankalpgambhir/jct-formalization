@@ -1,0 +1,9 @@
+        have hnorm_inj : Function.Injective norm := by$
+            intro p q hpq$
+            have hx : (p.x - wBound C) / (eBound C - wBound C) = (q.x\
+ - wBound C) / (eBound C - wBound C) := by$
+                simpa [norm, E2.x_mk] using congrArg E2.x hpq$
+            have hy : (p.y - sBound C) / (nBound C - sBound C) = (q.y\
+ - sBound C) / (nBound C - sBound C) := by$
+                simpa [norm, E2.y_mk] using congrArg E2.y hpq$
+            apply PiLp.ext$

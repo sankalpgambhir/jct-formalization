@@ -1,0 +1,18 @@
+    refine \342\237\250f \342\210\230 rev, ?_, ?_, ?_, ?_, ?_\342\237\
+\251$
+    \302\267 exact fun s t hEq => Subtype.ext <| by$
+            have h := congrArg Subtype.val (hfinj hEq)$
+            simp [rev] at h$
+            linarith$
+    \302\267 exact hfcont.comp <| by$
+            apply Continuous.subtype_mk$
+            exact continuous_const.sub continuous_subtype_val$
+        \302\267 constructor$
+            \302\267 rintro \342\237\250t, rfl\342\237\251$
+                exact hfrange \342\226\270 Set.mem_range_self (rev t)$
+            \302\267 intro hy$
+                rw [\342\206\220 hfrange] at hy$
+                rcases hy with \342\237\250t, rfl\342\237\251$
+                refine \342\237\250\342\237\2501 - (t : \342\204\235)\
+, by constructor <;> linarith [t.2.1, t.2.2]\342\237\251, ?_\342\237\
+\251$

@@ -1,0 +1,1297 @@
+⚠ [2327/2410] Replayed Jord.Lemmas.Jordan.SphereArc
+warning: Jord/Lemmas/Jordan/SphereArc.lean:113:31: unused variable `h0`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/SphereArc.lean:126:44: unused variable `h1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/SphereArc.lean:166:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:171:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:176:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:197:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:201:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:205:10: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:208:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:216:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:220:10: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:224:12: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:227:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:234:10: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:239:12: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:243:14: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:246:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:253:10: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:257:12: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:262:14: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:319:14: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:323:10: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:328:12: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Lemmas/Jordan/SphereArc.lean:405:31: unused variable `ht0`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/SphereArc.lean:509:40: unused variable `ht0`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/SphereArc.lean:544:8: unused variable `h`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2328/2410] Replayed Jord.Lemmas.Jordan.Jordan6
+warning: Jord/Lemmas/Jordan/Jordan6.lean:196:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Jord/Lemmas/Jordan/Jordan6.lean:364:8: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Jord/Lemmas/Jordan/Jordan6.lean:348:28: This simp argument is unused:
+  hs1
+
+Hint: Omit it from the simp argument list.
+  simp [arc2, arc2Sphere, h̵s̵1̵,̵ ̵cutSqParam_one, ht0, ht0u]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/Jordan6.lean:486:12: This simp argument is unused:
+  Metric.mem_sphere
+
+Hint: Omit it from the simp argument list.
+  simp [M̵e̵t̵r̵i̵c̵.̵m̵e̵m̵_̵s̵p̵h̵e̵r̵e̵,̵ ̵Prod.dist_eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/Jordan6.lean:486:31: This simp argument is unused:
+  Prod.dist_eq
+
+Hint: Omit it from the simp argument list.
+  simp [Metric.mem_sphere,̵ ̵P̵r̵o̵d̵.̵d̵i̵s̵t̵_̵e̵q̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/Jordan6.lean:518:12: This simp argument is unused:
+  Metric.mem_sphere
+
+Hint: Omit it from the simp argument list.
+  simp [M̵e̵t̵r̵i̵c̵.̵m̵e̵m̵_̵s̵p̵h̵e̵r̵e̵,̵ ̵Prod.dist_eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/Jordan6.lean:518:31: This simp argument is unused:
+  Prod.dist_eq
+
+Hint: Omit it from the simp argument list.
+  simp [Metric.mem_sphere,̵ ̵P̵r̵o̵d̵.̵d̵i̵s̵t̵_̵e̵q̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/Jordan6.lean:550:10: This simp argument is unused:
+  Metric.mem_sphere
+
+Hint: Omit it from the simp argument list.
+  simp [M̵e̵t̵r̵i̵c̵.̵m̵e̵m̵_̵s̵p̵h̵e̵r̵e̵,̵ ̵Prod.dist_eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/Jordan6.lean:550:29: This simp argument is unused:
+  Prod.dist_eq
+
+Hint: Omit it from the simp argument list.
+  simp [Metric.mem_sphere,̵ ̵P̵r̵o̵d̵.̵d̵i̵s̵t̵_̵e̵q̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/Jordan6.lean:552:10: This simp argument is unused:
+  Metric.mem_sphere
+
+Hint: Omit it from the simp argument list.
+  simp [M̵e̵t̵r̵i̵c̵.̵m̵e̵m̵_̵s̵p̵h̵e̵r̵e̵,̵ ̵Prod.dist_eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/Jordan6.lean:552:29: This simp argument is unused:
+  Prod.dist_eq
+
+Hint: Omit it from the simp argument list.
+  simp [Metric.mem_sphere,̵ ̵P̵r̵o̵d̵.̵d̵i̵s̵t̵_̵e̵q̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/Jordan6.lean:895:8: declaration uses `sorry`
+warning: Jord/Lemmas/Jordan/Jordan6.lean:903:8: declaration uses `sorry`
+⚠ [2362/2410] Replayed Jord.Brouwer.cubical_sperner_prep
+warning: Jord/Brouwer/cubical_sperner_prep.lean:66:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/Brouwer/cubical_sperner_prep.lean:101:13: This simp argument is unused:
+  Fin.coe_eq_castSucc
+
+Hint: Omit it from the simp argument list.
+  simp only [̵F̵i̵n̵.̵c̵o̵e̵_̵e̵q̵_̵c̵a̵s̵t̵S̵u̵c̵c̵,̵ ̵F̵i̵n̵.̵c̵o̵e̵S̵u̵c̵c̵_̵e̵q̵_̵s̵u̵c̵c̵,̵[̲F̲i̲n̲.̲c̲o̲e̲S̲u̲c̲c̲_̲e̲q̲_̲s̲u̲c̲c̲,̲ Fin.val_fin_le] at h3
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Brouwer/cubical_sperner_prep.lean:101:34: This simp argument is unused:
+  Fin.coeSucc_eq_succ
+
+Hint: Omit it from the simp argument list.
+  simp only [Fin.coe_eq_castSucc, Fin.c̵o̵e̵S̵u̵c̵c̵_̵e̵q̵_̵s̵u̵c̵c̵,̵ ̵F̵i̵n̵.̵val_fin_le] at h3
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Brouwer/cubical_sperner_prep.lean:183:56: This simp argument is unused:
+  Fin.is_lt
+
+Hint: Omit it from the simp argument list.
+  simp only [hlt, ↓reduceIte, add_lt_add_iff_right,̵ ̵F̵i̵n̵.̵i̵s̵_̵l̵t̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Brouwer/cubical_sperner_prep.lean:248:21: This simp argument is unused:
+  Fin.ofNat_eq_cast
+
+Hint: Omit it from the simp argument list.
+  simp only [h6,̵ ̵F̵i̵n̵.̵o̵f̵N̵a̵t̵_̵e̵q̵_̵c̵a̵s̵t̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Brouwer/cubical_sperner_prep.lean:274:51: This simp argument is unused:
+  Fin.val_fin_lt
+
+Hint: Omit it from the simp argument list.
+  simp only [h3, ↓reduceIte, h4, Fin.mk_lt_mk, F̵i̵n̵.̵v̵a̵l̵_̵f̵i̵n̵_̵l̵t̵,̵ ̵gt_iff_lt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Brouwer/cubical_sperner_prep.lean:280:51: This simp argument is unused:
+  Fin.val_fin_lt
+
+Hint: Omit it from the simp argument list.
+  simp only [h3, ↓reduceIte, h4, Fin.mk_lt_mk, F̵i̵n̵.̵v̵a̵l̵_̵f̵i̵n̵_̵l̵t̵,̵ ̵gt_iff_lt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Brouwer/cubical_sperner_prep.lean:522:53: This simp argument is unused:
+  Nat.add_left_cancel_iff
+
+Hint: Omit it from the simp argument list.
+  simp only [h3, hij, lt_self_iff_false, ↓reduceIte,̵ ̵N̵a̵t̵.̵a̵d̵d̵_̵l̵e̵f̵t̵_̵c̵a̵n̵c̵e̵l̵_̵i̵f̵f̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2363/2410] Replayed Jord.Brouwer.cubical_sperner
+warning: Jord/Brouwer/cubical_sperner.lean:58:8: `Function.Surjective.injective_of_fintype` has been deprecated: Use `Function.Surjective.injective_of_finite` instead
+warning: Jord/Brouwer/cubical_sperner.lean:501:13: This simp argument is unused:
+  Fin.natCast_eq_last
+
+Hint: Omit it from the simp argument list.
+  simp only [F̵i̵n̵.̵n̵a̵t̵C̵a̵s̵t̵_̵e̵q̵_̵l̵a̵s̵t̵,̵ ̵Nat.succ_eq_add_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Brouwer/cubical_sperner.lean:762:23: This simp argument is unused:
+  Fin.natCast_eq_last
+
+Hint: Omit it from the simp argument list.
+  simp only [̵F̵i̵n̵.̵n̵a̵t̵C̵a̵s̵t̵_̵e̵q̵_̵l̵a̵s̵t̵,̵ ̵F̵i̵n̵.̵v̵a̵l̵_̵l̵a̵s̵t̵,̵[̲F̲i̲n̲.̲v̲a̲l̲_̲l̲a̲s̲t̲,̲ le_refl, le_add_iff_nonneg_right, zero_le, and_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Brouwer/cubical_sperner.lean:762:44: This simp argument is unused:
+  Fin.val_last
+
+Hint: Omit it from the simp argument list.
+  simp only [Fin.natCast_eq_last, F̵i̵n̵.̵v̵a̵l̵_̵l̵a̵s̵t̵,̵ ̵le_refl, le_add_iff_nonneg_right, zero_le, and_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2364/2410] Replayed Jord.Brouwer.apply_cubical_sperner
+warning: Jord/Brouwer/apply_cubical_sperner.lean:63:25: This simp argument is unused:
+  ne_eq
+
+Hint: Omit it from the simp argument list.
+  simp only [Fin.is_le', n̵e̵_̵e̵q̵,̵ ̵Fin.val_fin_le, true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2367/2410] Replayed Jord.Brouwer.convex_homeos
+warning: Jord/Brouwer/convex_homeos.lean:47:57: This simp argument is unused:
+  pL
+
+Hint: Omit it from the simp argument list.
+  simp only [Metric.mem_ball, dist_self, zero_lt_one,̵ ̵p̵L̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Brouwer/convex_homeos.lean:84:13: This simp argument is unused:
+  Pi.basisFun_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [Pi.b̵a̵s̵i̵s̵F̵u̵n̵_̵a̵p̵p̵l̵y̵,̵ ̵P̵i̵.̵one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2370/2410] Replayed Jord.Lemmas.Jordan.Jordan21
+warning: Jord/Lemmas/Jordan/Jordan21.lean:967:36: This simp argument is unused:
+  LSeg
+
+Hint: Omit it from the simp argument list.
+  simp [g1r, bot, L̵S̵e̵g̵,̵ ̵PiLp.add_apply, PiLp.smul_apply, smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/Jordan21.lean:1008:38: This simp argument is unused:
+  LSeg
+
+Hint: Omit it from the simp argument list.
+  simp [g3r, top, L̵S̵e̵g̵,̵ ̵PiLp.add_apply, PiLp.smul_apply, smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/Jordan21.lean:968:20: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Jord/Lemmas/Jordan/Jordan21.lean:1009:22: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Jord/Lemmas/Jordan/Jordan21.lean:968:20: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Jord/Lemmas/Jordan/Jordan21.lean:1009:22: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [2371/2410] Replayed Jord.Lemmas.Jordan.Jordan24
+warning: Jord/Lemmas/Jordan/Jordan24.lean:67:44: unused variable `hd`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/Jordan24.lean:196:40: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Jord/Lemmas/Jordan/Jordan24.lean:249:49: unused variable `hU`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2390/2410] Replayed Jord.Lemmas.Jordan.Jordan2c
+warning: Jord/Lemmas/Jordan/Jordan2c.lean:323:35: unused variable `hf`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/Jordan2c.lean:398:37: unused variable `hK`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2409/2410] Built Jord.Lemmas.Jordan.BorsukRetraction (2.4s)
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:82:5: unused variable `hPne`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:147:37: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:172:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:123:9: unused variable `a`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:123:11: unused variable `b`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:123:22: unused variable `h`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:195:47: unused variable `hr`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:196:42: unused variable `hAsub`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:197:5: unused variable `hAne`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:198:15: unused variable `h`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:257:22: unused variable `hr`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:258:18: unused variable `hCclosed`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:259:38: unused variable `hPpre`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:260:5: unused variable `hPne`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:261:5: unused variable `hPmax`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:263:34: unused variable `hAclosed`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:319:13: This simp argument is unused:
+  Set.piecewise
+
+Hint: Omit it from the simp argument list.
+  simp [g, S̵e̵t̵.̵p̵i̵e̵c̵e̵w̵i̵s̵e̵,̵ ̵hxnS, f₂]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:339:22: unused variable `hr`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:340:18: unused variable `hCclosed`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:341:38: unused variable `hPpre`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:342:5: unused variable `hPne`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:342:25: unused variable `hPsub`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:344:5: unused variable `hPmax`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:346:34: unused variable `hAclosed`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:408:13: This simp argument is unused:
+  Set.piecewise
+
+Hint: Omit it from the simp argument list.
+  simp [g, S̵e̵t̵.̵p̵i̵e̵c̵e̵w̵i̵s̵e̵,̵ ̵hxnS, f₂]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:457:35: This simp argument is unused:
+  Subtype.coe_mk
+
+Hint: Omit it from the simp argument list.
+  simp only [̵S̵u̵b̵t̵y̵p̵e̵.̵c̵o̵e̵_̵m̵k̵]̵ ̵at hval
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/Lemmas/Jordan/BorsukRetraction.lean:554:6: declaration uses `sorry`
+✖ [2410/2410] Building Jord.JordanProof (5.2s)
+trace: .> LEAN_PATH=/home/sankalp/projects/leaner/miz-jord/jord/.lake/packages/Cli/.lake/build/lib/lean:/home/sankalp/projects/leaner/miz-jord/jord/.lake/packages/batteries/.lake/build/lib/lean:/home/sankalp/projects/leaner/miz-jord/jord/.lake/packages/Qq/.lake/build/lib/lean:/home/sankalp/projects/leaner/miz-jord/jord/.lake/packages/aesop/.lake/build/lib/lean:/home/sankalp/projects/leaner/miz-jord/jord/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/sankalp/projects/leaner/miz-jord/jord/.lake/packages/importGraph/.lake/build/lib/lean:/home/sankalp/projects/leaner/miz-jord/jord/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/sankalp/projects/leaner/miz-jord/jord/.lake/packages/plausible/.lake/build/lib/lean:/home/sankalp/projects/leaner/miz-jord/jord/.lake/packages/mathlib/.lake/build/lib/lean:/home/sankalp/projects/leaner/miz-jord/jord/.lake/build/lib/lean /home/sankalp/.elan/toolchains/leanprover--lean4---v4.30.0-rc1/bin/lean /home/sankalp/projects/leaner/miz-jord/jord/Jord/JordanProof.lean -o /home/sankalp/projects/leaner/miz-jord/jord/.lake/build/lib/lean/Jord/JordanProof.olean -i /home/sankalp/projects/leaner/miz-jord/jord/.lake/build/lib/lean/Jord/JordanProof.ilean -c /home/sankalp/projects/leaner/miz-jord/jord/.lake/build/ir/Jord/JordanProof.c --setup /home/sankalp/projects/leaner/miz-jord/jord/.lake/build/ir/Jord/JordanProof.setup.json --json
+warning: Jord/JordanProof.lean:293:29: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/JordanProof.lean:309:29: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Jord/JordanProof.lean:361:34: unused variable `hC`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Jord/JordanProof.lean:362:33: unused variable `hp`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+error: Jord/JordanProof.lean:515:46: Unknown identifier `a₀`
+
+Note: It is not possible to treat `a₀` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+error: Jord/JordanProof.lean:515:49: Unknown identifier `b₀`
+
+Note: It is not possible to treat `b₀` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+error: Jord/JordanProof.lean:517:15: Unknown identifier `a₀`
+
+Note: It is not possible to treat `a₀` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+error: Jord/JordanProof.lean:517:18: Unknown identifier `b₀`
+
+Note: It is not possible to treat `b₀` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+error: Jord/JordanProof.lean:518:15: Unknown identifier `a₀`
+
+Note: It is not possible to treat `a₀` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+error: Jord/JordanProof.lean:518:18: Unknown identifier `b₀`
+
+Note: It is not possible to treat `b₀` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+error: Jord/JordanProof.lean:520:16: overloaded, errors 
+  520:17 Unknown identifier `a₀`
+  
+  Note: It is not possible to treat `a₀` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+  
+  invalid {...} notation, expected type is not of the form (C ...)
+    Set E2
+error: Jord/JordanProof.lean:523:21: Unknown identifier `a₀`
+error: Jord/JordanProof.lean:523:27: Unknown identifier `jordan_th79`
+error: Jord/JordanProof.lean:524:21: Unknown identifier `b₀`
+error: Jord/JordanProof.lean:524:27: Unknown identifier `jordan_th80`
+error: Jord/JordanProof.lean:525:34: Unknown identifier `a₀`
+error: Jord/JordanProof.lean:525:37: Unknown identifier `b₀`
+error: Jord/JordanProof.lean:527:38: Unknown identifier `a₀`
+error: Jord/JordanProof.lean:527:41: Unknown identifier `b₀`
+error: Jord/JordanProof.lean:530:28: Unknown identifier `UMP_mem`
+error: Jord/JordanProof.lean:531:28: Unknown identifier `LMP_mem`
+error: Jord/JordanProof.lean:544:6: Application type mismatch: The argument
+  jordan21_17 C hC hK
+has type
+  wBound (UpperArc C) = wBound C
+but is expected to have type
+  wBound C = wBound (UpperArc C)
+in the application
+  And.intro (jordan21_17 C hC hK)
+error: Jord/JordanProof.lean:551:6: Application type mismatch: The argument
+  jordan21_19 C hC hK
+has type
+  wBound (LowerArc C) = wBound C
+but is expected to have type
+  wBound C = wBound (LowerArc C)
+in the application
+  And.intro (jordan21_19 C hC hK)
+error: Jord/JordanProof.lean:555:65: Unknown identifier `a₀`
+
+Note: It is not possible to treat `a₀` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+error: Jord/JordanProof.lean:555:68: Unknown identifier `b₀`
+
+Note: It is not possible to treat `b₀` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+error: Jord/JordanProof.lean:558:47: Unknown identifier `a₀`
+error: Jord/JordanProof.lean:558:50: Unknown identifier `b₀`
+error: Jord/JordanProof.lean:558:53: Unknown identifier `hJ`
+error: Jord/JordanProof.lean:562:12: Unknown identifier `a₀`
+error: Jord/JordanProof.lean:562:20: Unknown identifier `a₀_coord0`
+error: Jord/JordanProof.lean:566:12: Unknown identifier `b₀`
+error: Jord/JordanProof.lean:566:20: Unknown identifier `b₀_coord0`
+error: Jord/JordanProof.lean:638:45: Unknown identifier `hne`
+error: Jord/JordanProof.lean:640:6: Tactic `apply` failed: could not unify the conclusion of `csInf_le (IsCompact.bddBelow hImg)`
+  sInf (E2.x '' S) ≤ ?m.53
+with the goal
+  a ≤ wBound S
+
+Note: The full type of `csInf_le (IsCompact.bddBelow hImg)` is
+  ?m.53 ∈ E2.x '' S → sInf (E2.x '' S) ≤ ?m.53
+
+case left.a
+S : Set E2
+hK : IsCompact S
+hne : S.Nonempty
+a : ℝ
+hx : ∀ p ∈ S, p.x = a
+hImg : IsCompact (E2.x '' S)
+⊢ a ≤ wBound S
+error: Jord/JordanProof.lean:645:6: Tactic `apply` failed: could not unify the conclusion of `le_csSup (IsCompact.bddAbove hImg)`
+  ?m.82 ≤ sSup (E2.x '' S)
+with the goal
+  eBound S ≤ a
+
+Note: The full type of `le_csSup (IsCompact.bddAbove hImg)` is
+  ?m.82 ∈ E2.x '' S → ?m.82 ≤ sSup (E2.x '' S)
+
+case right.a
+S : Set E2
+hK : IsCompact S
+hne : S.Nonempty
+a : ℝ
+hx : ∀ p ∈ S, p.x = a
+hImg : IsCompact (E2.x '' S)
+⊢ eBound S ≤ a
+error: Jord/JordanProof.lean:683:12: linarith failed to find a contradiction
+case left.h
+p q : E2
+hqp : q.y ≤ p.y
+t : ℝ
+ht0 : 0 ≤ t
+ht1 : t ≤ 1
+a✝ : (1 - t) * p.ofLp 1 + t * q.ofLp 1 < q.ofLp 1
+⊢ False
+failed
+error: Jord/JordanProof.lean:683:12: linarith failed to find a contradiction
+case right.h
+p q : E2
+hqp : q.y ≤ p.y
+t : ℝ
+ht0 : 0 ≤ t
+ht1 : t ≤ 1
+a✝ : p.ofLp 1 < (1 - t) * p.ofLp 1 + t * q.ofLp 1
+⊢ False
+failed
+error: Jord/JordanProof.lean:698:10: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  p.ofLp 0
+in the target expression
+  r.ofLp ⟨0, ⋯⟩ = (1 - (p.y - r.y) / (p.y - q.y)) * p.ofLp ⟨0, ⋯⟩ + (p.y - r.y) / (p.y - q.y) * q.ofLp ⟨0, ⋯⟩
+
+case refine_3.h.«0»
+p q r : E2
+hpx : p.ofLp 0 = q.ofLp 0
+hrx : r.ofLp 0 = p.ofLp 0
+hqy_lt_py : q.y < p.y
+hqy_ry : q.y ≤ r.y
+hry_py : r.y ≤ p.y
+⊢ r.ofLp ⟨0, ⋯⟩ = (1 - (p.y - r.y) / (p.y - q.y)) * p.ofLp ⟨0, ⋯⟩ + (p.y - r.y) / (p.y - q.y) * q.ofLp ⟨0, ⋯⟩
+info: Jord/JordanProof.lean:703:6: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+error: Jord/JordanProof.lean:700:4: unsolved goals
+case refine_3.h.«1»
+p q r : E2
+hpx : p.x = q.x
+hrx : r.x = p.x
+hqy_lt_py : q.y < p.y
+hqy_ry : q.y ≤ r.y
+hry_py : r.y ≤ p.y
+hden : p.y - q.y ≠ 0
+⊢ r.ofLp ⟨1, ⋯⟩ =
+    -(p.ofLp 1 * (p.ofLp 1 - q.ofLp 1)⁻¹ * p.ofLp ⟨1, ⋯⟩) + p.ofLp 1 * (p.ofLp 1 - q.ofLp 1)⁻¹ * q.ofLp ⟨1, ⋯⟩ +
+          r.ofLp 1 * (p.ofLp 1 - q.ofLp 1)⁻¹ * p.ofLp ⟨1, ⋯⟩ -
+        r.ofLp 1 * (p.ofLp 1 - q.ofLp 1)⁻¹ * q.ofLp ⟨1, ⋯⟩ +
+      p.ofLp ⟨1, ⋯⟩
+error: Jord/JordanProof.lean:706:46: Unknown identifier `a₀`
+
+Note: It is not possible to treat `a₀` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+error: Jord/JordanProof.lean:706:49: Unknown identifier `b₀`
+
+Note: It is not possible to treat `b₀` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+error: Jord/JordanProof.lean:708:12: Application type mismatch: The argument
+  Jc
+has type
+  E2
+but is expected to have type
+  Set E2
+in the application
+  IsArc Jc
+error: Jord/JordanProof.lean:708:15: Unknown identifier `a₀`
+
+Note: It is not possible to treat `a₀` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+error: Jord/JordanProof.lean:708:18: Unknown identifier `b₀`
+
+Note: It is not possible to treat `b₀` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+error: Jord/JordanProof.lean:709:12: Application type mismatch: The argument
+  Jd
+has type
+  E2
+but is expected to have type
+  Set E2
+in the application
+  IsArc Jd
+error: Jord/JordanProof.lean:709:15: Unknown identifier `a₀`
+
+Note: It is not possible to treat `a₀` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+error: Jord/JordanProof.lean:709:18: Unknown identifier `b₀`
+
+Note: It is not possible to treat `b₀` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+error: Jord/JordanProof.lean:710:10: failed to synthesize instance of type class
+  Union E2
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+error: Jord/JordanProof.lean:711:6: failed to synthesize instance of type class
+  Inter E2
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+error: Jord/JordanProof.lean:712:6: failed to synthesize instance of type class
+  Membership E2 E2
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+error: Jord/JordanProof.lean:713:6: failed to synthesize instance of type class
+  Membership E2 E2
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+error: Jord/JordanProof.lean:714:6: failed to synthesize instance of type class
+  Membership E2 E2
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+error: Jord/JordanProof.lean:722:39: Application type mismatch: The argument
+  Jc
+has type
+  E2
+but is expected to have type
+  Set E2
+in the application
+  Disjoint (LSeg (E2.mk 0 (-3)) x) Jc
+error: Jord/JordanProof.lean:723:26: Application type mismatch: The argument
+  Jd
+has type
+  E2
+but is expected to have type
+  Set E2
+in the application
+  Disjoint (LSeg l x) Jd
+error: Jord/JordanProof.lean:711:16: overloaded, errors 
+  711:17 Unknown identifier `a₀`
+  
+  Note: It is not possible to treat `a₀` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+  
+  invalid {...} notation, expected type is not known
+error: Jord/JordanProof.lean:726:29: Unknown identifier `a₀`
+error: Jord/JordanProof.lean:727:30: Unknown identifier `jordan_th75`
+error: Jord/JordanProof.lean:728:29: Unknown identifier `jordan_th76`
+error: Jord/JordanProof.lean:739:24: unsolved goals
+C : Set E2
+hC : IsSimpleClosedCurve C
+hK : IsCompact C
+hmax : RealizeMaxDist sorry sorry C
+Jc Jd : Set E2
+hJc : IsArc Jc sorry sorry
+hJd : IsArc Jd sorry sorry
+hUnion : C = Jc ∪ Jd
+hInter : Jc ∩ Jd = sorry
+left✝ : UMP C ∈ Jc
+hLMPJd : LMP C ∈ Jd
+hwJc : wBound C = wBound Jc
+heJc : eBound C = eBound Jc
+hneC : C.Nonempty
+hwC : wBound C = -1
+heC : eBound C = 1
+hwJc' : wBound Jc = -1
+heJc' : eBound Jc = 1
+hJcK : IsCompact Jc
+hJdK : IsCompact Jd
+hJcSlice : (Jc ∩ verticalLine ((eBound Jc + wBound Jc) / 2)).Nonempty
+l : E2 := LMP Jc
+hlJc : l ∈ Jc
+⊢ (E2.mk 0 (sInf (E2.y '' (Jc ∩ verticalLine 0)))).x = 0
+error: Jord/JordanProof.lean:745:17: Unknown identifier `a₀`
+error: Jord/JordanProof.lean:748:15: Unknown identifier `a₀_coord0`
+error: Jord/JordanProof.lean:745:23: unsolved goals
+C : Set E2
+hC : IsSimpleClosedCurve C
+hK : IsCompact C
+hmax : RealizeMaxDist sorry sorry C
+Jc Jd : Set E2
+hJc : IsArc Jc sorry sorry
+hJd : IsArc Jd sorry sorry
+hUnion : C = Jc ∪ Jd
+hInter : Jc ∩ Jd = sorry
+left✝ : UMP C ∈ Jc
+hLMPJd : LMP C ∈ Jd
+hwJc : wBound C = wBound Jc
+heJc : eBound C = eBound Jc
+hneC : C.Nonempty
+hwC : wBound C = -1
+heC : eBound C = 1
+hwJc' : wBound Jc = -1
+heJc' : eBound Jc = 1
+hJcK : IsCompact Jc
+hJdK : IsCompact Jd
+hJcSlice : (Jc ∩ verticalLine ((eBound Jc + wBound Jc) / 2)).Nonempty
+l : E2 := LMP Jc
+hlJc : l ∈ Jc
+hlx : l.x = 0
+hlC : l ∈ C
+hEq : l = sorry
+hxeq : 0 = (sorry ()).x
+⊢ False
+error: Jord/JordanProof.lean:749:17: Unknown identifier `b₀`
+error: Jord/JordanProof.lean:752:15: Unknown identifier `b₀_coord0`
+error: Jord/JordanProof.lean:749:23: unsolved goals
+C : Set E2
+hC : IsSimpleClosedCurve C
+hK : IsCompact C
+hmax : RealizeMaxDist sorry sorry C
+Jc Jd : Set E2
+hJc : IsArc Jc sorry sorry
+hJd : IsArc Jd sorry sorry
+hUnion : C = Jc ∪ Jd
+hInter : Jc ∩ Jd = sorry
+left✝ : UMP C ∈ Jc
+hLMPJd : LMP C ∈ Jd
+hwJc : wBound C = wBound Jc
+heJc : eBound C = eBound Jc
+hneC : C.Nonempty
+hwC : wBound C = -1
+heC : eBound C = 1
+hwJc' : wBound Jc = -1
+heJc' : eBound Jc = 1
+hJcK : IsCompact Jc
+hJdK : IsCompact Jd
+hJcSlice : (Jc ∩ verticalLine ((eBound Jc + wBound Jc) / 2)).Nonempty
+l : E2 := LMP Jc
+hlJc : l ∈ Jc
+hlx : l.x = 0
+hlC : l ∈ C
+hla : l ≠ sorry
+hEq : l = sorry
+hxeq : 0 = (sorry ()).x
+⊢ False
+error: Jord/JordanProof.lean:753:26: Unknown identifier `LMP_mem`
+error: Jord/JordanProof.lean:755:26: Unknown identifier `jordan_th82`
+error: Jord/JordanProof.lean:760:10: Unknown identifier `LMP_y_lower_bound`
+error: Jord/JordanProof.lean:765:28: Unknown identifier `jordan_th84`
+error: Jord/JordanProof.lean:774:38: Unknown identifier `jordan_th84`
+warning: Jord/JordanProof.lean:796:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+error: Jord/JordanProof.lean:805:20: Unknown identifier `a₀`
+error: Jord/JordanProof.lean:805:29: Unknown identifier `b₀`
+error: Jord/JordanProof.lean:806:18: overloaded, errors 
+  806:19 Unknown identifier `a₀`
+  
+  invalid {...} notation, expected type is not of the form (C ...)
+    Set E2
+error: Jord/JordanProof.lean:833:24: unsolved goals
+C : Set E2
+hC : IsSimpleClosedCurve C
+hK : IsCompact C
+hmax : RealizeMaxDist sorry sorry C
+Jc Jd : Set E2
+hJc : IsArc Jc sorry sorry
+hJd : IsArc Jd sorry sorry
+hUnion : C = Jc ∪ Jd
+hInter : Jc ∩ Jd = sorry
+left✝ : UMP C ∈ Jc
+hLMPJd : LMP C ∈ Jd
+hwJc : wBound C = wBound Jc
+heJc : eBound C = eBound Jc
+hneC : C.Nonempty
+hwC : wBound C = -1
+heC : eBound C = 1
+hwJc' : wBound Jc = -1
+heJc' : eBound Jc = 1
+hJcK : IsCompact Jc
+hJdK : IsCompact Jd
+hJcSlice : (Jc ∩ verticalLine ((eBound Jc + wBound Jc) / 2)).Nonempty
+l : E2 := LMP Jc
+hlJc : l ∈ Jc
+hlx : l.x = 0
+hlC : l ∈ C
+hla : l ≠ sorry
+hlb : l ≠ sorry
+hjC : LMP C ∈ C
+hjx : (LMP C).x = 0
+hjy_le_l : (LMP C).y ≤ l.y
+d : E2 := E2.mk 0 (-3)
+hdyl : d.y < l.y
+hjSeg : LMP C ∈ LSeg l d
+LJ : Set E2 := LSeg l d ∩ Jd
+hLJne : LJ.Nonempty
+hLJK : IsCompact LJ
+hLJvert : ∀ p ∈ LJ, p.x = 0
+hLJbounds : wBound LJ = 0 ∧ eBound LJ = 0
+hLJSlice : (LJ ∩ verticalLine ((eBound LJ + wBound LJ) / 2)).Nonempty
+k : E2 := UMP LJ
+hkLJ : k ∈ LJ
+hkx : k.x = 0
+hl_not_Jd : l ∉ Jd
+hk_ne_l : k ≠ l
+hky_bounds : d.y ≤ k.y ∧ k.y ≤ l.y
+hky_lt_l : k.y < l.y
+hjLJ : LMP C ∈ LJ
+hjmidLJ : (LMP C).x = (eBound LJ + wBound LJ) / 2
+hjy_le_k : (LMP C).y ≤ k.y
+x : E2 := (1 / 2) • (k + l)
+⊢ 2⁻¹ * k.ofLp 0 + 2⁻¹ * l.ofLp 0 = 0
+error: Jord/JordanProof.lean:886:28: Unknown identifier `jordan_th84`
+error: Jord/JordanProof.lean:895:56: Application type mismatch: The argument
+  hxx
+has type
+  x.x = 0
+but is expected to have type
+  d.x = 0
+in the application
+  Eq.trans (x_eq_of_mem_LSeg_vertical hdx hpSeg) hxx
+error: Jord/JordanProof.lean:900:6: linarith failed to find a contradiction
+case h
+C : Set E2
+hC : IsSimpleClosedCurve C
+hK : IsCompact C
+hmax : RealizeMaxDist sorry sorry C
+Jc Jd : Set E2
+hJc : IsArc Jc sorry sorry
+hJd : IsArc Jd sorry sorry
+hUnion : C = Jc ∪ Jd
+hInter : Jc ∩ Jd = sorry
+left✝ : UMP C ∈ Jc
+hLMPJd : LMP C ∈ Jd
+hwJc : wBound C = wBound Jc
+heJc : eBound C = eBound Jc
+hneC : C.Nonempty
+hwC : wBound C = -1
+heC : eBound C = 1
+hwJc' : wBound Jc = -1
+heJc' : eBound Jc = 1
+hJcK : IsCompact Jc
+hJdK : IsCompact Jd
+hJcSlice : (Jc ∩ verticalLine ((eBound Jc + wBound Jc) / 2)).Nonempty
+l : E2 := LMP Jc
+hlJc : l ∈ Jc
+hlx : l.x = 0
+hlC : l ∈ C
+hla : l ≠ sorry
+hlb : l ≠ sorry
+hjC : LMP C ∈ C
+hjx : (LMP C).x = 0
+hjy_le_l : (LMP C).y ≤ l.y
+d : E2 := E2.mk 0 (-3)
+hdyl : d.y < l.y
+hjSeg : LMP C ∈ LSeg l d
+LJ : Set E2 := LSeg l d ∩ Jd
+hLJne : LJ.Nonempty
+hLJK : IsCompact LJ
+hLJvert : ∀ p ∈ LJ, p.x = 0
+hLJbounds : wBound LJ = 0 ∧ eBound LJ = 0
+hLJSlice : (LJ ∩ verticalLine ((eBound LJ + wBound LJ) / 2)).Nonempty
+k : E2 := UMP LJ
+hkLJ : k ∈ LJ
+hkx : k.x = 0
+hl_not_Jd : l ∉ Jd
+hk_ne_l : k ≠ l
+hky_bounds : d.y ≤ k.y ∧ k.y ≤ l.y
+hky_lt_l : k.y < l.y
+hjLJ : LMP C ∈ LJ
+hjmidLJ : (LMP C).x = (eBound LJ + wBound LJ) / 2
+hjy_le_k : (LMP C).y ≤ k.y
+x : E2 := (1 / 2) • (k + l)
+hxx : x.x = 0
+hxy_gt_k : k.y < x.y
+hxy_lt_l : x.y < l.y
+hx_not_Jc : x ∉ Jc
+hxy_ge_d : d.y ≤ x.y
+hxLd : x ∈ LSeg l d
+hx_not_Jd : x ∉ Jd
+hxCc : x ∈ Cᶜ
+hs_lt_x : sBound C < x.y
+hx_lt_n : x.y < nBound C
+hd_lt_k : d.y < k.y
+t : ℝ
+ht0 : 0 ≤ t
+ht1 : t ≤ 1
+hpJc : (1 - t) • d + t • x ∈ Jc
+hpx : ((1 - t) • d + t • x).x = 0
+a✝ : x.ofLp 1 < (1 - t) * (E2.mk 0 (-3)).ofLp 1 + t * x.ofLp 1
+⊢ False
+failed
+error: Jord/JordanProof.lean:913:59: Application type mismatch: The argument
+  hxx
+has type
+  x.x = 0
+but is expected to have type
+  l.x = 0
+in the application
+  Eq.trans (x_eq_of_mem_LSeg_vertical hlx_eq hpSeg) hxx
+error: Jord/JordanProof.lean:917:6: linarith failed to find a contradiction
+case h
+C : Set E2
+hC : IsSimpleClosedCurve C
+hK : IsCompact C
+hmax : RealizeMaxDist sorry sorry C
+Jc Jd : Set E2
+hJc : IsArc Jc sorry sorry
+hJd : IsArc Jd sorry sorry
+hUnion : C = Jc ∪ Jd
+hInter : Jc ∩ Jd = sorry
+left✝ : UMP C ∈ Jc
+hLMPJd : LMP C ∈ Jd
+hwJc : wBound C = wBound Jc
+heJc : eBound C = eBound Jc
+hneC : C.Nonempty
+hwC : wBound C = -1
+heC : eBound C = 1
+hwJc' : wBound Jc = -1
+heJc' : eBound Jc = 1
+hJcK : IsCompact Jc
+hJdK : IsCompact Jd
+hJcSlice : (Jc ∩ verticalLine ((eBound Jc + wBound Jc) / 2)).Nonempty
+l : E2 := LMP Jc
+hlJc : l ∈ Jc
+hlx : l.x = 0
+hlC : l ∈ C
+hla : l ≠ sorry
+hlb : l ≠ sorry
+hjC : LMP C ∈ C
+hjx : (LMP C).x = 0
+hjy_le_l : (LMP C).y ≤ l.y
+d : E2 := E2.mk 0 (-3)
+hdyl : d.y < l.y
+hjSeg : LMP C ∈ LSeg l d
+LJ : Set E2 := LSeg l d ∩ Jd
+hLJne : LJ.Nonempty
+hLJK : IsCompact LJ
+hLJvert : ∀ p ∈ LJ, p.x = 0
+hLJbounds : wBound LJ = 0 ∧ eBound LJ = 0
+hLJSlice : (LJ ∩ verticalLine ((eBound LJ + wBound LJ) / 2)).Nonempty
+k : E2 := UMP LJ
+hkLJ : k ∈ LJ
+hkx : k.x = 0
+hl_not_Jd : l ∉ Jd
+hk_ne_l : k ≠ l
+hky_bounds : d.y ≤ k.y ∧ k.y ≤ l.y
+hky_lt_l : k.y < l.y
+hjLJ : LMP C ∈ LJ
+hjmidLJ : (LMP C).x = (eBound LJ + wBound LJ) / 2
+hjy_le_k : (LMP C).y ≤ k.y
+x : E2 := (1 / 2) • (k + l)
+hxx : x.x = 0
+hxy_gt_k : k.y < x.y
+hxy_lt_l : x.y < l.y
+hx_not_Jc : x ∉ Jc
+hxy_ge_d : d.y ≤ x.y
+hxLd : x ∈ LSeg l d
+hx_not_Jd : x ∉ Jd
+hxCc : x ∈ Cᶜ
+hs_lt_x : sBound C < x.y
+hx_lt_n : x.y < nBound C
+hd_lt_k : d.y < k.y
+hdxJc : Disjoint (LSeg d x) Jc
+t : ℝ
+ht0 : 0 ≤ t
+ht1 : t ≤ 1
+hpJd : (1 - t) • l + t • x ∈ Jd
+hpx : ((1 - t) • l + t • x).x = 0
+a✝ : (1 - t) * l.ofLp 1 + t * x.ofLp 1 < x.ofLp 1
+⊢ False
+failed
+error: Jord/JordanProof.lean:921:6: linarith failed to find a contradiction
+case h
+C : Set E2
+hC : IsSimpleClosedCurve C
+hK : IsCompact C
+hmax : RealizeMaxDist sorry sorry C
+Jc Jd : Set E2
+hJc : IsArc Jc sorry sorry
+hJd : IsArc Jd sorry sorry
+hUnion : C = Jc ∪ Jd
+hInter : Jc ∩ Jd = sorry
+left✝ : UMP C ∈ Jc
+hLMPJd : LMP C ∈ Jd
+hwJc : wBound C = wBound Jc
+heJc : eBound C = eBound Jc
+hneC : C.Nonempty
+hwC : wBound C = -1
+heC : eBound C = 1
+hwJc' : wBound Jc = -1
+heJc' : eBound Jc = 1
+hJcK : IsCompact Jc
+hJdK : IsCompact Jd
+hJcSlice : (Jc ∩ verticalLine ((eBound Jc + wBound Jc) / 2)).Nonempty
+l : E2 := LMP Jc
+hlJc : l ∈ Jc
+hlx : l.x = 0
+hlC : l ∈ C
+hla : l ≠ sorry
+hlb : l ≠ sorry
+hjC : LMP C ∈ C
+hjx : (LMP C).x = 0
+hjy_le_l : (LMP C).y ≤ l.y
+d : E2 := E2.mk 0 (-3)
+hdyl : d.y < l.y
+hjSeg : LMP C ∈ LSeg l d
+LJ : Set E2 := LSeg l d ∩ Jd
+hLJne : LJ.Nonempty
+hLJK : IsCompact LJ
+hLJvert : ∀ p ∈ LJ, p.x = 0
+hLJbounds : wBound LJ = 0 ∧ eBound LJ = 0
+hLJSlice : (LJ ∩ verticalLine ((eBound LJ + wBound LJ) / 2)).Nonempty
+k : E2 := UMP LJ
+hkLJ : k ∈ LJ
+hkx : k.x = 0
+hl_not_Jd : l ∉ Jd
+hk_ne_l : k ≠ l
+hky_bounds : d.y ≤ k.y ∧ k.y ≤ l.y
+hky_lt_l : k.y < l.y
+hjLJ : LMP C ∈ LJ
+hjmidLJ : (LMP C).x = (eBound LJ + wBound LJ) / 2
+hjy_le_k : (LMP C).y ≤ k.y
+x : E2 := (1 / 2) • (k + l)
+hxx : x.x = 0
+hxy_gt_k : k.y < x.y
+hxy_lt_l : x.y < l.y
+hx_not_Jc : x ∉ Jc
+hxy_ge_d : d.y ≤ x.y
+hxLd : x ∈ LSeg l d
+hx_not_Jd : x ∉ Jd
+hxCc : x ∈ Cᶜ
+hs_lt_x : sBound C < x.y
+hx_lt_n : x.y < nBound C
+hd_lt_k : d.y < k.y
+hdxJc : Disjoint (LSeg d x) Jc
+t : ℝ
+ht0 : 0 ≤ t
+ht1 : t ≤ 1
+hpJd : (1 - t) • l + t • x ∈ Jd
+hpx : ((1 - t) • l + t • x).x = 0
+hxy_le_p : x.y ≤ ((1 - t) • l + t • x).y
+a✝ : l.ofLp 1 < (1 - t) * l.ofLp 1 + t * x.ofLp 1
+⊢ False
+failed
+error: Jord/JordanProof.lean:941:4: linarith failed to find a contradiction
+case h
+C : Set E2
+hC : IsSimpleClosedCurve C
+hK : IsCompact C
+hmax : RealizeMaxDist sorry sorry C
+Jc Jd : Set E2
+hJc : IsArc Jc sorry sorry
+hJd : IsArc Jd sorry sorry
+hUnion : C = Jc ∪ Jd
+hInter : Jc ∩ Jd = sorry
+left✝ : UMP C ∈ Jc
+hLMPJd : LMP C ∈ Jd
+hwJc : wBound C = wBound Jc
+heJc : eBound C = eBound Jc
+hneC : C.Nonempty
+hwC : wBound C = -1
+heC : eBound C = 1
+hwJc' : wBound Jc = -1
+heJc' : eBound Jc = 1
+hJcK : IsCompact Jc
+hJdK : IsCompact Jd
+hJcSlice : (Jc ∩ verticalLine ((eBound Jc + wBound Jc) / 2)).Nonempty
+l : E2 := LMP Jc
+hlJc : l ∈ Jc
+hlx : l.x = 0
+hlC : l ∈ C
+hla : l ≠ sorry
+hlb : l ≠ sorry
+hjC : LMP C ∈ C
+hjx : (LMP C).x = 0
+hjy_le_l : (LMP C).y ≤ l.y
+d : E2 := E2.mk 0 (-3)
+hdyl : d.y < l.y
+hjSeg : LMP C ∈ LSeg l d
+LJ : Set E2 := LSeg l d ∩ Jd
+hLJne : LJ.Nonempty
+hLJK : IsCompact LJ
+hLJvert : ∀ p ∈ LJ, p.x = 0
+hLJbounds : wBound LJ = 0 ∧ eBound LJ = 0
+hLJSlice : (LJ ∩ verticalLine ((eBound LJ + wBound LJ) / 2)).Nonempty
+k : E2 := UMP LJ
+hkLJ : k ∈ LJ
+hkx : k.x = 0
+hl_not_Jd : l ∉ Jd
+hk_ne_l : k ≠ l
+hky_bounds : d.y ≤ k.y ∧ k.y ≤ l.y
+hky_lt_l : k.y < l.y
+hjLJ : LMP C ∈ LJ
+hjmidLJ : (LMP C).x = (eBound LJ + wBound LJ) / 2
+hjy_le_k : (LMP C).y ≤ k.y
+x : E2 := (1 / 2) • (k + l)
+hxx : x.x = 0
+hxy_gt_k : k.y < x.y
+hxy_lt_l : x.y < l.y
+hx_not_Jc : x ∉ Jc
+hxy_ge_d : d.y ≤ x.y
+hxLd : x ∈ LSeg l d
+hx_not_Jd : x ∉ Jd
+hxCc : x ∈ Cᶜ
+hs_lt_x : sBound C < x.y
+hx_lt_n : x.y < nBound C
+hd_lt_k : d.y < k.y
+hdxJc : Disjoint (LSeg d x) Jc
+hlxJd : Disjoint (LSeg l x) Jd
+a✝ : x.y ≤ -3
+⊢ False
+failed
+error: Jord/JordanProof.lean:943:30: Unknown identifier `jordan_th83`
+error: Jord/JordanProof.lean:945:49: Unknown identifier `UMP_mem`
+warning: Jord/JordanProof.lean:835:62: This simp argument is unused:
+  hkx
+
+Hint: Omit it from the simp argument list.
+  simp [E2.x, PiLp.add_apply, PiLp.smul_apply, smul_eq_mul, hk̵x̵,̵ ̵h̵lx]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/JordanProof.lean:835:67: This simp argument is unused:
+  hlx
+
+Hint: Omit it from the simp argument list.
+  simp [E2.x, PiLp.add_apply, PiLp.smul_apply, smul_eq_mul, hkx,̵ ̵h̵l̵x̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Jord/JordanProof.lean:899:69: This simp argument is unused:
+  E2.y_mk
+
+Hint: Omit it from the simp argument list.
+  simp only [E2.y, PiLp.add_apply, PiLp.smul_apply, smul_eq_mul,̵ ̵E̵2̵.̵y̵_̵m̵k̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+error: Jord/JordanProof.lean:949:46: Unknown identifier `a₀`
+
+Note: It is not possible to treat `a₀` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+error: Jord/JordanProof.lean:949:49: Unknown identifier `b₀`
+
+Note: It is not possible to treat `b₀` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+error: Jord/JordanProof.lean:952:4: Unknown identifier `normalized_gap_barrier_spec`
+error: Jord/JordanProof.lean:951:9: Tactic `rcases` failed: `x✝ : ?m.17` is not an inductive datatype
+error: Jord/JordanProof.lean:959:5: unsolved goals
+p q : E2
+⊢ ?m.12 • ?m.37 = p
+error: Jord/JordanProof.lean:960:5: unsolved goals
+p q : E2
+⊢ (?m.12 - 1) • ?m.37 + ?m.62 = q
+error: Jord/JordanProof.lean:966:28: Application type mismatch: The argument
+  rfl
+has type
+  ?m.46 = ?m.46
+but is expected to have type
+  (segPath p q) t = (1 - ↑t) • p + ↑t • q
+in the application
+  ⟨t.property.right, rfl⟩
+error: Jord/JordanProof.lean:968:26: Application type mismatch: The argument
+  rfl
+has type
+  ?m.84 = ?m.84
+but is expected to have type
+  (segPath p q) ⟨t, ⋯⟩ = (1 - t) • p + t • q
+in the application
+  Exists.intro ⟨t, ⟨ht0, ht1⟩⟩ rfl
+error: Jord/JordanProof.lean:989:4: linarith failed to find a contradiction
+case h.«0».h1.h
+p q : E2
+hpq : rectNorm p = rectNorm q
+hx : (p.x + 1) / 2 = (q.x + 1) / 2
+a✝ : p.ofLp ((fun i ↦ i) ⟨0, ⋯⟩) < q.ofLp ((fun i ↦ i) ⟨0, ⋯⟩)
+⊢ False
+failed
+error: Jord/JordanProof.lean:992:4: linarith failed to find a contradiction
+case h.«1».h1.h
+p q : E2
+hpq : rectNorm p = rectNorm q
+hy : (p.y + 3) / 6 = (q.y + 3) / 6
+a✝ : p.ofLp ((fun i ↦ i) ⟨1, ⋯⟩) < q.ofLp ((fun i ↦ i) ⟨1, ⋯⟩)
+⊢ False
+failed
+error: Jord/JordanProof.lean:1010:39: Unknown identifier `a₀`
+
+Note: It is not possible to treat `a₀` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+error: Jord/JordanProof.lean:1011:18: Unknown identifier `a₀_coord0`
+error: Jord/JordanProof.lean:1010:51: unsolved goals
+⊢ (E2.mk (((sorry ()).x + 1) / 2) (((sorry ()).y + 3) / 6)).ofLp 0 = 0
+warning: Jord/JordanProof.lean:1011:29: This simp argument is unused:
+  E2.x_mk
+
+Hint: Omit it from the simp argument list.
+  simp [rectNorm, a₀_coord0,̵ ̵E̵2̵.̵x̵_̵m̵k̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+error: Jord/JordanProof.lean:1013:39: Unknown identifier `b₀`
+
+Note: It is not possible to treat `b₀` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+error: Jord/JordanProof.lean:1014:18: Unknown identifier `b₀_coord0`
+error: Jord/JordanProof.lean:1013:51: unsolved goals
+⊢ (E2.mk (((sorry ()).x + 1) / 2) (((sorry ()).y + 3) / 6)).ofLp 0 = 1
+warning: Jord/JordanProof.lean:1014:29: This simp argument is unused:
+  E2.x_mk
+
+Hint: Omit it from the simp argument list.
+  simp [rectNorm, b₀_coord0,̵ ̵E̵2̵.̵x̵_̵m̵k̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+error: Jord/JordanProof.lean:1016:61: unsolved goals
+⊢ (E2.mk (((E2.mk 0 3).x + 1) / 2) ((3 + 3) / 6)).ofLp 1 = 1
+error: Jord/JordanProof.lean:1019:64: unsolved goals
+⊢ (E2.mk (((E2.mk 0 (-3)).x + 1) / 2) 0).ofLp 1 = 0
+error: Jord/JordanProof.lean:1030:18: linarith failed to find a contradiction
+case right
+p q : E2
+hp : -1 ≤ p.ofLp 0 ∧ p.ofLp 0 ≤ 1 ∧ -3 ≤ p.ofLp 1 ∧ p.ofLp 1 ≤ 3
+hq : -1 ≤ q.ofLp 0 ∧ q.ofLp 0 ≤ 1 ∧ -3 ≤ q.ofLp 1 ∧ q.ofLp 1 ≤ 3
+t : ℝ
+ht0 : 0 ≤ t
+ht1 : t ≤ 1
+⊢ False
+failed
+error: Jord/JordanProof.lean:1053:5: Unknown identifier `Metric.isCompact_closedBall.image`
+error: Jord/JordanProof.lean:1054:21: Unknown constant `Set.image_subset`
+error: Jord/JordanProof.lean:1062:4: maximum number of errors (100; from option `maxErrors`) reached, exiting
+error: Lean exited with code 1
+Some required targets logged failures:
+- Jord.JordanProof
+error: build failed

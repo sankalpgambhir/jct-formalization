@@ -1,0 +1,87 @@
+Jord/Lemmas/Jordan/BorsukRetraction.lean:81:5: warning: unused variable `hPne`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Jord/Lemmas/Jordan/BorsukRetraction.lean:119:6: warning: declaration uses `sorry`
+Jord/Lemmas/Jordan/BorsukRetraction.lean:137:47: warning: unused variable `hr`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Jord/Lemmas/Jordan/BorsukRetraction.lean:138:42: warning: unused variable `hAsub`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Jord/Lemmas/Jordan/BorsukRetraction.lean:139:5: warning: unused variable `hAne`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Jord/Lemmas/Jordan/BorsukRetraction.lean:140:15: warning: unused variable `h`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Jord/Lemmas/Jordan/BorsukRetraction.lean:199:22: warning: unused variable `hr`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Jord/Lemmas/Jordan/BorsukRetraction.lean:200:18: warning: unused variable `hCclosed`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Jord/Lemmas/Jordan/BorsukRetraction.lean:201:38: warning: unused variable `hPpre`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Jord/Lemmas/Jordan/BorsukRetraction.lean:202:5: warning: unused variable `hPne`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Jord/Lemmas/Jordan/BorsukRetraction.lean:203:5: warning: unused variable `hPmax`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Jord/Lemmas/Jordan/BorsukRetraction.lean:205:34: warning: unused variable `hAclosed`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Jord/Lemmas/Jordan/BorsukRetraction.lean:261:13: warning: This simp argument is unused:
+  Set.piecewise
+
+Hint: Omit it from the simp argument list.
+  simp [g, S̵e̵t̵.̵p̵i̵e̵c̵e̵w̵i̵s̵e̵,̵ ̵hxnS, f₂]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Jord/Lemmas/Jordan/BorsukRetraction.lean:281:22: warning: unused variable `hr`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Jord/Lemmas/Jordan/BorsukRetraction.lean:282:18: warning: unused variable `hCclosed`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Jord/Lemmas/Jordan/BorsukRetraction.lean:283:38: warning: unused variable `hPpre`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Jord/Lemmas/Jordan/BorsukRetraction.lean:284:5: warning: unused variable `hPne`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Jord/Lemmas/Jordan/BorsukRetraction.lean:284:25: warning: unused variable `hPsub`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Jord/Lemmas/Jordan/BorsukRetraction.lean:286:5: warning: unused variable `hPmax`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Jord/Lemmas/Jordan/BorsukRetraction.lean:288:34: warning: unused variable `hAclosed`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Jord/Lemmas/Jordan/BorsukRetraction.lean:350:13: warning: This simp argument is unused:
+  Set.piecewise
+
+Hint: Omit it from the simp argument list.
+  simp [g, S̵e̵t̵.̵p̵i̵e̵c̵e̵w̵i̵s̵e̵,̵ ̵hxnS, f₂]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Jord/Lemmas/Jordan/BorsukRetraction.lean:399:35: warning: This simp argument is unused:
+  Subtype.coe_mk
+
+Hint: Omit it from the simp argument list.
+  simp only [̵S̵u̵b̵t̵y̵p̵e̵.̵c̵o̵e̵_̵m̵k̵]̵ ̵at hval
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Jord/Lemmas/Jordan/BorsukRetraction.lean:582:54: error(lean.unknownIdentifier): Unknown constant `Set.inter_eq_empty_iff_disjoint`
+Jord/Lemmas/Jordan/BorsukRetraction.lean:603:54: error(lean.unknownIdentifier): Unknown constant `Set.inter_eq_empty_iff_disjoint`
+Jord/Lemmas/Jordan/BorsukRetraction.lean:625:8: error: Application type mismatch: The argument
+  Set.disjoint_iff.mp hCdisj
+has type
+  C₁ ∩ C₂ ⊆ ∅
+but is expected to have type
+  Disjoint C₁ C₂
+in the application
+  IsPreconnected.subset_left_of_subset_union hC₁open hC₂open (Set.disjoint_iff.mp hCdisj)
+Jord/Lemmas/Jordan/BorsukRetraction.lean:643:8: error(lean.unknownIdentifier): Unknown identifier `Metric.not_isBounded_iff`

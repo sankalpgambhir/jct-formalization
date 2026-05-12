@@ -553,7 +553,64 @@ lemma compact_curve_in_ball (C : Set E2) (hCcompact : IsCompact C) (p : E2) :
     E2 is 2-dimensional. -/
 lemma scc_empty_interior (C : Set E2) (hC : IsSimpleClosedCurve C) (x : E2)
     (hx : x ∈ C) : x ∈ closure Cᶜ := by
-  sorry
+  -- A simple closed curve is 1-dimensional, so has empty interior in ℝ².
+  -- Proof by contrapositive using jordan6_47.
+  by_contra h_not_closure
+  -- x ∉ closure Cᶜ means ∃ neighborhood U of x disjoint from Cᶜ, i.e., U ⊆ C
+  rw [mem_closure_iff_nhds] at h_not_closure
+  -- ¬∀ U ∈ 𝓝 x, U ∩ Cᶜ ≠ ∅ ↔ ∃ U ∈ 𝓝 x, U ∩ Cᶜ = ∅
+  rw [not_forall] at h_not_closure
+  obtain ⟨U, h_disj⟩ := h_not_closure
+  rw [not_imp] at h_disj
+  obtain ⟨hU_nhds, h_disj⟩ := h_disj
+  
+  -- Convert the disjointness condition to U ⊆ C
+  simp only [Set.inf_eq_inter, Set.bot_eq_empty, not_exists] at h_disj
+  have hU_C : U ⊆ C := fun y hy => by
+    by_contra hyC
+    exact h_disj y ⟨hy, hyC⟩
+  
+  -- Extract a metric ball from the neighborhood
+  obtain ⟨ε, hε, hball_U⟩ := Metric.nhds_basis_ball.mem_iff.mp hU_nhds
+  have hball_C : ball x ε ⊆ C := fun y hy => hU_C y (hball_U hy)
+  
+  -- Pick two distinct points at distance ε/4 in opposite horizontal directions
+  set p₁ := x + (ε / 4, (0 : ℝ)) with hp₁_def
+  set p₂ := x + (-(ε / 4), (0 : ℝ)) with hp₂_def
+  
+  -- Both are in the ball
+  have hp₁_mem : p₁ ∈ ball x ε := by
+    rw [Metric.mem_ball]; simp only [hp₁_def, E2.dist_eq]; norm_num; linarith
+  
+  have hp₂_mem : p₂ ∈ ball x ε := by
+    rw [Metric.mem_ball]; simp only [hp₂_def, E2.dist_eq]; norm_num; linarith
+  
+  have hp₁_C : p₁ ∈ C := hball_C hp₁_mem
+  have hp₂_C : p₂ ∈ C := hball_C hp₂_mem
+  
+  -- They are distinct
+  have hp_ne : p₁ ≠ p₂ := by
+    intro h; simp only [hp₁_def, hp₂_def] at h; norm_num at h
+  
+  -- The punctured ball is preconnected (rank > 1 in ℝ²)
+  have h_punc_pre : IsPreconnected (ball x (ε / 3) \ {x}) :=
+    isPreconnected_compl_singleton isPreconnected_ball
+  
+  -- The punctured ball is contained in C \ {p₁, p₂}
+  have h_subset : ball x (ε / 3) \ {x} ⊆ C \ {p₁, p₂} := by
+    intro y ⟨hy_ball, hy_ne⟩
+    refine ⟨hball_C (Metric.ball_subset_ball (by linarith) hy_ball), ?_⟩
+    simp only [Set.mem_insert_iff, Set.mem_singleton_iff, not_or]
+    constructor
+    · intro h; exact hy_ne (h ▸ rfl)
+    · intro h; exact hy_ne (h ▸ rfl)
+  
+  -- But jordan6_47 says C \ {p₁, p₂} is disconnected
+  have h_disc : ¬IsPreconnected (C \ {p₁, p₂}) :=
+    jordan6_47 C hC p₁ p₂ hp₁_C hp₂_C hp_ne
+  exfalso
+  have : IsPreconnected (C \ {p₁, p₂}) := isPreconnected_of_subset h_punc_pre h_subset
+  exact h_disc this
 
 -- ============================================================================
 -- Section 9: Main theorem — scc_component_closure
