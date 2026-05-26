@@ -1,0 +1,335 @@
+{
+  "set": {
+    "mizar": "set",
+    "mathlib": "Set \u03b1",
+    "import": "Mathlib.Order.SetPartition",
+    "match": "exact"
+  },
+  "Subset of X": {
+    "mizar": "Subset of X",
+    "mathlib": "Set \u03b1 where \u03b1 is carrier",
+    "import": "Mathlib.Data.Set.Basic",
+    "match": "exact"
+  },
+  "TopSpace": {
+    "mizar": "TopStruct / TopSpace (PRE_TOPC)",
+    "mathlib": "TopologicalSpace \u03b1",
+    "import": "Mathlib.Topology.Basic",
+    "match": "exact"
+  },
+  "Cl": {
+    "mizar": "Cl A (closure, PRE_TOPC)",
+    "mathlib": "closure A",
+    "import": "Mathlib.Topology.Basic",
+    "match": "exact"
+  },
+  "Int": {
+    "mizar": "Int A (interior, TOPS_1)",
+    "mathlib": "interior A",
+    "import": "Mathlib.Topology.Basic",
+    "match": "exact"
+  },
+  "Fr": {
+    "mizar": "Fr A (frontier/boundary, TOPS_1)",
+    "mathlib": "frontier A",
+    "import": "Mathlib.Topology.Basic",
+    "match": "exact"
+  },
+  "a_component": {
+    "mizar": "a_component / is_a_component_of (CONNSP_1)",
+    "mathlib": "connectedComponent / IsPreconnected",
+    "import": "Mathlib.Topology.Connected.Basic",
+    "match": "exact"
+  },
+  "connected": {
+    "mizar": "being connected (CONNSP_1)",
+    "mathlib": "IsConnected / ConnectedSpace",
+    "import": "Mathlib.Topology.Connected.Basic",
+    "match": "exact"
+  },
+  "compact": {
+    "mizar": "being compact (COMPTS_1)",
+    "mathlib": "IsCompact / CompactSpace",
+    "import": "Mathlib.Topology.Compactness.Compact",
+    "match": "exact"
+  },
+  "continuous": {
+    "mizar": "being continuous (TOPS_2 / being_homeomorphism)",
+    "mathlib": "Continuous f / Homeomorph",
+    "import": "Mathlib.Topology.Homeomorph",
+    "match": "exact"
+  },
+  "Hausdorff": {
+    "mizar": "Hausdorff (COMPTS_1)",
+    "mathlib": "T2Space",
+    "import": "Mathlib.Topology.Separation.Basic",
+    "match": "exact"
+  },
+  "are_separated": {
+    "mizar": "are_separated (CONNSP_1)",
+    "mathlib": "IsSeparated (or SeparatedNhds)",
+    "import": "Mathlib.Topology.Separation.Basic",
+    "match": "approximate",
+    "note": "Mizar uses set-based separation, Lean uses filter-based"
+  },
+  "SubSpace": {
+    "mizar": "SubSpace of T (PRE_TOPC)",
+    "mathlib": "TopologicalSpace.induced / Subtype",
+    "import": "Mathlib.Topology.Constructions",
+    "match": "exact"
+  },
+  "being_homeomorphism": {
+    "mizar": "being_homeomorphism (TOPS_2)",
+    "mathlib": "Homeomorph \u03b1 \u03b2",
+    "import": "Mathlib.Topology.Homeomorph",
+    "match": "exact"
+  },
+  "Component_of": {
+    "mizar": "Component_of(x, T) (CONNSP_1)",
+    "mathlib": "connectedComponentIn s x",
+    "import": "Mathlib.Topology.Connected.Basic",
+    "match": "exact"
+  },
+  "MetrStruct": {
+    "mizar": "MetrStruct / MetrSpace (METRIC_1)",
+    "mathlib": "MetricSpace / PseudoMetricSpace",
+    "import": "Mathlib.Topology.MetricSpace.Basic",
+    "match": "exact"
+  },
+  "dist": {
+    "mizar": "dist(x, y) (METRIC_1)",
+    "mathlib": "dist x y",
+    "import": "Mathlib.Topology.MetricSpace.Basic",
+    "match": "exact"
+  },
+  "TopSpaceMetr": {
+    "mizar": "TopSpaceMetr (TOPMETR)",
+    "mathlib": "MetricSpace.toTopologicalSpace",
+    "import": "Mathlib.Topology.MetricSpace.Basic",
+    "match": "exact"
+  },
+  "TOP-REAL n": {
+    "mizar": "TOP-REAL n (EUCLID)",
+    "mathlib": "EuclideanSpace \u211d (Fin n)",
+    "import": "Mathlib.Analysis.InnerProductSpace.PiL2",
+    "match": "exact",
+    "note": "Mizar's TOP-REAL n is the topological space on \u211d\u207f"
+  },
+  "|[x,y]|": {
+    "mizar": "|[x,y]| (point constructor, EUCLID)",
+    "mathlib": "![x, y] or EuclideanSpace.equiv (Fin 2) |>.symm ![x, y]",
+    "import": "Mathlib.Analysis.InnerProductSpace.PiL2",
+    "match": "approximate"
+  },
+  "proj1 / proj2": {
+    "mizar": "p`1, p`2 (coordinate projections)",
+    "mathlib": "p 0, p 1 (function application on Fin n \u2192 \u211d)",
+    "import": "Mathlib.Analysis.InnerProductSpace.PiL2",
+    "match": "exact"
+  },
+  "Pitag_dist": {
+    "mizar": "Pitag_dist (Euclidean distance, EUCLID)",
+    "mathlib": "dist (on EuclideanSpace)",
+    "import": "Mathlib.Analysis.InnerProductSpace.PiL2",
+    "match": "exact"
+  },
+  "RCOMP_1 intervals": {
+    "mizar": "[. a, b .] closed interval (RCOMP_1)",
+    "mathlib": "Set.Icc a b",
+    "import": "Mathlib.Order.Interval.Set.Basic",
+    "match": "exact"
+  },
+  "Simple_closed_curve": {
+    "mizar": "Simple_closed_curve (TOPREAL2) = mode for homeomorphic image of circle",
+    "mathlib": "No direct type; use \u2203 f : Metric.sphere (0:\u211d\u00d7\u211d) 1 \u2192 EuclideanSpace \u211d (Fin 2), Embedding f",
+    "import": "Mathlib.Topology.MetricSpace.Basic",
+    "match": "approximate",
+    "note": "Mizar defines as subset homeomorphic to circle. In Lean, define as embedding of S\u00b9."
+  },
+  "is_an_arc_of": {
+    "mizar": "is_an_arc_of(p, q, A) (TOPREAL1)",
+    "mathlib": "Path / IsPathConnected / ArcConnected",
+    "import": "Mathlib.Topology.PathConnected",
+    "match": "approximate",
+    "note": "An arc is an injective path. Use Path + injective condition."
+  },
+  "being_S-Seq": {
+    "mizar": "being_S-Seq = special sequence (axis-aligned, TOPREAL1)",
+    "mathlib": "*(none)*",
+    "import": "",
+    "match": "none",
+    "note": "Finite sequence of points forming axis-aligned segments"
+  },
+  "L~": {
+    "mizar": "L~f = polyline through sequence f (TOPREAL1)",
+    "mathlib": "*(none)* \u2014 define as union of segments",
+    "import": "",
+    "match": "partial",
+    "note": "Union of line segments between consecutive points"
+  },
+  "Brouwer_fixed_point": {
+    "mizar": "Brouwer fixed point theorem (BROUWER)",
+    "mathlib": "Possibly in Mathlib.Topology.Homotopy.* or not yet",
+    "import": "",
+    "match": "partial",
+    "note": "Check if Brouwer FPT is in Mathlib. If not, may need to prove it."
+  },
+  "W-bound": {
+    "mizar": "W-bound(A), N-bound(A), E-bound(A), S-bound(A) (PSCOMP_1)",
+    "mathlib": "sInf (Set.image (\u00b7 0) A), sSup (Set.image (\u00b7 1) A), etc.",
+    "import": "Mathlib.Order.ConditionallyCompleteLattice.Basic",
+    "match": "partial",
+    "note": "Bounding box = inf/sup of projections. Easy to define."
+  },
+  "BDD / UBD": {
+    "mizar": "BDD(A) / UBD(A) \u2014 bounded/unbounded component (JORDAN2C)",
+    "mathlib": "*(none)* \u2014 define as the bounded/unbounded connected component of complement",
+    "import": "",
+    "match": "partial",
+    "note": "BDD = union of bounded components; UBD = the unique unbounded component"
+  },
+  "Bounded": {
+    "mizar": "Bounded attribute (JORDAN2C) \u2014 is the set bounded?",
+    "mathlib": "Bornology.IsBounded or Metric.Bounded",
+    "import": "Mathlib.Topology.Bornology.Basic",
+    "match": "exact"
+  },
+  "Go-board": {
+    "mizar": "Go-board (GOBOARD1) \u2014 matrix of plane points with monotone coords",
+    "mathlib": "*(none)*",
+    "import": "",
+    "match": "none",
+    "note": "Define: Matrix (Fin m) (Fin n) (EuclideanSpace \u211d (Fin 2)) with StrictMono on each row/column coordinate"
+  },
+  "GoB": {
+    "mizar": "GoB(f) \u2014 go-board generated by finite sequence f (GOBOARD2)",
+    "mathlib": "*(none)*",
+    "import": "",
+    "match": "none",
+    "note": "Construct go-board from sorting x/y coordinates of a finite sequence"
+  },
+  "cell": {
+    "mizar": "cell(G, i, j) \u2014 open rectangular cell in go-board (GOBOARD5)",
+    "mathlib": "*(none)* \u2014 define as Set.Ioo \u00d7 Set.Ioo intersection",
+    "import": "",
+    "match": "partial",
+    "note": "Open rectangle between adjacent grid points"
+  },
+  "v_strip / h_strip": {
+    "mizar": "v_strip(G,i) / h_strip(G,j) \u2014 vertical/horizontal strips (GOBOARD5)",
+    "mathlib": "*(none)*",
+    "import": "",
+    "match": "none"
+  },
+  "LeftComp / RightComp": {
+    "mizar": "LeftComp(f) / RightComp(f) \u2014 left/right components (GOBOARD9)",
+    "mathlib": "*(none)*",
+    "import": "",
+    "match": "none",
+    "note": "Connected components to the left/right of a special circular sequence"
+  },
+  "Gauge": {
+    "mizar": "Gauge(C, n) \u2014 grid approximation of curve (JORDAN8)",
+    "mathlib": "*(none)*",
+    "import": "",
+    "match": "none",
+    "note": "Refinement of go-board at resolution 2^n"
+  },
+  "Cage": {
+    "mizar": "Cage(C, n) \u2014 external polygonal approximation (JORDAN9)",
+    "mathlib": "*(none)*",
+    "import": "",
+    "match": "none",
+    "note": "Outer approximation of curve using Gauge grid"
+  },
+  "Span": {
+    "mizar": "Span(C, n) \u2014 internal approximation (JORDAN13)",
+    "mathlib": "*(none)*",
+    "import": "",
+    "match": "none",
+    "note": "Inner approximation of curve"
+  },
+  "special_circular_sequence": {
+    "mizar": "special_circular_sequence (GOBOARD5) \u2014 s.c.c.",
+    "mathlib": "*(none)*",
+    "import": "",
+    "match": "none",
+    "note": "Closed finite sequence forming special polygon on go-board"
+  },
+  "S-Sequence_in_R2": {
+    "mizar": "S-Sequence_in_R2 (SPPOL_2) \u2014 special sequence in plane",
+    "mathlib": "*(none)*",
+    "import": "",
+    "match": "none"
+  },
+  "Special_polygon_in_R2": {
+    "mizar": "Special_polygon_in_R2 (SPPOL_2)",
+    "mathlib": "*(none)*",
+    "import": "",
+    "match": "none"
+  },
+  "SpStSeq": {
+    "mizar": "SpStSeq(C) \u2014 standard representation of special polygon (SPRECT_1)",
+    "mathlib": "*(none)*",
+    "import": "",
+    "match": "none"
+  },
+  "clockwise_oriented": {
+    "mizar": "clockwise_oriented (SPRECT_2)",
+    "mathlib": "*(none)*",
+    "import": "",
+    "match": "none"
+  },
+  "left_cell / right_cell": {
+    "mizar": "left_cell(f,i,G) / right_cell(f,i,G) (GOBOARD5)",
+    "mathlib": "*(none)*",
+    "import": "",
+    "match": "none"
+  },
+  "Jordan_property": {
+    "mizar": "Jordan attribute (JORDAN1) \u2014 complement has exactly 2 components",
+    "mathlib": "*(none)* \u2014 define predicate",
+    "import": "",
+    "match": "none",
+    "note": "\u2200 p q in A, \u2203 arc from p to q in A, and complement has 2 components"
+  },
+  "Upper_Arc / Lower_Arc": {
+    "mizar": "Upper_Arc(C) / Lower_Arc(C) (JORDAN6)",
+    "mathlib": "*(none)*",
+    "import": "",
+    "match": "none",
+    "note": "Decomposition of simple closed curve into upper/lower arcs"
+  },
+  "First_Point / Last_Point": {
+    "mizar": "First_Point(p,q,P,A) / Last_Point(p,q,P,A) (JORDAN5C)",
+    "mathlib": "*(none)*",
+    "import": "",
+    "match": "none",
+    "note": "First/last intersection of arc with a set"
+  },
+  "FinSequence": {
+    "mizar": "FinSequence of D (FINSEQ_1)",
+    "mathlib": "List \u03b1 or Vector \u03b1 n or Fin n \u2192 \u03b1",
+    "import": "Mathlib.Data.List.Basic",
+    "match": "approximate",
+    "note": "Mizar finite sequences are 1-indexed functions {1..n} \u2192 D"
+  },
+  "halflines": {
+    "mizar": "north_halfline(p), east_halfline(p), etc. (TOPREAL1)",
+    "mathlib": "*(none)* \u2014 easy to define as Set.Ici/Iic composed with coordinates",
+    "import": "",
+    "match": "partial"
+  },
+  "rectangle_concepts": {
+    "mizar": "Trectangle(a,b,c,d), R2Homeomorphism (TOPREALA)",
+    "mathlib": "Set.Icc in product topology",
+    "import": "Mathlib.Topology.Order.Basic",
+    "match": "partial"
+  },
+  "circle_concepts": {
+    "mizar": "Tcircle, Tunit_circle, CircleMap (TOPREALB)",
+    "mathlib": "Metric.sphere / circle",
+    "import": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Circle",
+    "match": "approximate"
+  }
+}
