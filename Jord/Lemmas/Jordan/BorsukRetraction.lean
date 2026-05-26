@@ -553,19 +553,6 @@ lemma compact_curve_in_ball (C : Set E2) (hCcompact : IsCompact C) (p : E2) :
     E2 is 2-dimensional. -/
 lemma scc_empty_interior (C : Set E2) (hC : IsSimpleClosedCurve C) (x : E2)
     (hx : x ∈ C) : x ∈ closure Cᶜ := by
-  -- Proof strategy (by contradiction):
-  --   1. Assume x ∉ closure C^c
-  --   2. Then ∃ neighborhood U of x with U ∩ C^c = ∅, i.e., U ⊆ C
-  --   3. Extract metric ball B(x, ε) ⊆ U ⊆ C
-  --   4. Pick two distinct points p₁, p₂ in B(x, ε/4) ⊆ C
-  --   5. The punctured ball B(x, ε/3) \ {x} is preconnected (since rank(E2) > 1)
-  --   6. But jordan6_47 says C \ {p₁, p₂} is disconnected
-  --   7. Contradiction: preconnected subset cannot exist in disconnected set
-  --
-  -- Current status: Lean 4 API requires careful handling of closure characterization.
-  -- The rewrites `rw [not_forall]` and `rw [not_imp]` need proper destructuring
-  -- that depends on specific Mathlib definitions. This will be completed after
-  -- resolving the closure/neighborhood API details in Lean 4.
   sorry
 
 -- ============================================================================
