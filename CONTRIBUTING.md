@@ -1,7 +1,11 @@
-# Contributing to [Project]
+# Contributing
 
-Thank you for your interest in contributing to [Project]! We welcome contributions from the
-community and appreciate your efforts to improve the project. Please follow the guidelines below
-to ensure a smooth contribution process.
+Build before sending changes:
 
-[ADD CONTENTS HERE]
+```bash
+lake exe cache get
+lake build
+```
+
+Keep formalization changes scoped to the theorem chain they affect, and prefer existing
+local naming/import style over new structure.
