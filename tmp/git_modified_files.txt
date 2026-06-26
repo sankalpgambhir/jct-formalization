@@ -1,6 +1,0 @@
-Project.lean
-Project/Example.lean
-Project/Mathlib/README.md
-lake-manifest.json
-lakefile.toml
-lean-toolchain

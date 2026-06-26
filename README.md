@@ -17,4 +17,3 @@ lake build
 - `Jord/JordanProof.lean`: core theorem chain.
 - `Jord/Defs`: shared definitions.
 - `Jord/Lemmas`: supporting lemmas grouped by source article/theme.
-- `scripts`: Mizar extraction and skeleton-generation utilities retained for provenance.

@@ -1,6 +1,0 @@
-import Mathlib
-#check isPathConnected_compl_singleton
-#check isPathConnected_compl_finset
-#check isPathConnected_compl_finite
-#check isPathConnected_ball
-#check IsPathConnected.isPreconnected
